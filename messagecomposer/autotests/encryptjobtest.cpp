@@ -289,6 +289,61 @@ void EncryptJobTest::testSetGnupgHome()
     checkEncryption(eJob);
 }
 
+void EncryptJobTest::testCanonicalLineEndings_data()
+{
+    QTest::addColumn<int>("cryptoMessageFormat");
+
+    QTest::newRow("OpenPGPMIMEFormat") << static_cast<int>(Kleo::OpenPGPMIMEFormat);
+    QTest::newRow("SMIMEFormat") << static_cast<int>(Kleo::SMIMEFormat);
+}
+
+void EncryptJobTest::testCanonicalLineEndings()
+{
+    // BUG: 431438
+    QFETCH(int, cryptoMessageFormat);
+    const auto format = static_cast<Kleo::CryptoMessageFormat>(cryptoMessageFormat);
+    const bool smime = format & Kleo::AnySMIME;
+
+    const std::vector<GpgME::Key> keys = Test::getKeys(smime);
+    QVERIFY(!keys.empty());
+
+    auto content = std::make_unique<KMime::Content>();
+    content->contentType(KMime::CreatePolicy::Create)->setMimeType("text/plain");
+    content->setBody("first line\nsecond line\nthird line\n");
+
+    KMime::Message skeletonMessage;
+
+    ComposerJob composerJob;
+    auto eJob = new EncryptJob(&composerJob);
+    eJob->setContent(std::move(content));
+    eJob->setCryptoMessageFormat(format);
+    eJob->setRecipients({u"test@kolab.org"_s});
+    eJob->setEncryptionKeys(keys);
+    eJob->setSkeletonMessage(&skeletonMessage);
+    eJob->setProtectedHeaders(false);
+
+    VERIFYEXEC(eJob);
+
+    auto result = eJob->takeContent();
+    QVERIFY(result);
+    result->assemble();
+
+    KMime::Content *encPart = smime ? result.get() : Util::findTypeInMessage(result.get(), "application", "octet-stream");
+    QVERIFY(encPart);
+
+    QByteArray plainText;
+    const QGpgME::Protocol *proto = smime ? QGpgME::smime() : QGpgME::openpgp();
+    std::unique_ptr<QGpgME::DecryptVerifyJob> job(proto->decryptVerifyJob());
+    const auto res = job->exec(smime ? encPart->decodedBody() : encPart->encodedBody(), plainText);
+    QVERIFY(!res.first.error());
+
+    QVERIFY(plainText.contains("first line\r\nsecond line\r\nthird line"));
+    // every LF must be preceded by CR
+    for (qsizetype pos = plainText.indexOf('\n'); pos != -1; pos = plainText.indexOf('\n', pos + 1)) {
+        QVERIFY2(pos > 0 && plainText.at(pos - 1) == '\r', plainText.constData());
+    }
+}
+
 void EncryptJobTest::checkEncryption(EncryptJob *eJob)
 {
     VERIFYEXEC(eJob);

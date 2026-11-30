@@ -35,6 +35,9 @@ private Q_SLOTS:
 
     void testSetGnupgHome();
 
+    void testCanonicalLineEndings_data();
+    void testCanonicalLineEndings();
+
 private:
     void checkEncryption(MessageComposer::EncryptJob *eJob);
 };
