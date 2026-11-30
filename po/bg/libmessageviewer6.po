@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:59+0000\n"
-"PO-Revision-Date: 2026-09-22 23:09+0200\n"
+"PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: messagepartthemes/default/templates/certmessagepart.html:2
 msgid "Sorry, certificate could not be imported."
@@ -1547,7 +1547,7 @@ msgstr "Презапис на файл?"
 #: utils/messageviewerutil.cpp:156
 #, kde-format
 msgid "Save Attachments To"
-msgstr "Запис на прикрепените файлове в"
+msgstr "Запазване на прикрепените файлове в"
 
 #: utils/messageviewerutil.cpp:173
 #, kde-format
@@ -1944,7 +1944,7 @@ msgstr "Превъртане до"
 #: viewer/viewer_p.cpp:508
 #, kde-format
 msgid "Save As..."
-msgstr "Запис като..."
+msgstr "Запазване като..."
 
 #: viewer/viewer_p.cpp:514 viewer/viewer_p.cpp:1716
 #, kde-format
@@ -2185,12 +2185,12 @@ msgstr "Деактивиране на емотикони"
 #: viewer/viewer_p.cpp:1700
 #, kde-format
 msgid "Save &As..."
-msgstr "&Запис като..."
+msgstr "&Запазване като..."
 
 #: viewer/viewer_p.cpp:1711
 #, kde-format
 msgid "Save All Attachments..."
-msgstr "Запис на всички прикрепени файлове..."
+msgstr "Запазване на всички прикрепени файлове..."
 
 #: viewer/viewer_p.cpp:1952
 #, kde-format

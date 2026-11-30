@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 01:06+0000\n"
-"PO-Revision-Date: 2026-10-24 08:33+0200\n"
+"PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: attachment/attachmentcontrollerbase.cpp:161
 #, kde-format
@@ -172,7 +172,7 @@ msgstr "&Запазване на прикачения файл като..."
 #: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "Save As..."
-msgstr "Запис като..."
+msgstr "Запазване като..."
 
 #: attachment/attachmentcontrollerbase.cpp:494
 #, kde-format
