@@ -14,6 +14,8 @@
 #include <QGpgME/EncryptJob>
 #include <QGpgME/Protocol>
 
+#include <KMime/Util>
+
 #include <Libkleo/Formatting>
 
 #include "messagecomposer_debug.h"
@@ -237,7 +239,10 @@ void EncryptJob::process()
     if (d->format & Kleo::InlineOpenPGPFormat) {
         content = d->content->body();
     } else {
-        content = d->content->encodedContent();
+        // The encrypted MIME entity must be in canonical form (CRLF line endings),
+        // see RFC 8551 3.1.1 and RFC 3156 4. Otherwise an inner signature computed
+        // on the canonical form fails to verify in some clients (e.g. Outlook).
+        content = KMime::LFtoCRLF(d->content->encodedContent());
     }
 
     qCDebug(MESSAGECOMPOSER_LOG) << "got backend, starting job";
