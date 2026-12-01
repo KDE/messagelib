@@ -104,7 +104,7 @@ public:
         storageModel.reset();
 
         if (entityTreeModel && collectionSelectionModel) {
-            storageModel = std::make_unique<MessageList::StorageModel>(entityTreeModel, collectionSelectionModel, q);
+            storageModel = std::make_unique<MessageList::StorageModel>(entityTreeModel, collectionSelectionModel, nullptr, q);
             coreModel->setStorageModel(storageModel.get(), Core::PreSelectNone);
         }
     }
