@@ -350,7 +350,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/MessageCore
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6MessageCore messagecore.qdocconf)
+ecm_generate_qdoc(KPim6MessageCore messagecore.qdocconf
+    HEADERS
+        ${MESSAGECORE_FILES}
+        messagecore_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6MessageCore
     PACKAGE_NAME "KPim6MessageComposer"

@@ -39,7 +39,10 @@ set(OPENSSL_VERSION "3.0.0")
 set(ECM_MIN_VERSION ${KF_MIN_VERSION})
 
 find_package(ECM ${ECM_MIN_VERSION} CONFIG REQUIRED)
-set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
+set(CMAKE_MODULE_PATH
+    ${CMAKE_CURRENT_SOURCE_DIR}/cmake/modules
+    ${ECM_MODULE_PATH}
+)
 include(KDEInstallDirs)
 include(KDECMakeSettings)
 include(KDECompilerSettings NO_POLICY_SCOPE)

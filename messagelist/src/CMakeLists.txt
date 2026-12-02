@@ -312,7 +312,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/MessageList
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6MessageList messagelist.qdocconf)
+ecm_generate_qdoc(KPim6MessageList messagelist.qdocconf
+    HEADERS
+        ${MESSAGELIST_FILES}
+        messagelist_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6MessageList
     PACKAGE_NAME "KPim6MessageList"

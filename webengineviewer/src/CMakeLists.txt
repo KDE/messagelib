@@ -398,7 +398,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/WebEngineViewer
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6WebEngineViewer webengineviewer.qdocconf)
+ecm_generate_qdoc(KPim6WebEngineViewer webengineviewer.qdocconf
+    HEADERS
+        ${WEBENGINEVIEWER_FILES}
+        webengineviewer_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6WebEngineViewer
     PACKAGE_NAME "KPim6WebEngineViewer"

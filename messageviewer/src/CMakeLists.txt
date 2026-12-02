@@ -690,4 +690,8 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/MessageViewer
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6MessageViewer messageviewer.qdocconf)
+ecm_generate_qdoc(KPim6MessageViewer messageviewer.qdocconf
+    HEADERS
+        ${MESSAGEVIEWER_FILES}
+        messageviewer_qdocmoduleheader.h
+)

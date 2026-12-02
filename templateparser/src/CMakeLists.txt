@@ -221,7 +221,11 @@ install(
     DESTINATION ${KDE_INSTALL_INCLUDEDIR}/KPim6/TemplateParser
     COMPONENT Devel
 )
-ecm_generate_qdoc(KPim6TemplateParser templateparser.qdocconf)
+ecm_generate_qdoc(KPim6TemplateParser templateparser.qdocconf
+    HEADERS
+        ${TemplateParser_HEADERS}
+        templateparser_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6TemplateParser
     PACKAGE_NAME "KPim6TemplateParser"
