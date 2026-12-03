@@ -58,12 +58,12 @@ void AutocryptRecipientTest::test_defaults()
     QVERIFY(document.isObject());
     const auto &obj = document.object();
 
-    QCOMPARE(obj.value(u"addr"_s).toString(), QStringLiteral());
+    QCOMPARE(obj.value(u"addr"_s).toString(), QString());
     QCOMPARE(obj.value(u"count_have_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"count_no_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"prefer_encrypt"_s).toBool(), false);
-    QCOMPARE(obj.value(u"keydata"_s).toString(), QStringLiteral());
-    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QStringLiteral());
+    QCOMPARE(obj.value(u"keydata"_s).toString(), QString());
+    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QString());
 
     QCOMPARE(obj.contains(u"last_seen"_s), false);
     QCOMPARE(obj.contains(u"counting_since"_s), false);
@@ -168,8 +168,8 @@ void AutocryptRecipientTest::test_fromJsonGossip()
     QCOMPARE(obj.value(u"count_have_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"count_no_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"prefer_encrypt"_s).toBool(), false);
-    QCOMPARE(obj.value(u"keydata"_s).toString(), QStringLiteral());
-    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QStringLiteral());
+    QCOMPARE(obj.value(u"keydata"_s).toString(), QString());
+    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QString());
 
     QCOMPARE(obj.contains(u"last_seen"_s), false);
     QCOMPARE(obj.contains(u"counting_since"_s), false);
@@ -395,8 +395,8 @@ void AutocryptRecipientTest::test_setGossipHeader()
     QCOMPARE(obj.value(u"count_have_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"count_no_ach"_s).toInt(), 0);
     QCOMPARE(obj.value(u"prefer_encrypt"_s).toBool(), false);
-    QCOMPARE(obj.value(u"keydata"_s).toString(), QStringLiteral());
-    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QStringLiteral());
+    QCOMPARE(obj.value(u"keydata"_s).toString(), QString());
+    QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QString());
 
     QCOMPARE(obj.contains(u"last_seen"_s), false);
     QCOMPARE(obj.contains(u"counting_since"_s), false);
@@ -447,7 +447,7 @@ void AutocryptRecipientTest::test_gossipUpdateLogic()
         const auto &obj = document.object();
 
         QCOMPARE(obj.value(u"count_no_ach"_s).toInt(), 0);
-        QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QStringLiteral());
+        QCOMPARE(obj.value(u"autocrypt_timestamp"_s).toString(), QString());
         QCOMPARE(obj.value(u"gossip_timestamp"_s).toString(), messageDate.toString(Qt::ISODate));
     }
 
