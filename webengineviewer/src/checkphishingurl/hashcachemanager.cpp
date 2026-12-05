@@ -11,6 +11,7 @@
 #include <KConfig>
 #include <KConfigGroup>
 #include <QMap>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace WebEngineViewer;
@@ -89,7 +90,11 @@ void HashCacheManagerPrivate::save()
 
     grp.writeEntry("safe", lstOk);
     grp.writeEntry("safeCacheDuration", lstOkDuration);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void HashCacheManagerPrivate::load()

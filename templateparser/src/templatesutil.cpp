@@ -13,6 +13,7 @@
 #include <KSharedConfig>
 #include <QRegularExpression>
 #include <QStringList>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace TemplateParser;
@@ -25,7 +26,11 @@ void TemplateParser::Util::deleteTemplate(const QString &id)
     if (config->hasGroup(key)) {
         KConfigGroup group = config->group(key);
         group.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 }
 

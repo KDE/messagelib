@@ -24,6 +24,7 @@
 #include <Akonadi/Collection>
 #include <KConfigGroup>
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 using namespace MessageList::Core;
 using namespace Qt::Literals::StringLiterals;
@@ -141,7 +142,11 @@ void Manager::saveAggregationForStorageModel(const QString &modelId, const QStri
     if (!storageUsesPrivateAggregation) {
         conf.writeEntry(u"DefaultSet"_s, id);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    conf.syncNow();
+#else
     conf.sync();
+#endif
 }
 
 const Aggregation *Manager::aggregationForStorageModel(const Akonadi::Collection &col, bool *storageUsesPrivateAggregation)
@@ -424,7 +429,11 @@ void Manager::saveThemeForStorageModel(const QString &storageModelIndex, const Q
     if (!storageUsesPrivateTheme) {
         conf.writeEntry(u"DefaultSet"_s, id);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    conf.syncNow();
+#else
     conf.sync();
+#endif
 }
 
 const Theme *Manager::themeForStorageModel(const Akonadi::Collection &col, bool *storageUsesPrivateTheme)
@@ -948,7 +957,11 @@ void Manager::saveConfiguration()
         }
     }
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    MessageListSettings::self()->config()->syncNow();
+#else
     MessageListSettings::self()->config()->sync();
+#endif
 }
 
 #include "moc_manager.cpp"

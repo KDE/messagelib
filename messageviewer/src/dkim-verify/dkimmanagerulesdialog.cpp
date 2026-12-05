@@ -16,6 +16,7 @@
 #include <QFileDialog>
 #include <QPushButton>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
@@ -112,7 +113,11 @@ void DKIMManageRulesDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMManageRulesDialogGroupName));
     group.writeEntry("Header", mRulesWidget->saveHeaders());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_dkimmanagerulesdialog.cpp"

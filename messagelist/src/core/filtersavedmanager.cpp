@@ -13,6 +13,7 @@
 #include <QIcon>
 #include <QMenu>
 #include <QRegularExpression>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageList::Core;
 FilterSavedManager::FilterSavedManager(QObject *parent)
@@ -117,7 +118,11 @@ void FilterSavedManager::removeFilter(const QString &identifier)
         }
     }
     grp.writeEntry("NumberFilter", numberOfFilter);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
     qDeleteAll(lst);
     lst.clear();
 }
@@ -133,7 +138,11 @@ void FilterSavedManager::updateFilter(const QString &identifier, const QString &
             if (!iconName.isEmpty()) {
                 newGroup.writeEntry("iconName", iconName);
             }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            newGroup.syncNow();
+#else
             newGroup.sync();
+#endif
             break;
         }
     }

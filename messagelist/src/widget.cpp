@@ -10,6 +10,7 @@
 #include <Akonadi/ItemCopyJob>
 #include <Akonadi/ItemMoveJob>
 #include <KMime/Message>
+#include <kconfig_version.h>
 
 #include "core/messageitem.h"
 #include "core/model.h"
@@ -223,7 +224,11 @@ void MessageList::Widget::slotTagsFetched(const Akonadi::Tag::List &tags)
         }
     }
     conf.writeEntry(u"TagSelected"_s, tagFound);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    conf.syncNow();
+#else
     conf.sync();
+#endif
 
     setCurrentStatusFilterItem();
 }

@@ -10,6 +10,7 @@
 #include <KConfigGroup>
 #include <KSharedConfig>
 #include <QUrl>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
@@ -123,7 +124,11 @@ void RemoteContentManager::writeSettings()
     }
     group.writeEntry("Blocked", blockedUrl);
     group.writeEntry("Authorized", authorizedUrl);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void RemoteContentManager::setRemoveContentInfo(const QList<RemoteContentInfo> &removeContentInfo)

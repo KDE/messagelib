@@ -16,6 +16,7 @@
 #include <QAction>
 #include <QIcon>
 #include <QMenu>
+#include <kconfig_version.h>
 
 #include <QAbstractItemModel>
 #include <QAbstractProxyModel>
@@ -1186,7 +1187,11 @@ void Pane::writeConfig(bool restoreSession)
         }
         conf.writeEntry(u"tabNumber"_s, elementTab);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    conf.syncNow();
+#else
     conf.sync();
+#endif
 }
 
 void Pane::readConfig(bool restoreSession)

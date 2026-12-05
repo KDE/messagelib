@@ -15,6 +15,7 @@
 #include <KConfigGroup>
 #include <KRandom>
 #include <QDebug>
+#include <kconfig_version.h>
 #if !FORCE_DISABLE_AKONADI_SEARCH
 #include <PIM/emailquery.h>
 #include <PIM/resultiterator.h>
@@ -333,9 +334,17 @@ void Filter::save(const KSharedConfig::Ptr &config, const QString &filtername, c
         lst << s.toQInt32();
     }
     newGroup.writeEntry("status", lst);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    newGroup.syncNow();
+#else
     newGroup.sync();
+#endif
     grp.writeEntry("NumberFilter", numberFilter);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
     config->reparseConfiguration();
 }
 

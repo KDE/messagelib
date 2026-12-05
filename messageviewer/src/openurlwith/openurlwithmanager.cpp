@@ -13,6 +13,7 @@
 #include <QSettings>
 #include <QStandardPaths>
 #include <QUrl>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
@@ -122,7 +123,11 @@ void OpenUrlWithManager::saveRules()
     group.writeEntry("Commands", commands);
     group.writeEntry("CommandLines", commandLines);
     group.writeEntry("EnabledCommandLines", enabledCommandLines);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 bool OpenUrlWithManager::alwaysRuleForHost(const QUrl &url)

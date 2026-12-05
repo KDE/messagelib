@@ -16,6 +16,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
 #include <QDialogButtonBox>
 #include <QIcon>
 #include <QPushButton>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 
@@ -76,7 +77,11 @@ int AttachmentDialog::exec()
             KConfigGroup::WriteConfigFlags flags = KConfig::Persistent;
             KConfigGroup configGroup(KSharedConfig::openConfig().data(), u"Notification Messages"_s);
             configGroup.writeEntry(dontAskName, static_cast<int>(ret), flags);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            configGroup.syncNow();
+#else
             configGroup.sync();
+#endif
         }
         return ret;
     }

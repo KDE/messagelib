@@ -12,6 +12,7 @@
 #include <KConfigGroup>
 #include <QMap>
 #include <QUrl>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace WebEngineViewer;
@@ -101,7 +102,11 @@ void CheckPhishingUrlCachePrivate::save()
     }
     grp.writeEntry("Url", listMalware);
     grp.writeEntry("CachedTime", listMalwareCachedTime);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 CheckPhishingUrlCache::UrlStatus CheckPhishingUrlCachePrivate::urlStatus(const QUrl &url)

@@ -10,6 +10,7 @@
 #include <KSharedConfig>
 #include <QDialogButtonBox>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
 
@@ -56,7 +57,11 @@ void DKIMManagerKeyDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMManagerKeyDialogConfigGroupName));
     group.writeEntry("Header", mManagerWidget->saveHeaders());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void DKIMManagerKeyDialog::loadKeys()

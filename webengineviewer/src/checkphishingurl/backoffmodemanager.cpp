@@ -11,6 +11,7 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QDateTime>
 #include <QTimer>
@@ -59,7 +60,11 @@ void BackOffModeManagerPrivate::save()
     } else {
         grp.deleteEntry("Delay");
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    grp.syncNow();
+#else
     grp.sync();
+#endif
 }
 
 void BackOffModeManagerPrivate::slotTimerFinished()
