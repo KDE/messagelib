@@ -1533,12 +1533,11 @@ MessageItem *ModelPrivate::findMessageParent(MessageItem *mi)
     md5 = mi->referencesIdMD5();
     if (!md5.isEmpty()) {
         pParent = mThreadingCacheMessageIdMD5ToMessageItem.value(md5, nullptr);
-        if (pParent) {
+        if (pParent && pParent != mi /* ignore trivial reference loops */) {
             // Take care of circular references
-            if ((mi == pParent) // self referencing message
-                || ((mi->childItemCount() > 0) // mi already has children, this is fast to determine
-                    && pParent->hasAncestor(mi) // pParent is in the mi's children tree
-                    )) {
+            if (mi->childItemCount() > 0 // mi already has children, this is fast to determine
+                && pParent->hasAncestor(mi)) { // we have a non-trivial reference loop
+
                 qCWarning(MESSAGELIST_LOG) << "Circular reference loop detected in the message tree";
                 mi->setThreadingStatus(MessageItem::NonThreadable);
                 return nullptr; // broken message: throw it away
