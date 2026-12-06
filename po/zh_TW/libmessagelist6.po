@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2025-09-22 03:40+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -218,18 +218,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr "已排入佇列"
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "未知"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr "目前，串列式"
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -239,12 +239,12 @@ msgstr ""
 "此檢視使用聰明日期範圍來分類。信件會串列起來。所以比方說，「今天」群組內，您"
 "可以看到今天收到的信件，還有所有今天啟動的串列。"
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr "目前，平面式"
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
@@ -253,12 +253,12 @@ msgstr ""
 "此檢視使用聰明日期範圍來分類信件。信件本身不串起來。所以比方說，「今天」群組"
 "內您會看到今天收到的信件。"
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr "依日期，串列式"
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -268,12 +268,12 @@ msgstr ""
 "此檢視依每一天來分類。信件會串列起來。所以比方說，「今天」群組內，您可以看到"
 "今天收到的信件，還有所有今天啟動的串列。"
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr "依日期，平面式"
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
@@ -282,35 +282,35 @@ msgstr ""
 "此檢視依每一天來分類信件。信件本身不串起來。所以比方說，「今天」群組內您會看"
 "到今天收到的信件。"
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, kde-format
 msgid "Standard Mailing List"
 msgstr "標準郵件論壇"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
 msgstr "這是舊式的，樸素的郵件論壇式的檢視：信件會串在一起。"
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr "平面日期檢視"
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
 "threading."
 msgstr "這是舊式的，樸素的信件列表，依日期排序。不分類、不串在一起。"
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, kde-format
 msgid "Senders/Receivers, Flat"
 msgstr "寄件者/收件者，平面模式"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
@@ -318,147 +318,147 @@ msgid ""
 msgstr ""
 "此檢視將信件依發信人或收信人分類（根據資料夾型態而定）。信件本身不串在一起。"
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, kde-format
 msgid "Thread Starters"
 msgstr "串列發起者"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
 "starting user."
 msgstr "此檢視將信件串列起來，並將串列依發起者來分類。"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr "傳統"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr "簡單，向後相容，單一列的主題"
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "主題"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, kde-format
 msgid "Sender/Receiver"
 msgstr "寄件者/收件者"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "寄件者"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "收件者"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "日期"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, kde-format
 msgid "Most Recent Date"
 msgstr "最近日期"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, kde-format
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "大小"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, kde-format
 msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "附件"
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, kde-format
 msgid "Read/Unread"
 msgstr "讀取/未讀"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, kde-format
 msgid "Replied"
 msgstr "已回覆"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "重要"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, kde-format
 msgid "Action Item"
 msgstr "動作項目"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, kde-format
 msgid "Spam/Ham"
 msgstr "垃圾信/正常信"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
 msgstr "監測/忽略"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "加密"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, kde-format
 msgid "Signature"
 msgstr "簽名"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, kde-format
 msgid "Tag List"
 msgstr "標籤清單"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "Smart"
 msgstr "智慧型"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "A smart multiline and multi item theme"
 msgstr "智慧型多行與多項目主題"
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, kde-format
 msgid "Message"
 msgstr "信件"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, kde-format
 msgid "Smart with Clickable Status"
 msgstr "有可點擊狀態的智慧型主題"
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, kde-format
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr "有可點擊狀態，多行與多項目的智慧型主題"
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
 msgid "Status"
 msgstr "狀態"
@@ -1616,105 +1616,105 @@ msgstr "（解鎖它）"
 msgid "Sorting"
 msgstr "排序"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr "開啟新分頁"
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, kde-format
 msgid "New tab"
 msgstr "新增分頁"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "關閉目前分頁"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, kde-format
 msgid "Close tab"
 msgstr "關閉分頁"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr "跳到分頁 %1"
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, kde-format
 msgid "Show Quick Search Bar"
 msgstr "顯示快速搜尋列"
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "信件清單"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, kde-format
 msgctxt "@action"
 msgid "Create New Tab"
 msgstr "建立新分頁"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, kde-format
 msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "跳到下一個分頁"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr "跳到前一個分頁"
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "將分頁左移"
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr "將分頁右移"
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, kde-format
 msgctxt "@action"
 msgid "Close Tab"
 msgstr "關閉分頁"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "空"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "關閉分頁"
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "關閉所有其他分頁"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "解鎖分頁"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Lock Tab"
@@ -2218,53 +2218,53 @@ msgid "%v pixel"
 msgid_plural "%v pixels"
 msgstr[0] "%v 像素"
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr "全部"
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, kde-format
 msgid "Collapse Group"
 msgstr "收起群組"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, kde-format
 msgid "Expand Group"
 msgstr "展開群組"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, kde-format
 msgid "Expand All Groups"
 msgstr "展開所有群組"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, kde-format
 msgid "Collapse All Groups"
 msgstr "收起所有群組"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, kde-format
 msgid "Expand All Threads"
 msgstr "展開所有討論串"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, kde-format
 msgid "Collapse All Threads"
 msgstr "折疊所有討論串"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, kde-format
 msgid "&Move Here"
 msgstr "搬到這裡(&M)"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, kde-format
 msgid "&Copy Here"
 msgstr "複製到這裡(&C)"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, kde-format
 msgid "C&ancel"
 msgstr "取消(&A)"

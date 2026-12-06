@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -251,50 +251,50 @@ msgstr "हस्ताक्षरं कर्तुं शक्यते"
 msgid "Ignore if not signed"
 msgstr "यदि हस्ताक्षरं न कृतम् तर्हि अवहेलयन्तु"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, kde-format
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "निर्यात..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "नियमं विन्यस्तं कुर्वन्तु"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "नियमं योजयतु..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "आयात..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, kde-format
 msgid "No rules found"
 msgstr "न नियमाः प्राप्यन्ते"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "निर्यात नियम"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "आयात नियम"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgid "No rules imported."
 msgstr "न नियमाः आयाताः।"
@@ -2199,7 +2199,7 @@ msgstr "सन्देशस्य लोडिंग् विफलम्: %1
 msgid "Message not found."
 msgstr "सन्देशः न लब्धः।"
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2209,23 +2209,23 @@ msgstr ""
 "संलग्नकं उद्घाटयतु <filename>%1</filename>?<nl/>अवलोकयन्तु यत् संलग्नकं उद्घाट्य भवतः "
 "प्रणाल्याः सुरक्षां क्षतिं कर्तुं शक्नोति ।"
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "Open Attachment ?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, kde-format
 msgid "&Open With '%1'"
 msgstr "&'%1' इत्यनेन सह उद्घाटयतु।"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, kde-format
 msgid "Open &With..."
 msgstr "Open &With..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "पुनः मा पृच्छतु"

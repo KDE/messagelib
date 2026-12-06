@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagelist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2012-01-28 16:30-0800\n"
 "Last-Translator: Fumiaki Okushi <okushi@kde.gr.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -215,18 +215,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr ""
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "不明"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr "現在のアクティビティ、スレッド表示"
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -237,12 +237,12 @@ msgstr ""
 "がって、例えばグループ「今日」には、今日届いたすべてのメッセージと今日動きの"
 "あったすべてのスレッドが表示されます。"
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr "現在のアクティビティ、フラット表示"
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
@@ -252,12 +252,12 @@ msgstr ""
 "ん。したがって、例えばグループ「今日」には、単純に今日届いたメッセージだけが"
 "表示されます。"
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr "日付によるアクティビティ、スレッド表示"
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -268,12 +268,12 @@ msgstr ""
 "グループ「今日」には、今日届いたすべてのメッセージと今日動きのあったすべての"
 "スレッドが表示されます。"
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr "日付によるアクティビティ、フラット表示"
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
@@ -282,12 +282,12 @@ msgstr ""
 "日付ごとにグループを作成します。メッセージはスレッド化しません。したがって、"
 "例えばグループ「今日」には、単純に今日届いたメッセージだけが表示されます。"
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, kde-format
 msgid "Standard Mailing List"
 msgstr "標準的なメーリングリスト"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
@@ -295,12 +295,12 @@ msgstr ""
 "従来の単純なメーリングリストの一覧です。メッセージは激しくスレッド化されます"
 "が、グループ化はされません。"
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr "日付順のフラット表示"
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
@@ -309,12 +309,12 @@ msgstr ""
 "メッセージを単純に日付のみでソートする古いタイプの一覧です。メッセージはス"
 "レッド化もグループ化もされません。"
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, kde-format
 msgid "Senders/Receivers, Flat"
 msgstr "送信者/受信者、フラット表示"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
@@ -323,12 +323,12 @@ msgstr ""
 "フォルダのタイプに応じて送信者または受信者でメッセージをグループ化します。"
 "メッセージはスレッド化しません。"
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, kde-format
 msgid "Thread Starters"
 msgstr "スレッドの開始者"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
@@ -337,59 +337,59 @@ msgstr ""
 "メッセージをスレッド化し、スレッドを開始したユーザでスレッドをグループ化しま"
 "す。"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr "クラシック"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr ""
 "後方互換性のあるシンプルなテーマ。1 件のメッセージを 1 行に表示します。"
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "件名"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, kde-format
 msgid "Sender/Receiver"
 msgstr "送信者/受信者"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "送信者"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "受信者"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "日付"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, kde-format
 msgid "Most Recent Date"
 msgstr "最も新しい日付"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, kde-format
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "サイズ"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, fuzzy, kde-format
 #| msgctxt "Attachement indication"
 #| msgid "Attachment"
@@ -397,75 +397,75 @@ msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "添付ファイル"
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, kde-format
 msgid "Read/Unread"
 msgstr "既読/未読"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, kde-format
 msgid "Replied"
 msgstr "返信済み"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "重要"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, kde-format
 msgid "Action Item"
 msgstr "要アクション"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, kde-format
 msgid "Spam/Ham"
 msgstr "スパム/非スパム"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
 msgstr "監視/無視"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "暗号化"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, kde-format
 msgid "Signature"
 msgstr "署名"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, kde-format
 msgid "Tag List"
 msgstr "タグリスト"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "Smart"
 msgstr ""
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, fuzzy, kde-format
 #| msgid "A fancy multiline and multi item theme"
 msgid "A smart multiline and multi item theme"
 msgstr "1 件のメッセージを複数行に表示します。"
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, kde-format
 msgid "Message"
 msgstr "メッセージ"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, fuzzy, kde-format
 #| msgid "Fancy with Clickable Status"
 msgid "Smart with Clickable Status"
 msgstr "ファンシー (クリック可能な状態アイコン)"
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, fuzzy, kde-format
 #| msgid ""
 #| "A fancy multiline and multi item theme with a clickable status column"
@@ -474,7 +474,7 @@ msgstr ""
 "1 件のメッセージを複数行に表示します。状態アイコンをクリックすることでメッ"
 "セージの状態を変更することができます。"
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
 msgid "Status"
 msgstr "状態"
@@ -1707,79 +1707,79 @@ msgstr "タブを閉じる"
 msgid "Sorting"
 msgstr "ソート"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr "新しいタブを開きます"
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, kde-format
 msgid "New tab"
 msgstr "新しいタブ"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "現在のタブを閉じます"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, kde-format
 msgid "Close tab"
 msgstr "タブを閉じる"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr ""
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, kde-format
 msgid "Show Quick Search Bar"
 msgstr ""
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "メッセージリスト"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, fuzzy, kde-format
 #| msgid "Create new tab"
 msgctxt "@action"
 msgid "Create New Tab"
 msgstr "新しいタブを作成"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, fuzzy, kde-format
 #| msgid "Create new tab"
 msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "新しいタブを作成"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr ""
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, fuzzy, kde-format
 #| msgid "Move Tab Left"
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "タブを左へ移動"
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, fuzzy, kde-format
 #| msgid "Move Tab Right"
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr "タブを右へ移動"
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Close Tab"
@@ -1787,25 +1787,25 @@ msgctxt "@action"
 msgid "Close Tab"
 msgstr "タブを閉じる"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "空"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "タブを閉じる"
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "他のすべてのタブを閉じる"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Close Tab"
@@ -1813,7 +1813,7 @@ msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "タブを閉じる"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Lock Tab"
@@ -2362,55 +2362,55 @@ msgid "%v pixel"
 msgid_plural "%v pixels"
 msgstr[0] " ピクセル"
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr ""
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, kde-format
 msgid "Collapse Group"
 msgstr "グループをたたむ"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, kde-format
 msgid "Expand Group"
 msgstr "グループを展開"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, kde-format
 msgid "Expand All Groups"
 msgstr "すべてのグループを展開"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, kde-format
 msgid "Collapse All Groups"
 msgstr "すべてのグループをたたむ"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, fuzzy, kde-format
 #| msgid "Expand All Groups"
 msgid "Expand All Threads"
 msgstr "すべてのグループを展開"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, fuzzy, kde-format
 #| msgid "Collapse All Groups"
 msgid "Collapse All Threads"
 msgstr "すべてのグループをたたむ"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, kde-format
 msgid "&Move Here"
 msgstr "ここに移動(&M)"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, kde-format
 msgid "&Copy Here"
 msgstr "ここにコピー(&C)"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, kde-format
 msgid "C&ancel"
 msgstr "キャンセル(&A)"

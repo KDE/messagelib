@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2014-08-15 15:48+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -284,57 +284,57 @@ msgstr "Naricht warrt ünnerschreven"
 msgid "Ignore if not signed"
 msgstr "Naricht warrt nich ünnerschreven"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, fuzzy, kde-format
 #| msgid "Export..."
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "Exporteren..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, fuzzy, kde-format
 #| msgid "Configure Account"
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "Konto inrichten"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, fuzzy, kde-format
 #| msgid "Add G&roup..."
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "K&oppel tofögen..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, fuzzy, kde-format
 #| msgid "Import..."
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "Importeren..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules found"
 msgstr "Keen Ünnerschrift funnen"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, fuzzy, kde-format
 #| msgid "Export Filters"
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "Filtern exporteren"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "Import Filters"
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "Filtern importeren"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules imported."
@@ -2372,7 +2372,7 @@ msgstr "Naricht lett sik nich laden: %1."
 msgid "Message not found."
 msgstr "Naricht lett sik nich finnen."
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Open attachment '%1'?\n"
@@ -2385,26 +2385,26 @@ msgstr ""
 "Bilaag \"%1\" opmaken?\n"
 "Beacht, dat en opmaakte Bilaag villicht en Sekerheitlock utnütten kunn."
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, fuzzy, kde-format
 #| msgid "Open Attachment?"
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "Bilaag opmaken?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, fuzzy, kde-format
 #| msgid "&Open with '%1'"
 msgid "&Open With '%1'"
 msgstr "&Opmaken mit \"%1\""
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Open With..."
 msgid "Open &With..."
 msgstr "Opmaken mit..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "Nich nochmaal fragen"

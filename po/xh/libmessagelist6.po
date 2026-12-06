@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2002-11-04 10:19SAST\n"
 "Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -234,18 +234,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr "&Ufolo"
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, fuzzy, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "&Yisa phambili"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr ""
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -253,24 +253,24 @@ msgid ""
 "the threads that have been active today."
 msgstr ""
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr ""
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
 "example, in \"Today\" you will simply find all the messages arrived today."
 msgstr ""
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr ""
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -278,146 +278,146 @@ msgid ""
 "that have been active today."
 msgstr ""
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr ""
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
 "in \"Today\" you will simply find all the messages arrived today."
 msgstr ""
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, fuzzy, kde-format
 #| msgid "Associated Mailing List"
 msgid "Standard Mailing List"
 msgstr "Uluhlu Oluxhulumeneyo Lweposi"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
 msgstr ""
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr ""
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
 "threading."
 msgstr ""
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, fuzzy, kde-format
 #| msgid "Sender/Receiver"
 msgid "Senders/Receivers, Flat"
 msgstr "Umthumeli/Umamkeli"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
 "folder type). Messages are not threaded."
 msgstr ""
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, fuzzy, kde-format
 #| msgid "&Thread Messages"
 msgid "Thread Starters"
 msgstr "&Thungela Imiyalezo"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
 "starting user."
 msgstr ""
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr ""
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr ""
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, fuzzy, kde-format
 #| msgid "Subject"
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "Umxholo"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, fuzzy, kde-format
 #| msgid "Sender/Receiver"
 msgid "Sender/Receiver"
 msgstr "Umthumeli/Umamkeli"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, fuzzy, kde-format
 #| msgid "Sender"
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "Umthumeli"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, fuzzy, kde-format
 #| msgid "Receiver"
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "Umamakeli"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, fuzzy, kde-format
 #| msgid "Date"
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "Umhla"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, fuzzy, kde-format
 msgid "Most Recent Date"
 msgstr "Cima Imiyalezo"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, fuzzy, kde-format
 #| msgid "Size"
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "Ubungakanani"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, fuzzy, kde-format
 msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "Uncamathelo: "
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, fuzzy, kde-format
 #| msgctxt "msg status"
 #| msgid "Unread"
 msgid "Read/Unread"
 msgstr "Ayifundwanga"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, fuzzy, kde-format
 #| msgctxt "msg status"
 #| msgid "Replied"
 msgid "Replied"
 msgstr "Iphendulwe"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, fuzzy, kde-format
 #| msgctxt "msg status"
 #| msgid "Important"
@@ -425,65 +425,65 @@ msgctxt "Message importance indication"
 msgid "Important"
 msgstr "ibalulekile"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, fuzzy, kde-format
 msgid "Action Item"
 msgstr "Umyalezo obalulekileyo"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, fuzzy, kde-format
 msgid "Spam/Ham"
 msgstr "Funda"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, fuzzy, kde-format
 msgid "Watched/Ignored"
 msgstr "Egafundwanga"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "Ufihlo"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, fuzzy, kde-format
 msgid "Signature"
 msgstr "&Utyikityo"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, fuzzy, kde-format
 msgid "Tag List"
 msgstr "&Yenza Icebo lokucoca ulwelo"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, fuzzy, kde-format
 #| msgctxt "View->attachments->"
 #| msgid "&Smart"
 msgid "Smart"
 msgstr "&Iyabukeka"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "A smart multiline and multi item theme"
 msgstr ""
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, fuzzy, kde-format
 #| msgid "&Message"
 msgid "Message"
 msgstr "&Umyalezo"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, kde-format
 msgid "Smart with Clickable Status"
 msgstr ""
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, kde-format
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr ""
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, fuzzy, kde-format
 msgid "Status"
 msgstr "Isimo:"
@@ -1762,78 +1762,78 @@ msgstr "&Phendla"
 msgid "Sorting"
 msgstr "Inkcazelo"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr ""
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, fuzzy, kde-format
 msgid "New tab"
 msgstr "Ixabiso"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, fuzzy, kde-format
 #| msgid "Collapse the current thread"
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "Wisa umsonto okhoyo"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
 msgid "Close tab"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr ""
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, fuzzy, kde-format
 msgid "Show Quick Search Bar"
 msgstr "&Phendla"
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "Uluhlu Lomyalezo"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Create New Tab"
 msgstr "Isazisi Esitsha"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "Isazisi Esitsha"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr ""
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr ""
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr ""
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
@@ -1841,19 +1841,19 @@ msgctxt "@action"
 msgid "Close Tab"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, fuzzy, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "&Engenanto"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr ""
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
@@ -1861,13 +1861,13 @@ msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "&Phendla"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 msgctxt "@action:inmenu"
 msgid "Lock Tab"
@@ -2389,65 +2389,65 @@ msgid_plural "%v pixels"
 msgstr[0] ""
 msgstr[1] ""
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, fuzzy, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr "Amaphawu emifanekiso encwadi eneenkcukacha yesiko"
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
 msgid "Collapse Group"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "Ex&pand All Threads"
 msgid "Expand Group"
 msgstr "Ya&ndisa Yonke Imisoto"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "Ex&pand All Threads"
 msgid "Expand All Groups"
 msgstr "Ya&ndisa Yonke Imisoto"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
 msgid "Collapse All Groups"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "Ex&pand All Threads"
 msgid "Expand All Threads"
 msgstr "Ya&ndisa Yonke Imisoto"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
 msgid "Collapse All Threads"
 msgstr "Wi&sa Yonke Imisonto"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, fuzzy, kde-format
 msgid "&Move Here"
 msgstr "&Yiya Ku"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, fuzzy, kde-format
 msgid "&Copy Here"
 msgstr "&Khuphela okubhaliweyo"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, fuzzy, kde-format
 msgid "C&ancel"
 msgstr "Irhoxisiwe."

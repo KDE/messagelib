@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-09-19 07:42+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -271,50 +271,50 @@ msgstr "Je lahko podpisano"
 msgid "Ignore if not signed"
 msgstr "Prezrite, če ni podpisano"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, kde-format
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "Izvozi..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "Postavi pravilo"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "Dodaj pravilo..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "Uvozi..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, kde-format
 msgid "No rules found"
 msgstr "Ni najdenih pravil"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "Izvozna pravila"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "Uvozi pravila"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgid "No rules imported."
 msgstr "Ni uvoženih pravil."
@@ -2250,7 +2250,7 @@ msgstr "Nalaganje sporočila ni uspelo: %1."
 msgid "Message not found."
 msgstr "Sporočilo ni bilo najdeno."
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2260,23 +2260,23 @@ msgstr ""
 "Naj odprem prilogo <filename>%1</filename>? <nl/>Upoštevajte, da odpiranje "
 "priloge lahko ogroža varnost vašega sistema."
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "Odprem prilogo?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, kde-format
 msgid "&Open With '%1'"
 msgstr "&Odpri z »%1«"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, kde-format
 msgid "Open &With..."
 msgstr "Odpri &z …"
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "Ne vprašaj več"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2025-06-21 13:08+0300\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -262,50 +262,50 @@ msgstr "Var parakstīt"
 msgid "Ignore if not signed"
 msgstr "Ignorēt, ja nav parakstīta"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, kde-format
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "Eksportēt..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "Konfigurēt noteikumu"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "Pievienot noteikumu..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "Importēt..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, kde-format
 msgid "No rules found"
 msgstr "Nav atrasti noteikumi"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "Eksportēt noteikumus"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "Importēt noteikumus"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgid "No rules imported."
 msgstr "Noteikumi nav importēti."
@@ -2230,7 +2230,7 @@ msgstr "Vēstules ielādēšana neizdevās: %1"
 msgid "Message not found."
 msgstr "Vēstule nav atrasta."
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2240,23 +2240,23 @@ msgstr ""
 "Vai atvērt piesaistni „<filename>%1</filename>“?<nl/>Ievērojiet, ka "
 "piesaistnes atvēršana var apdraudēt sistēmas drošumu."
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "Vai atvērt piesaistni?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, kde-format
 msgid "&Open With '%1'"
 msgstr "&Atvērt ar „%1“"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, kde-format
 msgid "Open &With..."
 msgstr "&Atvērt ar..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "Turpmāk nevaicāt"

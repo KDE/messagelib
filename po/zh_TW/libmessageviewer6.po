@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-09-22 00:13+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -250,50 +250,50 @@ msgstr "可以簽署"
 msgid "Ignore if not signed"
 msgstr "若未簽署則忽略"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, kde-format
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "匯出..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "設定規則"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "新增規則..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, kde-format
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "匯入..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, kde-format
 msgid "No rules found"
 msgstr "找不到規則"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, kde-format
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "匯出規則"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "匯入規則"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, kde-format
 msgid "No rules imported."
 msgstr "未匯入任何規則。"
@@ -2182,7 +2182,7 @@ msgstr "信件載入失敗：%1。"
 msgid "Message not found."
 msgstr "找不到信件。"
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -2192,23 +2192,23 @@ msgstr ""
 "要開啟附件 <filename>%1</filename> 嗎？<nl/>請注意，開啟附件可能會危害您系統"
 "的安全。"
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "開啟附件？"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, kde-format
 msgid "&Open With '%1'"
 msgstr "用 '%1' 開啟附件(&O)"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, kde-format
 msgid "Open &With..."
 msgstr "開啟方式(&W)..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "不要再詢問"

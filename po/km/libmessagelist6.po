@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagelist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2012-12-28 16:26+0700\n"
 "Last-Translator: sutha <sutha@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros>\n"
@@ -211,18 +211,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr ""
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "មិន​ស្គាល់"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr "សកម្មភាព​បច្ចុប្បន្ន ដាក់​ជា​សែ​"
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -233,12 +233,12 @@ msgstr ""
 "នេះ\" អ្នក​នឹង​ឃើញ​សារ​ទាំងអស់​ដែល​បាន​ទទួល​នៅ​ថ្ងៃ​នេះ និង​ខ្សែ​ស្រឡាយ​ទាំងអស់ ដែល​ត្រូវបាន​ធ្វើ​ឲ្យ​សកម្ម​នៅ​"
 "ថ្ងៃ​នេះ ។"
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr "សកម្មភាព​បច្ចុប្បន្ន ធម្មតា"
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
@@ -247,12 +247,12 @@ msgstr ""
 "ទិដ្ឋភាព​នេះ​ប្រើ​ក្រុម​ជួរ​កាលបរិច្ឆេទ​ឆ្លាត ។ សារ​មិនត្រូវបាន​ដាក់​ជា​ខ្សែស្រឡាយ​ទេ ។ ឧទាហរណ៍ នៅ​ក្នុង "
 "\"ថ្ងៃនេះ\" អ្នក​នឹង​ឃើញ​សារ​ទាំងអស់​ដែល​ទទួលបាន​នៅ​ថ្ងៃ​នេះ ។"
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr "សកម្មភាព​តាម​កាលបរិច្ឆេទ ក្រង​ជា​ខ្សែ​ស្រឡាយ"
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -262,12 +262,12 @@ msgstr ""
 "ទិដ្ឋភាព​នេះ​ប្រើ​ក្រុម​ ពី​មួយ​ថ្ងៃ​ទៅ​មួយ​ថ្ងៃ ។ សារ​គឺ​ត្រូវបាន​ក្រង​ជា​ខ្សែ​ស្រឡាយ ។ ឧទាហរណ៍ នៅ​ក្នុង \"ថ្ងៃ​"
 "នេះ\" អ្នក​នឹង​រកឃើញ​សារ​ដែល​ទទួលបាន​នៅ​ថ្ងៃ​នេះ និង​ខ្សែស្រឡាយ​ទាំងអស់​ដែល​បាន​ធ្វើ​ឲ្យ​សកម្ម​នៅ​ថ្ងៃ​នេះ ។"
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr "សកម្មភាព​តាម​កាលបរិច្ឆេទ ធម្មតា"
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
@@ -276,23 +276,23 @@ msgstr ""
 "ទិដ្ឋភាព​នេះ ប្រើ​ក្រុម ពី​មួយ​ថ្ងៃ​ទៅ​មួយ​ថ្ងៃ ។ សារ​មិនត្រូវបាន​ក្រង​ទេ ។ ឧទាហរណ៍ នៅ​ក្នុង \"ថ្ងៃនេះ\" "
 "អ្នក​នឹង​រកឃើញ​សារ​ទាំងអស់​ដែល​ទទួល​បាន​ថ្ងៃ​នេះ ។"
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, kde-format
 msgid "Standard Mailing List"
 msgstr "បញ្ជី​សំបុត្រ​រួម​ស្តង់ដារ"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
 msgstr "នេះ​ជា​ទិដ្ឋភាព​បញ្ជី​សំបុត្រ​រួម​ចាស់ និង​ធម្មតា ៖ គ្មាន​ក្រុម និង​ខ្សែ​ស្រឡាយ​ធំៗ"
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr "ទិដ្ឋភាព​កាលបរិច្ឆេទ​ស្មើ"
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
@@ -300,12 +300,12 @@ msgid ""
 msgstr ""
 "នេះ​ជា​បញ្ជី​សារ​ចាស់ៗ​ និង​ធម្មតា​ដែល​បាន​តម្រៀប​តាម​កាលបរិច្ឆេទ ៖ គ្មាន​ក្រុម និង​គ្មាន​ខ្សែស្រឡាយ​ទេ"
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, kde-format
 msgid "Senders/Receivers, Flat"
 msgstr "អ្នក​ផ្ញើ​/អ្នក​ទទួល ធម្មតា"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
@@ -314,12 +314,12 @@ msgstr ""
 "ទិដ្ឋភាព​នេះ​ដាក់​ក្រុម​សារ​តាម​អ្នក​ផ្ញើ និង​អ្នក​ទទួល (អាស្រ័យលើ​ប្រភេទ​ថត) ។ សារ​គឺ​មិនត្រូវបាន​ក្រង​ជា​ខ្សែ​"
 "ស្រឡាយ​ទេ ។"
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, kde-format
 msgid "Thread Starters"
 msgstr "កម្មវិធី​ចាប់ផ្ដើម​ខ្សែ​ស្រឡាយ"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
@@ -327,58 +327,58 @@ msgid ""
 msgstr ""
 "ទិដ្ឋភាព​នេះ​ដាក់​សារ​ជា​ក្រុម​ក្នុង​​សែស្រឡាយ​ ហើយ​បន្ទាប់​មក​ដាក់​ក្រុម​សែស្រឡាយ​​ដោយ​ចាប់ផ្ដើម​អ្នកប្រើ ។"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr "ក្លាស៊ីក"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr "ស្បែក​ជួរ​ដេក​ទោល ឆប​គ្នា​ខាងក្រោយ និង​សាមញ្ញ"
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "ប្រធាន​បទ"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, kde-format
 msgid "Sender/Receiver"
 msgstr "អ្នកផ្ញើ​/​អ្នកទទួល"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "​អ្នក​ផ្ញើ"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "អ្នកទទួល"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "កាលបរិច្ឆេទ"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, kde-format
 msgid "Most Recent Date"
 msgstr "កាលបរិច្ឆេទ​ថ្មី​បំផុត"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, kde-format
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "ទំហំ"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, fuzzy, kde-format
 #| msgctxt "Attachement indication"
 #| msgid "Attachment"
@@ -386,82 +386,82 @@ msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "​ឯកសារ​ភ្ជាប់"
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, kde-format
 msgid "Read/Unread"
 msgstr "អាន/​មិន​ទាន់​អាន"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, kde-format
 msgid "Replied"
 msgstr "បានឆ្លើយតប"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "សំខាន់"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, kde-format
 msgid "Action Item"
 msgstr "ធាតុ​សកម្មភាព"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, kde-format
 msgid "Spam/Ham"
 msgstr "សារ​ឥតបានការ/សារ​បន្លំ"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
 msgstr "បានឃ្លាំមើល/មិនអើពើ"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "​ការ​អ៊ិនគ្រីប"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, kde-format
 msgid "Signature"
 msgstr "​ហត្ថលេខា"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, kde-format
 msgid "Tag List"
 msgstr "បញ្ជី​ស្លាក"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "Smart"
 msgstr ""
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, fuzzy, kde-format
 #| msgid "A fancy multiline and multi item theme"
 msgid "A smart multiline and multi item theme"
 msgstr "បន្ទាត់​ច្រើន​មាន​ក្បាច់ក្បូរ និង​ស្បែក​ធាតុ​ច្រើន"
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, kde-format
 msgid "Message"
 msgstr "សារ"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, fuzzy, kde-format
 #| msgid "Fancy with Clickable Status"
 msgid "Smart with Clickable Status"
 msgstr "ស្អាត​មាន​ស្ថានភាព​ដែល​អាច​ចុច​បាន"
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, fuzzy, kde-format
 #| msgid ""
 #| "A fancy multiline and multi item theme with a clickable status column"
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr "បន្ទាត់​ច្រើន​ស្អាត និង​ស្បែក​ធាតុ​ច្រើន​ដែល​មាន​ជួរ​ឈរ​ដែល​អាច​ចុច​បាន"
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
 msgid "Status"
 msgstr "​ស្ថានភាព"
@@ -1691,81 +1691,81 @@ msgstr "បិទ​ការ​ស្វែងរក"
 msgid "Sorting"
 msgstr "តម្រៀប​"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr "បើក​ផ្ទាំង​ថ្មី"
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, kde-format
 msgid "New tab"
 msgstr "ផ្ទាំង​ថ្មី"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "បិទ​ផ្ទាំង​បច្ចុប្បន្ន"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, kde-format
 msgid "Close tab"
 msgstr "បិទ​ផ្ទាំង"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, fuzzy, kde-format
 #| msgid "Activate Tab %1"
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr "ធ្វើឲ្យ​ផ្ទាំង %1 សកម្ម"
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, kde-format
 msgid "Show Quick Search Bar"
 msgstr "បង្ហាញ​របារ​ស្វែងរក​រហ័ស​"
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "បញ្ជី​សារ"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, fuzzy, kde-format
 #| msgid "Create new tab"
 msgctxt "@action"
 msgid "Create New Tab"
 msgstr "បង្កើរ​ផ្ទាំង​ថ្មី"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, fuzzy, kde-format
 #| msgid "Activate Next Tab"
 msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "ធ្វើឲ្យ​ផ្ទាំង​បន្ទាប់​សកម្ម"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, fuzzy, kde-format
 #| msgid "Activate Previous Tab"
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr "ធ្វើឲ្យ​ផ្ទាំង​មិន​សកម្ម"
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, fuzzy, kde-format
 #| msgid "Move Tab Left"
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "ផ្លាស់ទី​ផ្ទាំង​ទៅ​ឆ្វេង"
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, fuzzy, kde-format
 #| msgid "Move Tab Right"
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr "ផ្លាស់ទី​ផ្ទាំង​ទៅ​ស្ដាំ"
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Close Tab"
@@ -1773,25 +1773,25 @@ msgctxt "@action"
 msgid "Close Tab"
 msgstr "បិទ​ផ្ទាំង"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "ទទេ"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "បិទ​ផ្ទាំង"
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "បិទ​ផ្ទាំង​ផ្សេងទៀត​ទាំងអស់"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Lock search"
@@ -1799,7 +1799,7 @@ msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "បិទ​ការ​ស្វែងរក"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Lock search"
@@ -2345,55 +2345,55 @@ msgid "%v pixel"
 msgid_plural "%v pixels"
 msgstr[0] "ភីកសែល​"
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr ""
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, kde-format
 msgid "Collapse Group"
 msgstr "វេញ​ក្រុម"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, kde-format
 msgid "Expand Group"
 msgstr "ពន្លា​ក្រុម"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, kde-format
 msgid "Expand All Groups"
 msgstr "ពន្លា​ក្រុម​ទាំងអស់"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, kde-format
 msgid "Collapse All Groups"
 msgstr "វេញ​ក្រុម​ទាំងអស់"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, fuzzy, kde-format
 #| msgid "Expand All Groups"
 msgid "Expand All Threads"
 msgstr "ពន្លា​ក្រុម​ទាំងអស់"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, fuzzy, kde-format
 #| msgid "Collapse All Groups"
 msgid "Collapse All Threads"
 msgstr "វេញ​ក្រុម​ទាំងអស់"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, kde-format
 msgid "&Move Here"
 msgstr "​ផ្លាស់ទី​មក​ទីនេះ"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, kde-format
 msgid "&Copy Here"
 msgstr "​ចម្លង​មក​ទីនេះ"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, kde-format
 msgid "C&ancel"
 msgstr "​បោះបង់"

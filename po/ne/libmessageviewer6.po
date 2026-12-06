@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2007-09-10 16:41+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -293,57 +293,57 @@ msgstr "सन्देश %1 द्वारा चिन्ह लगाइए
 msgid "Ignore if not signed"
 msgstr "सन्देश सूची - मिति फिल्ड"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "खारेज गर्नुहोस्"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, fuzzy, kde-format
 #| msgid "Configure Account"
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "खाता कन्फिगर गर्नुहोस्"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, fuzzy, kde-format
 #| msgid "Add Entry..."
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "प्रविष्टि थप्नुहोस्..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, fuzzy, kde-format
 #| msgid "&Import"
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "आयात"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules found"
 msgstr "हस्ताक्षर फेला परेन"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, fuzzy, kde-format
 #| msgid "Key Export Failed"
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "कुञ्जी निर्यात असफल भयो"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "vCard Import Failed"
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "vCard आयात असफल"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules imported."
@@ -2397,7 +2397,7 @@ msgstr "सन्देश %1 द्वारा चिन्ह लगाइए
 msgid "Message not found."
 msgstr "सन्देश %1 द्वारा चिन्ह लगाइएको थियो ।"
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Open attachment '%1'?\n"
@@ -2410,26 +2410,26 @@ msgstr ""
 "सङ्लग्नता '%1' खोल्नुहुन्छ?\n"
 "याद गर्नुहोस् सङ्लग्नता खोल्दा प्रणालीको सुरक्षा जोखिममा हुन सक्छ ।"
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, fuzzy, kde-format
 #| msgid "Open Attachment?"
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "सङ्लग्नता खोल्नुहुन्छ?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, fuzzy, kde-format
 #| msgid "&Open with '%1'"
 msgid "&Open With '%1'"
 msgstr "'%1' सँग खोल्नुहोस्"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Open With..."
 msgid "Open &With..."
 msgstr "यससँग खोल्नुहोस्..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr ""

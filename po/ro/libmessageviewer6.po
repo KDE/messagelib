@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2025-10-20 10:44+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -295,57 +295,57 @@ msgstr "Mesajul va fi semnat"
 msgid "Ignore if not signed"
 msgstr "Mesajul nu va fi semnat"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:33
+#: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, fuzzy, kde-format
 #| msgid "Export..."
 msgctxt "@action:button"
 msgid "Export..."
 msgstr "Export..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:35
+#: dkim-verify/dkimmanagerulesdialog.cpp:36
 #, fuzzy, kde-format
 #| msgid "Configure Account"
 msgctxt "@title:window"
 msgid "Configure Rule"
 msgstr "Configurare cont"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:46
+#: dkim-verify/dkimmanagerulesdialog.cpp:47
 #, fuzzy, kde-format
 #| msgid "Add G&roup..."
 msgctxt "@action:button"
 msgid "Add Rule..."
 msgstr "Adăugare g&rup..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:51
+#: dkim-verify/dkimmanagerulesdialog.cpp:52
 #, fuzzy, kde-format
 #| msgid "Import..."
 msgctxt "@action:button"
 msgid "Import..."
 msgstr "Import..."
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules found"
 msgstr "Nu am găsit semnătura"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:83
-#: dkim-verify/dkimmanagerulesdialog.cpp:86
+#: dkim-verify/dkimmanagerulesdialog.cpp:84
+#: dkim-verify/dkimmanagerulesdialog.cpp:87
 #, fuzzy, kde-format
 #| msgid "Export Filters"
 msgctxt "@title:window"
 msgid "Export Rules"
 msgstr "Exportă filtre"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:94
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:95
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "Import Filters"
 msgctxt "@title:window"
 msgid "Import Rules"
 msgstr "Importă filtre"
 
-#: dkim-verify/dkimmanagerulesdialog.cpp:97
+#: dkim-verify/dkimmanagerulesdialog.cpp:98
 #, fuzzy, kde-format
 #| msgid "No signature found"
 msgid "No rules imported."
@@ -2387,7 +2387,7 @@ msgstr "Mesajul a fost semnat de %1."
 msgid "Message not found."
 msgstr "Mesaje expediate la %1"
 
-#: widgets/attachmentdialog.cpp:29
+#: widgets/attachmentdialog.cpp:30
 #, fuzzy, kde-kuit-format
 #| msgid ""
 #| "Open attachment '%1'?\n"
@@ -2401,26 +2401,26 @@ msgstr ""
 "Observație: deschiderea unui atașament poate compromite securitatea "
 "sistemului dumneavoastră."
 
-#: widgets/attachmentdialog.cpp:34
+#: widgets/attachmentdialog.cpp:35
 #, fuzzy, kde-format
 #| msgid "Open Attachment?"
 msgctxt "@title:window"
 msgid "Open Attachment?"
 msgstr "Deschidere atașament?"
 
-#: widgets/attachmentdialog.cpp:41
+#: widgets/attachmentdialog.cpp:42
 #, fuzzy, kde-format
 #| msgid "&Open with '%1'"
 msgid "&Open With '%1'"
 msgstr "&Deschide cu „%1”"
 
-#: widgets/attachmentdialog.cpp:48
+#: widgets/attachmentdialog.cpp:49
 #, fuzzy, kde-format
 #| msgid "Open With..."
 msgid "Open &With..."
 msgstr "Deschide cu..."
 
-#: widgets/attachmentdialog.cpp:70
+#: widgets/attachmentdialog.cpp:71
 #, kde-format
 msgid "Do not ask again"
 msgstr "Nu mai întreba"

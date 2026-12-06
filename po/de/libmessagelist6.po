@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagelist6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-09-22 18:45+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -217,18 +217,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr "Im Postausgang"
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "Unbekannt"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr "Aktuelle Aktivität, gruppiert"
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -240,12 +240,12 @@ msgstr ""
 "Nachrichten, die am heutigen Tag angekommen sind, sowie alle Gruppen, in "
 "denen heute eine Nachricht eingegangen ist."
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr "Aktuelle Aktivität, flach"
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
@@ -255,12 +255,12 @@ msgstr ""
 "flach angezeigt. Beispiel: Im Datumsbereich „Heute“ finden Sie alle "
 "Nachrichten, die am heutigen Tag angekommen sind."
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr "Aktivität nach Datum, gruppiert"
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -272,12 +272,12 @@ msgstr ""
 "Nachrichten, die am heutigen Tag angekommen sind, sowie alle Gruppen, in "
 "denen heute eine Nachricht eingegangen ist."
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr "Aktivität nach Datum, flach"
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
@@ -287,12 +287,12 @@ msgstr ""
 "flach angezeigt. Beispiel: Im Datumsbereich „Heute“ finden Sie alle "
 "Nachrichten, die am heutigen Tag angekommen sind."
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, kde-format
 msgid "Standard Mailing List"
 msgstr "Standard-Nachrichtenliste"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
@@ -300,12 +300,12 @@ msgstr ""
 "Dies ist eine einfache, flache Nachrichtenliste: keine Datumsbereiche und "
 "starke Gruppierung."
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr "Flache Datumsansicht"
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
@@ -314,12 +314,12 @@ msgstr ""
 "Dies ist eine einfache, altbekannte Nachrichtenliste, nach Datum sortiert: "
 "keine Datumsbereiche und keine Gruppierung."
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, kde-format
 msgid "Senders/Receivers, Flat"
 msgstr "Absender/Empfänger, flach"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
@@ -328,12 +328,12 @@ msgstr ""
 "Diese Ansicht zeigt Nachrichten gruppiert nach Absender bzw. Empfänger an "
 "(abhängig vom Ordnertyp). Die enthaltenen Nachrichten werden nicht gruppiert."
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, kde-format
 msgid "Thread Starters"
 msgstr "Diskussions-Beginn"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
@@ -342,140 +342,140 @@ msgstr ""
 "Diese Ansicht fasst Nachrichten in Diskussionsgruppen zusammen und gruppiert "
 "diese wiederum nach dem Diskussions-Beginn."
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr "Klassisch"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr ""
 "Ein einfaches, rückwärts-kompatibles Design, welches nur eine Zeile "
 "verwendet."
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "Betreff"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, kde-format
 msgid "Sender/Receiver"
 msgstr "Absender/Empfänger"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "Absender"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "Empfänger"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "Datum"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, kde-format
 msgid "Most Recent Date"
 msgstr "Neuestes Datum"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, kde-format
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "Größe"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, kde-format
 msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "Anhang"
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, kde-format
 msgid "Read/Unread"
 msgstr "Gelesen/Ungelesen"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, kde-format
 msgid "Replied"
 msgstr "Beantwortet"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "Wichtig"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, kde-format
 msgid "Action Item"
 msgstr "Aufgabe"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, kde-format
 msgid "Spam/Ham"
 msgstr "Spam/Ham"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
 msgstr "Überwacht/Ignoriert"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "Verschlüsselung"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, kde-format
 msgid "Signature"
 msgstr "Signatur"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, kde-format
 msgid "Tag List"
 msgstr "Markierungsliste"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "Smart"
 msgstr "Intelligent"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, kde-format
 msgid "A smart multiline and multi item theme"
 msgstr ""
 "Ein intelligentes Design, welches mehrere Zeilen und Objekte verwendet."
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, kde-format
 msgid "Message"
 msgstr "Nachricht"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, kde-format
 msgid "Smart with Clickable Status"
 msgstr "Intelligent mit anklickbarem Status"
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, kde-format
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr ""
 "Ein intelligentes Design, welches mehrere Zeilen und Objekte verwendet und "
 "anklickbare Status-Symbole enthält."
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
 msgid "Status"
 msgstr "Status"
@@ -1645,105 +1645,105 @@ msgstr "(Entsperren)"
 msgid "Sorting"
 msgstr "Sortierung"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr "Neues Unterfenster öffnen"
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, kde-format
 msgid "New tab"
 msgstr "Neues Unterfenster"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "Aktuelles Unterfenster schließen"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, kde-format
 msgid "Close tab"
 msgstr "Unterfenster schließen"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr "Unterfenster %1 aktivieren"
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, kde-format
 msgid "Show Quick Search Bar"
 msgstr "Schnellsuche anzeigen"
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "Nachrichtenliste"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, kde-format
 msgctxt "@action"
 msgid "Create New Tab"
 msgstr "Neues Unterfenster erstellen"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, kde-format
 msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "Nächstes Unterfenster aktivieren"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr "Vorheriges Unterfenster aktivieren"
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr "Unterfenster nach links verschieben"
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr "Unterfenster nach rechts verschieben"
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, kde-format
 msgctxt "@action"
 msgid "Close Tab"
 msgstr "Unterfenster schließen"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "Leer"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "Unterfenster schließen"
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "Alle anderen Unterfenster schließen"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "Unterfenster entsperren"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Lock Tab"
@@ -2257,53 +2257,53 @@ msgid_plural "%v pixels"
 msgstr[0] "%v Pixel"
 msgstr[1] "%v Pixel"
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr "Alle"
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, kde-format
 msgid "Collapse Group"
 msgstr "Gruppe einklappen"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, kde-format
 msgid "Expand Group"
 msgstr "Gruppe aufklappen"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, kde-format
 msgid "Expand All Groups"
 msgstr "Alle Gruppen aufklappen"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, kde-format
 msgid "Collapse All Groups"
 msgstr "Alle Gruppen einklappen"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, kde-format
 msgid "Expand All Threads"
 msgstr "Alle Gruppen aufklappen"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, kde-format
 msgid "Collapse All Threads"
 msgstr "Alle Gruppen einklappen"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, kde-format
 msgid "&Move Here"
 msgstr "Hierher &verschieben"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, kde-format
 msgid "&Copy Here"
 msgstr "Hierher &kopieren"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, kde-format
 msgid "C&ancel"
 msgstr "&Abbrechen"

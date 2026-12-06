@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2025-03-03 20:07+0700\n"
 "Last-Translator: Pongsakorn S. <kde@xerusion.me>\n"
 "Language-Team: Thai\n"
@@ -213,18 +213,18 @@ msgctxt "Status of an item"
 msgid "Queued"
 msgstr "อยู่ในคิวแล้ว"
 
-#: core/manager.cpp:35 core/model.cpp:335
+#: core/manager.cpp:36 core/model.cpp:335
 #, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
 msgstr "ไม่ทราบ"
 
-#: core/manager.cpp:204
+#: core/manager.cpp:209
 #, kde-format
 msgid "Current Activity, Threaded"
 msgstr "มีกิจกรรมในปัจจุบัน, มีการจัดเธรด"
 
-#: core/manager.cpp:205
+#: core/manager.cpp:210
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are threaded. So for "
@@ -234,12 +234,12 @@ msgstr ""
 "ส่วนนี้จะแสดงกลุ่มต่าง ๆ ตามช่วงวันที่ และจดหมายต่าง ๆ จะถูกจัดเธรด ตัวอย่างเช่น ใน \"วันนี้\" "
 "คุณจะค้นจดหมายทั้งหมดที่ได้รับมาภายในวันนี้ และเธรดทั้งหมดที่มีการโต้ตอบกันในวันนี้"
 
-#: core/manager.cpp:217
+#: core/manager.cpp:222
 #, kde-format
 msgid "Current Activity, Flat"
 msgstr "มีกิจกรรมในปัจจุบัน, ไม่มีการจัดเธรด"
 
-#: core/manager.cpp:218
+#: core/manager.cpp:223
 #, kde-format
 msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
@@ -248,12 +248,12 @@ msgstr ""
 "ส่วนนี้จะแสดงกลุ่มต่าง ๆ ตามช่วงวันที่ ส่วนจดหมายต่าง ๆ จะไม่ถูกจัดเธรด ตัวอย่างเช่น ใน \"วันนี้"
 "\" คุณจะค้นจดหมายทั้งหมดที่ได้รับมาภายในวันนี้"
 
-#: core/manager.cpp:229
+#: core/manager.cpp:234
 #, kde-format
 msgid "Activity by Date, Threaded"
 msgstr "มีกิจกรรมตามวันที่, มีการจัดเธรด"
 
-#: core/manager.cpp:230
+#: core/manager.cpp:235
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are threaded. So for example, in "
@@ -263,12 +263,12 @@ msgstr ""
 "ส่วนนี้จะแสดงกลุ่มต่าง ๆ แบ่งกลุ่มแบบวันต่อวัน ส่วนจดหมายต่าง ๆ จะถูกจัดเธรด ตัวอย่างเช่น ใน "
 "\"วันนี้\" คุณจะค้นจดหมายทั้งหมดที่ได้รับมาภายในวันนี้ และเธรดทั้งหมดที่มีการโต้ตอบกันในวันนี้"
 
-#: core/manager.cpp:242
+#: core/manager.cpp:247
 #, kde-format
 msgid "Activity by Date, Flat"
 msgstr "มีกิจกรรมตามวันที่, ไม่มีการจัดเธรด"
 
-#: core/manager.cpp:243
+#: core/manager.cpp:248
 #, kde-format
 msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
@@ -277,24 +277,24 @@ msgstr ""
 "ส่วนนี้จะแสดงกลุ่มต่าง ๆ แบ่งกลุ่มแบบวันต่อวัน ส่วนจดหมายต่าง ๆ จะไม่ถูกจัดเธรด ตัวอย่างเช่น ใน "
 "\"วันนี้\" คุณจะค้นจดหมายทั้งหมดที่ได้รับมาภายในวันนี้"
 
-#: core/manager.cpp:254
+#: core/manager.cpp:259
 #, kde-format
 msgid "Standard Mailing List"
 msgstr "จดหมายเวียนมาตรฐาน"
 
-#: core/manager.cpp:255
+#: core/manager.cpp:260
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
 msgstr ""
 "นี่เป็นการแสดงจดหมายเวียนแบบธรรมดาและดั้งเดิม: ไม่มีการจัดกลุ่มใด ๆ และมีการจัดเธรดหนักมาก"
 
-#: core/manager.cpp:264
+#: core/manager.cpp:269
 #, kde-format
 msgid "Flat Date View"
 msgstr "แสดงตามวันที่แบบปกติ"
 
-#: core/manager.cpp:265
+#: core/manager.cpp:270
 #, kde-format
 msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
@@ -302,12 +302,12 @@ msgid ""
 msgstr ""
 "นี่เป็นการแสดงจดหมายแบบธรรมดาและดั้งเดิมโดยเรียงลำดับตามวันที่: ไม่มีการจัดกลุ่มและจัดเธรดใด ๆ"
 
-#: core/manager.cpp:276
+#: core/manager.cpp:281
 #, kde-format
 msgid "Senders/Receivers, Flat"
 msgstr "ผู้ส่ง/ผู้รับ, ไม่มีการจัดเธรด"
 
-#: core/manager.cpp:277
+#: core/manager.cpp:282
 #, kde-format
 msgid ""
 "This view groups the messages by senders or receivers (depending on the "
@@ -316,70 +316,70 @@ msgstr ""
 "ส่วนนี้จะแสดงกลุ่มต่าง ๆ ของจดหมายตามผู้ส่งหรือผู้รับ (ขึ้นอยู่กับประเภทของโฟลเดอร์) "
 "ส่วนจดหมายต่าง ๆ จะไม่ถูกจัดเธรด"
 
-#: core/manager.cpp:288
+#: core/manager.cpp:293
 #, kde-format
 msgid "Thread Starters"
 msgstr "ผู้เริ่มต้นเธรด"
 
-#: core/manager.cpp:289
+#: core/manager.cpp:294
 #, kde-format
 msgid ""
 "This view groups the messages in threads and then groups the threads by the "
 "starting user."
 msgstr "ส่วนนี้จะแสดงกลุ่มต่าง ๆ ของจดหมายในเธรด และจัดกลุ่มเธรดตามผู้ใช้ที่เป็นผู้เริ่ม"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
 msgstr "คลาสสิก"
 
-#: core/manager.cpp:566
+#: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
 msgstr "ธีมที่เรียบง่าย, เข้ากันได้กับรุ่นเก่า และใช้แถวเดียว"
 
-#: core/manager.cpp:570
+#: core/manager.cpp:579
 #, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "เรื่อง"
 
-#: core/manager.cpp:603 core/theme.cpp:115
+#: core/manager.cpp:612 core/theme.cpp:115
 #, kde-format
 msgid "Sender/Receiver"
 msgstr "ผู้ส่ง/ผู้รับ"
 
-#: core/manager.cpp:610
+#: core/manager.cpp:619
 #, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
 msgstr "ผู้ส่ง"
 
-#: core/manager.cpp:612
+#: core/manager.cpp:621
 #, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
 msgstr "ผู้รับ"
 
-#: core/manager.cpp:618
+#: core/manager.cpp:627
 #, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "วันที่"
 
-#: core/manager.cpp:620
+#: core/manager.cpp:629
 #, kde-format
 msgid "Most Recent Date"
 msgstr "วันที่เมื่อไม่นานนี้"
 
-#: core/manager.cpp:626
+#: core/manager.cpp:635
 #, kde-format
 msgctxt "Size of a message"
 msgid "Size"
 msgstr "ขนาด"
 
-#: core/manager.cpp:628
+#: core/manager.cpp:637
 #, fuzzy, kde-format
 #| msgctxt "Attachement indication"
 #| msgid "Attachment"
@@ -387,85 +387,85 @@ msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "สิ่งที่แนบมาด้วย"
 
-#: core/manager.cpp:634
+#: core/manager.cpp:643
 #, fuzzy, kde-format
 #| msgid "New/Unread"
 msgid "Read/Unread"
 msgstr "ใหม่/ยังไม่ได้อ่าน"
 
-#: core/manager.cpp:639
+#: core/manager.cpp:648
 #, kde-format
 msgid "Replied"
 msgstr "ตอบกลับแล้ว"
 
-#: core/manager.cpp:641
+#: core/manager.cpp:650
 #, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "จดหมายสำคัญ"
 
-#: core/manager.cpp:647
+#: core/manager.cpp:656
 #, kde-format
 msgid "Action Item"
 msgstr "รายการการกระทำ"
 
-#: core/manager.cpp:652
+#: core/manager.cpp:661
 #, kde-format
 msgid "Spam/Ham"
 msgstr "สแปม/อาจเป็นสแปม"
 
-#: core/manager.cpp:654
+#: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
 msgstr "ติดตามดู/ไม่สนใจ"
 
-#: core/manager.cpp:659
+#: core/manager.cpp:668
 #, kde-format
 msgid "Encryption"
 msgstr "การเข้ารหัส"
 
-#: core/manager.cpp:660
+#: core/manager.cpp:669
 #, kde-format
 msgid "Signature"
 msgstr "ลายเซ็น"
 
-#: core/manager.cpp:661
+#: core/manager.cpp:670
 #, kde-format
 msgid "Tag List"
 msgstr "รายการป้ายกำกับ"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, fuzzy, kde-format
 #| msgctxt "View->attachments->"
 #| msgid "&Smart"
 msgid "Smart"
 msgstr "ตามแบบที่กำหนด"
 
-#: core/manager.cpp:669
+#: core/manager.cpp:678
 #, fuzzy, kde-format
 #| msgid "A fancy multiline and multi item theme"
 msgid "A smart multiline and multi item theme"
 msgstr "ธีมแฟนซีแบบหลายบรรทัดและหลายรายการ"
 
-#: core/manager.cpp:673
+#: core/manager.cpp:682
 #, kde-format
 msgid "Message"
 msgstr "จดหมาย"
 
-#: core/manager.cpp:754
+#: core/manager.cpp:763
 #, fuzzy, kde-format
 #| msgid "Fancy with Clickable Status"
 msgid "Smart with Clickable Status"
 msgstr "แฟนซีพร้อมด้วยสถานะที่คลิกได้"
 
-#: core/manager.cpp:755
+#: core/manager.cpp:764
 #, fuzzy, kde-format
 #| msgid ""
 #| "A fancy multiline and multi item theme with a clickable status column"
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr "ธีมแฟนซีแบบหลายบรรทัดและหลายรายการ พร้อมด้วยคอลัมน์สถานะที่สามารถคลิกได้"
 
-#: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
+#: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
 msgid "Status"
 msgstr "สถานะ"
@@ -1731,49 +1731,49 @@ msgstr "ค้นหาล่าสุด"
 msgid "Sorting"
 msgstr "การเรียงลำดับ"
 
-#: pane.cpp:127
+#: pane.cpp:128
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
 msgstr "เปิดแท็บใหม่"
 
-#: pane.cpp:129
+#: pane.cpp:130
 #, fuzzy, kde-format
 #| msgid "New Value"
 msgid "New tab"
 msgstr "ค่าใหม่"
 
-#: pane.cpp:139
+#: pane.cpp:140
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
 msgstr "ปิดแท็บปัจจุบัน"
 
-#: pane.cpp:141
+#: pane.cpp:142
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Close Tab"
 msgid "Close tab"
 msgstr "ปิดแท็บ"
 
-#: pane.cpp:187
+#: pane.cpp:188
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
 msgstr ""
 
-#: pane.cpp:207
+#: pane.cpp:208
 #, fuzzy, kde-format
 #| msgid "Show Quick Search"
 msgid "Show Quick Search Bar"
 msgstr "แสดงแถบค้นหาด่วน"
 
-#: pane.cpp:228
+#: pane.cpp:229
 #, kde-format
 msgid "Message List"
 msgstr "รายการจดหมาย"
 
-#: pane.cpp:234
+#: pane.cpp:235
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Open a new tab"
@@ -1781,7 +1781,7 @@ msgctxt "@action"
 msgid "Create New Tab"
 msgstr "เปิดแท็บใหม่"
 
-#: pane.cpp:265
+#: pane.cpp:266
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Open a new tab"
@@ -1789,25 +1789,25 @@ msgctxt "@action"
 msgid "Activate Next Tab"
 msgstr "เปิดแท็บใหม่"
 
-#: pane.cpp:275
+#: pane.cpp:276
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
 msgstr ""
 
-#: pane.cpp:287
+#: pane.cpp:288
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
 msgstr ""
 
-#: pane.cpp:295
+#: pane.cpp:296
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
 msgstr ""
 
-#: pane.cpp:305
+#: pane.cpp:306
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Close Tab"
@@ -1815,32 +1815,32 @@ msgctxt "@action"
 msgid "Close Tab"
 msgstr "ปิดแท็บ"
 
-#: pane.cpp:528 pane.cpp:830
+#: pane.cpp:529 pane.cpp:831
 #, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
 msgstr "ว่าง"
 
-#: pane.cpp:719
+#: pane.cpp:720
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
 msgstr "ปิดแท็บ"
 
-#: pane.cpp:723
+#: pane.cpp:724
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
 msgstr "ปิดแท็บอื่น ๆ ทั้งหมด"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 #| msgid "Last Search"
 msgctxt "@action:inmenu"
 msgid "Unlock Tab"
 msgstr "ค้นหาล่าสุด"
 
-#: pane.cpp:728
+#: pane.cpp:729
 #, fuzzy, kde-format
 #| msgid "Last Search"
 msgctxt "@action:inmenu"
@@ -2392,7 +2392,7 @@ msgid "%v pixel"
 msgid_plural "%v pixels"
 msgstr[0] " พิกเซล"
 
-#: widget.cpp:211
+#: widget.cpp:212
 #, fuzzy, kde-format
 #| msgctxt "Permissions"
 #| msgid "All"
@@ -2400,53 +2400,53 @@ msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr "ทั้งหมด"
 
-#: widget.cpp:348
+#: widget.cpp:353
 #, fuzzy, kde-format
 #| msgid "Collapse All Groups"
 msgid "Collapse Group"
 msgstr "ย่อเก็บกลุ่มทั้งหมด"
 
-#: widget.cpp:351
+#: widget.cpp:356
 #, fuzzy, kde-format
 #| msgid "Expand All Groups"
 msgid "Expand Group"
 msgstr "ขยายกลุ่มทั้งหมด"
 
-#: widget.cpp:357
+#: widget.cpp:362
 #, kde-format
 msgid "Expand All Groups"
 msgstr "ขยายกลุ่มทั้งหมด"
 
-#: widget.cpp:360
+#: widget.cpp:365
 #, kde-format
 msgid "Collapse All Groups"
 msgstr "ย่อเก็บกลุ่มทั้งหมด"
 
-#: widget.cpp:364
+#: widget.cpp:369
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "Ex&pand All Threads"
 msgid "Expand All Threads"
 msgstr "ขยายเธรดทั้งหมด"
 
-#: widget.cpp:366
+#: widget.cpp:371
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
 msgid "Collapse All Threads"
 msgstr "ย่อเก็บเธรดทั้งหมด"
 
-#: widget.cpp:425
+#: widget.cpp:430
 #, kde-format
 msgid "&Move Here"
 msgstr "ย้าย&มาไว้ที่นี่"
 
-#: widget.cpp:426
+#: widget.cpp:431
 #, kde-format
 msgid "&Copy Here"
 msgstr "&คัดลอกไว้ที่นี่"
 
-#: widget.cpp:428
+#: widget.cpp:433
 #, kde-format
 msgid "C&ancel"
 msgstr "&ยกเลิก"
