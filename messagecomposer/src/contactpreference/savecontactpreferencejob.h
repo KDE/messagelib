@@ -20,7 +20,7 @@ namespace MessageComposer
 {
 class SaveContactPreferenceJobPrivate;
 
-/*! \class SaveContactPreferenceJob
+/*! \class MessageComposer::SaveContactPreferenceJob
     \inheaderfile savecontactpreferencejob.h
     \brief Asynchronous job to save a contact's cryptographic preferences.
     \inmodule MessageComposer

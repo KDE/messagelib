@@ -124,7 +124,7 @@ public:
     };
 
     /*!
-     * \enum ThreadingStatus
+     * \enum MessageList::Core::MessageItem::ThreadingStatus
      * \brief The threading status of the message.
      */
     enum ThreadingStatus {
@@ -135,7 +135,7 @@ public:
     };
 
     /*!
-     * \enum EncryptionState
+     * \enum MessageList::Core::MessageItem::EncryptionState
      * \brief The encryption state of the message.
      */
     enum EncryptionState {
@@ -146,7 +146,7 @@ public:
     };
 
     /*!
-     * \enum SignatureState
+     * \enum MessageList::Core::MessageItem::SignatureState
      * \brief The signature state of the message.
      */
     enum SignatureState {

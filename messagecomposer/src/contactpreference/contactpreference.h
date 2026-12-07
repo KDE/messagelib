@@ -18,7 +18,7 @@ class Addressee;
 
 namespace MessageComposer
 {
-/*! \class ContactPreference
+/*! \class MessageComposer::ContactPreference
     \inheaderfile contactpreference.h
     \brief Represents cryptographic preferences for a contact.
     \inmodule MessageComposer

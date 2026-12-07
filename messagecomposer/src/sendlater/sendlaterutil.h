@@ -10,7 +10,7 @@
 
 namespace MessageComposer
 {
-/*! \namespace SendLaterUtil
+/*! \namespace MessageComposer::SendLaterUtil
     \inmodule MessageComposer
     \brief Utility functions for delayed message sending.
 

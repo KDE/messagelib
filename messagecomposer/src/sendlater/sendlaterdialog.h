@@ -22,7 +22,7 @@ namespace MessageComposer
 {
 class SendLaterInfo;
 
-/*! \class SendLaterDialog
+/*! \class MessageComposer::SendLaterDialog
     \inheaderfile sendlaterdialog.h
     \brief Dialog for configuring delayed message sending.
     \inmodule MessageComposer
@@ -35,7 +35,7 @@ class MESSAGECOMPOSER_EXPORT SendLaterDialog : public QDialog
 {
     Q_OBJECT
 public:
-    /*! \enum SendLaterAction
+    /*! \enum MessageComposer::SendLaterDialog::SendLaterAction
         Actions that can be performed in the send-later dialog.
     */
     enum SendLaterAction : uint8_t {

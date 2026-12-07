@@ -19,6 +19,8 @@ class MESSAGECORE_EXPORT DKIMManagerKeyModel : public QAbstractListModel
 {
     Q_OBJECT
 public:
+    /*!
+     */
     enum DKIMManagerKeyRoles {
         DomainRole,
         SelectorRole,

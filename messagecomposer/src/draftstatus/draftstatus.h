@@ -13,7 +13,7 @@
 namespace MessageComposer
 {
 
-/*! \class DraftEncryptionState
+/*! \class MessageComposer::DraftEncryptionState
     \inheaderfile draftstatus.h
     \brief Manages the encryption state of a draft message.
     \inmodule MessageComposer
@@ -46,7 +46,7 @@ private:
     const std::shared_ptr<KMime::Message> mMsg;
 };
 
-/*! \class DraftSignatureState
+/*! \class MessageComposer::DraftSignatureState
     \inheaderfile draftstatus.h
     \brief Manages the signature state of a draft message.
     \inmodule MessageComposer
@@ -79,7 +79,7 @@ private:
     const std::shared_ptr<KMime::Message> mMsg;
 };
 
-/*! \class DraftCryptoMessageFormatState
+/*! \class MessageComposer::DraftCryptoMessageFormatState
     \inheaderfile draftstatus.h
     \brief Manages the crypto message format state of a draft message.
     \inmodule MessageComposer

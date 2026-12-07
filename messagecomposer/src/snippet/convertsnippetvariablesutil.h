@@ -12,7 +12,7 @@
 
 namespace MessageComposer
 {
-/*! \namespace ConvertSnippetVariablesUtil
+/*! \namespace MessageComposer::ConvertSnippetVariablesUtil
     \inmodule MessageComposer
     \brief Utilities for converting snippet template variables to their values.
 
@@ -22,7 +22,7 @@ namespace MessageComposer
 */
 namespace ConvertSnippetVariablesUtil
 {
-/*! \enum VariableType
+/*! \enum MessageComposer::ConvertSnippetVariablesUtil::VariableType
     \brief Enumeration of template variables supported in message snippets.
 
     These variables can be used in message templates and will be replaced with

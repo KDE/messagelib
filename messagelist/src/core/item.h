@@ -39,7 +39,7 @@ class Item
 
 public:
     /*!
-     * \enum Type
+     * \enum MessageList::Core::Item::Type
      * \brief The type of the Item.
      */
     enum Type : uint8_t {
@@ -49,7 +49,7 @@ public:
     };
 
     /*!
-     * \enum InitialExpandStatus
+     * \enum MessageList::Core::Item::InitialExpandStatus
      * \brief Specifies the initial expand status for the item that should be applied
      * when it's attached to the viewable tree. Needed as a workaround for
      * QTreeView limitations in handling item expansion.
