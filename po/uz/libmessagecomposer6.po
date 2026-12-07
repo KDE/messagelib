@@ -1,0 +1,2399 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libmessagecomposer6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: attachment/attachmentcontrollerbase.cpp:161
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to compress attachment"
+msgstr "Ilovani siqib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:172
+#, kde-format
+msgid ""
+"The compressed attachment is larger than the original. Do you want to keep "
+"the original one?"
+msgstr ""
+"Siqilgan ilova asl nusxadan kattaroq. Asl nusxani saqlab qolişni istaysizmi?"
+
+#: attachment/attachmentcontrollerbase.cpp:175
+#, kde-format
+msgctxt "Do not compress"
+msgid "Keep"
+msgstr "Qoldiriş"
+
+#: attachment/attachmentcontrollerbase.cpp:176
+#, kde-format
+msgctxt "@action:button"
+msgid "Compress"
+msgstr "Siqiş (arxivlaş)"
+
+#: attachment/attachmentcontrollerbase.cpp:195
+#: attachment/attachmentcontrollerbase.cpp:886
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to attach file"
+msgstr "Faylni ilova qilib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:272
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to reload attachment"
+msgstr "Ilovani qayta yuklab bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:330
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to attach public key"
+msgstr "Oçiq kalitni ilova qilib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:344
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to attach vCard"
+msgstr "vCard ni ilova qilib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:357
+#, kde-format
+msgctxt "@title:window"
+msgid "Failed to attach text from clipboard"
+msgstr "Almaşuv buferidan matnni ilova qilib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:419
+#, kde-format
+msgctxt "@action"
+msgid "Attach &Public Key..."
+msgstr "&Oçiq kalitni ilova qiliş..."
+
+#: attachment/attachmentcontrollerbase.cpp:422
+#, kde-format
+msgctxt "@action"
+msgid "Attach &My Public Key"
+msgstr "&Mening oçiq kalitimni ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:425
+#: attachment/attachmentcontrollerbase.cpp:430
+#: attachment/attachmentcontrollerbase.cpp:436
+#: attachment/attachmentcontrollerbase.cpp:445
+#, kde-format
+msgid "Attach"
+msgstr "Ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:429
+#, kde-format
+msgid "&Attach File..."
+msgstr "&Faylni ilova qiliş..."
+
+#: attachment/attachmentcontrollerbase.cpp:431
+#, kde-format
+msgid "Add Attachment..."
+msgstr "Biriktirma qöşiş..."
+
+#: attachment/attachmentcontrollerbase.cpp:435
+#, kde-format
+msgid "&Attach Directory..."
+msgstr "&Jildni ilova qiliş..."
+
+#: attachment/attachmentcontrollerbase.cpp:439
+#, kde-format
+msgctxt "@action"
+msgid "Attach Own vCard"
+msgstr "Öz vCard ini ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:440
+#, kde-format
+msgid "Own vCard"
+msgstr "Öz vCard i"
+
+#: attachment/attachmentcontrollerbase.cpp:444
+#, kde-format
+msgid "&Attach vCards..."
+msgstr "&vCard larni ilova qiliş..."
+
+#: attachment/attachmentcontrollerbase.cpp:448
+#, kde-format
+msgid "&Attach Text From Clipboard..."
+msgstr "&Almaşuv buferidan matn ilova qiliş..."
+
+#: attachment/attachmentcontrollerbase.cpp:449
+#, kde-format
+msgid "Attach Text From Clipboard"
+msgstr "Almaşuv buferidan matn ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:461
+#, kde-format
+msgid "&Remove Attachment"
+msgstr "Ilovani &olib taşlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:462
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:470
+#, kde-format
+msgctxt "to view"
+msgid "View"
+msgstr "Köriniş"
+
+#: attachment/attachmentcontrollerbase.cpp:475
+#, kde-format
+msgctxt "to edit"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:480
+#, kde-format
+msgctxt "@action"
+msgid "Edit With..."
+msgstr "Bu bilan tahrirlaş..."
+
+#: attachment/attachmentcontrollerbase.cpp:485
+#, kde-format
+msgid "&Save Attachment As..."
+msgstr "Ilovani &bu nom bilan saqlaş..."
+
+#: attachment/attachmentcontrollerbase.cpp:486
+#, kde-format
+msgid "Save As..."
+msgstr "Boşqa nom bilan saqlaş..."
+
+#: attachment/attachmentcontrollerbase.cpp:494
+#, kde-format
+msgctxt "@action"
+msgid "Attachment Pr&operties..."
+msgstr "Ilova &xossalari..."
+
+#: attachment/attachmentcontrollerbase.cpp:495
+#, kde-format
+msgctxt "@action"
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: attachment/attachmentcontrollerbase.cpp:503
+#, kde-format
+msgctxt "@action"
+msgid "Select All"
+msgstr "Hammasini tanlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:506
+#, kde-format
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: attachment/attachmentcontrollerbase.cpp:629
+#: attachment/attachmentcontrollerbase.cpp:682
+#, kde-format
+msgid "KMail was unable to write the attachment to a temporary file."
+msgstr "KMail ilovani vaqtinçalik faylga yoza olmadi."
+
+#: attachment/attachmentcontrollerbase.cpp:630
+#: attachment/attachmentcontrollerbase.cpp:639
+#, kde-format
+msgctxt "@title:window"
+msgid "Unable to open attachment"
+msgstr "Ilovani oçib bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:683 attachment/editorwatcher.cpp:202
+#, kde-format
+msgctxt "@title:window"
+msgid "Unable to edit attachment"
+msgstr "Ilovani tahrirlab bölmadi"
+
+#: attachment/attachmentcontrollerbase.cpp:723
+#, kde-format
+msgid "unnamed"
+msgstr "nomsiz"
+
+#: attachment/attachmentcontrollerbase.cpp:726
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Attachment As"
+msgstr "Biriktirmani boşqa nom bilan saqlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:749
+#, kde-format
+msgid ""
+"File %1 exists.\n"
+"Do you want to replace it?"
+msgstr ""
+"%1 fayli mavjud.\n"
+"Uni almaştirişni istaysizmi?"
+
+#: attachment/attachmentcontrollerbase.cpp:750
+#, kde-format
+msgctxt "@title:window"
+msgid "Save to File"
+msgstr "Faylga saqlaş"
+
+#: attachment/attachmentcontrollerbase.cpp:751
+#, kde-format
+msgctxt "@action:button"
+msgid "&Replace"
+msgstr "&Almaştiriş"
+
+#: attachment/attachmentcontrollerbase.cpp:778
+#: attachment/attachmentcontrollerbase.cpp:855
+#, kde-format
+msgid "Do you really want to attach this directory \"%1\"?"
+msgstr "Haqiqatan ham \"%1\" jildini ilova qilişni istaysizmi?"
+
+#: attachment/attachmentcontrollerbase.cpp:779
+#: attachment/attachmentcontrollerbase.cpp:856
+#, kde-format
+msgctxt "@title:window"
+msgid "Attach directory"
+msgstr "Jildni ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:780
+#: attachment/attachmentcontrollerbase.cpp:857
+#, kde-format
+msgctxt "@action:button"
+msgid "Attach"
+msgstr "Ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:815
+#, kde-format
+msgctxt "@title:window"
+msgid "Attach Directory"
+msgstr "Jildni ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:823
+#, kde-format
+msgctxt "@title:window"
+msgid "Attach File"
+msgstr "Faylni ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:910
+#, kde-format
+msgid "Attach Public OpenPGP Key"
+msgstr "Oçiq OpenPGP kalitini ilova qiliş"
+
+#: attachment/attachmentcontrollerbase.cpp:911
+#, kde-format
+msgid "Select the public key which should be attached."
+msgstr "Ilova qilinişi kerak bölgan oçiq kalitni tanlang."
+
+#: attachment/attachmentmodel.cpp:122
+#, kde-format
+msgid "unnamed attachment"
+msgstr "nomsiz ilova"
+
+#: attachment/attachmentmodel.cpp:256
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Name: %1<br>Size: %2<br>Encoding: %3<br>MimeType=%4"
+msgstr "Nomi: %1<br>Ölçami: %2<br>Kodlaş: %3<br>MIME turi=%4"
+
+#: attachment/attachmentmodel.cpp:439
+#, kde-format
+msgctxt "@title column attachment name."
+msgid "Name"
+msgstr "Nomi"
+
+#: attachment/attachmentmodel.cpp:441
+#, kde-format
+msgctxt "@title column attachment size."
+msgid "Size"
+msgstr "Ölçami"
+
+#: attachment/attachmentmodel.cpp:443
+#, kde-format
+msgctxt "@title column attachment encoding."
+msgid "Encoding"
+msgstr "Kodlaş"
+
+#: attachment/attachmentmodel.cpp:445
+#, kde-format
+msgctxt "@title column attachment type."
+msgid "Type"
+msgstr "Turi"
+
+#: attachment/attachmentmodel.cpp:447
+#, kde-format
+msgctxt "@title column attachment compression checkbox."
+msgid "Compress"
+msgstr "Siqiş (arxivlaş)"
+
+#: attachment/attachmentmodel.cpp:449
+#, kde-format
+msgctxt "@title column attachment encryption checkbox."
+msgid "Encrypt"
+msgstr "Şifrlaş"
+
+#: attachment/attachmentmodel.cpp:451
+#, kde-format
+msgctxt "@title column attachment signed checkbox."
+msgid "Sign"
+msgstr "Imzolaş"
+
+#: attachment/attachmentmodel.cpp:453
+#, kde-format
+msgctxt "@title column attachment inlined checkbox."
+msgid "Suggest Automatic Display"
+msgstr "Avtomatik körsatişni taklif qiliş"
+
+#: attachment/editorwatcher.cpp:66
+#, kde-format
+msgid "Edit with:"
+msgstr "Bu bilan tahrirlaş:"
+
+#: attachment/editorwatcher.cpp:200
+#, kde-format
+msgid ""
+"KMail is unable to detect when the chosen editor is closed. To avoid data "
+"loss, editing the attachment will be aborted."
+msgstr ""
+"KMail tanlangan muharrir qaçon yopilişini aniqlay olmadi. Maʼlumotlar "
+"yöqolişining oldini oliş uçun ilovani tahrirlaş bekor qilinadi."
+
+#: composer/composerviewbase.cpp:355
+#, kde-format
+msgid "&Keep markup, do not sign/encrypt"
+msgstr "&Belgilarni saqlaş, imzolamaslik/şifrlamaslik"
+
+#: composer/composerviewbase.cpp:355
+#, kde-format
+msgid "&Keep markup, do not encrypt"
+msgstr "&Belgilarni saqlaş, şifrlamaslik"
+
+#: composer/composerviewbase.cpp:355
+#, kde-format
+msgid "&Keep markup, do not sign"
+msgstr "&Belgilarni saqlaş, imzolamaslik"
+
+#: composer/composerviewbase.cpp:356
+#, kde-format
+msgid "Sign/Encrypt (delete markup)"
+msgstr "Imzolaş/Şifrlaş (belgilarni öçiriş)"
+
+#: composer/composerviewbase.cpp:356
+#, kde-format
+msgid "Encrypt (delete markup)"
+msgstr "Şifrlaş (belgilarni öçiriş)"
+
+#: composer/composerviewbase.cpp:356
+#, kde-format
+msgid "Sign (delete markup)"
+msgstr "Imzolaş (belgilarni öçiriş)"
+
+#: composer/composerviewbase.cpp:358
+#, kde-format
+msgid ""
+"<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
+"you want to delete your markup?</p></qt>"
+msgstr ""
+"<qt><p>HTML xabarlarni içki imzolaş/şifrlaşning iloji yöq;</"
+"p><p>belgilaringizni öçirişni istaysizmi?</p></qt>"
+
+#: composer/composerviewbase.cpp:360
+#, kde-format
+msgctxt "@title:window"
+msgid "Sign/Encrypt Message?"
+msgstr "Xabar imzolansinmi/şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:536
+#, kde-format
+msgid "It was not possible to create a message composer."
+msgstr "Xabar tuzuvçini yaratib bölmadi."
+
+#: composer/composerviewbase.cpp:546
+#, kde-format
+msgid "Do you want to resize images?"
+msgstr "Tasvirlar ölçamini özgartirişni istaysizmi?"
+
+#: composer/composerviewbase.cpp:547
+#, kde-format
+msgctxt "@title:window"
+msgid "Auto Resize Images"
+msgstr "Tasvirlar ölçamini avtomatik özgartiriş"
+
+#: composer/composerviewbase.cpp:548
+#, kde-format
+msgctxt "@action:button"
+msgid "Auto Resize"
+msgstr "Avtomatik ölçam"
+
+#: composer/composerviewbase.cpp:549
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Resize"
+msgstr "Ölçamini özgartirmaslik"
+
+#: composer/composerviewbase.cpp:754
+#, kde-format
+msgctxt "@title:window"
+msgid "OpenPGP Key Expired"
+msgstr "OpenPGP kalitining muddati tugagan"
+
+#: composer/composerviewbase.cpp:754
+#, kde-format
+msgctxt "@title:window"
+msgid "S/MIME Certificate Expired"
+msgstr "S/MIME sertifikatining muddati tugagan"
+
+#: composer/composerviewbase.cpp:756
+#, kde-format
+msgctxt "@title:window"
+msgid "OpenPGP Key Expires Soon"
+msgstr "OpenPGP kalitining muddati tez orada tugaydi"
+
+#: composer/composerviewbase.cpp:757
+#, kde-format
+msgctxt "@title:window"
+msgid "S/MIME Certificate Expires Soon"
+msgstr "S/MIME sertifikatining muddati tez orada tugaydi"
+
+#: composer/composerviewbase.cpp:831 composer/composerviewbase.cpp:845
+#: composer/composerviewbase.cpp:877
+#, kde-format
+msgid "Failed to resolve keys. Please report a bug."
+msgstr "Kalitlarni aniqlab bölmadi. Iltimos, xatolik haqida xabar bering."
+
+#: composer/composerviewbase.cpp:1086 composer/composerviewbase.cpp:1364
+#, kde-format
+msgid "Job cancelled by the user"
+msgstr "Vazifa foydalanuvçi tomonidan bekor qilindi"
+
+#: composer/composerviewbase.cpp:1091
+#, kde-format
+msgid ""
+"Could not compose message: %1 \n"
+" Please report this bug."
+msgstr ""
+"Xabarni tuzib bölmadi: %1 \n"
+" Iltimos, bu xatolik haqida xabar bering."
+
+#: composer/composerviewbase.cpp:1093
+#, kde-format
+msgid "Could not compose message: %1"
+msgstr "Xabarni tuzib bölmadi: %1"
+
+#: composer/composerviewbase.cpp:1198
+#, kde-format
+msgid "There were problems trying to queue the message for sending: %1"
+msgstr "Xabarni yuboriş navbatiga qöyişda muammolar yuz berdi: %1"
+
+#: composer/composerviewbase.cpp:1367
+#, kde-format
+msgid "Could not autosave message: %1"
+msgstr "Xabarni avtomatik saqlab bölmadi: %1"
+
+#: composer/composerviewbase.cpp:1386
+#, kde-format
+msgid "Could not write all data to file."
+msgstr "Barça maʼlumotlarni faylga yozib bölmadi."
+
+#: composer/composerviewbase.cpp:1389
+#, kde-format
+msgid "Could not finalize the file."
+msgstr "Faylni yakunlab bölmadi."
+
+#: composer/composerviewbase.cpp:1393
+#, kde-format
+msgid "Could not open file."
+msgstr "Faylni oçib bölmadi."
+
+#: composer/composerviewbase.cpp:1400
+#, kde-format
+msgid ""
+"Autosaving the message as %1 failed.\n"
+"%2\n"
+"Reason: %3"
+msgstr ""
+"Xabarni %1 sifatida avtomatik saqlaş amalga oşmadi.\n"
+"%2\n"
+"Sababi: %3"
+
+#: composer/composerviewbase.cpp:1406
+#, kde-format
+msgctxt "@title:window"
+msgid "Autosaving Message Failed"
+msgstr "Xabarni avtomatik saqlaş amalga oşmadi"
+
+#: composer/composerviewbase.cpp:1519
+#, kde-format
+msgid "Failed to save the message: %1"
+msgstr "Xabarni saqlab bölmadi: %1"
+
+#: composer/composerviewbase.cpp:1949
+#, kde-format
+msgid ""
+"The message you have composed seems to refer to an attached file but you "
+"have not attached anything.\n"
+"Do you want to attach a file to your message?"
+msgstr ""
+"Siz tuzgan xabarda ilova qilingan faylga işora bor kabi körinadi, ammo heç "
+"narsa ilova qilmadingiz.\n"
+"Xabaringizga fayl ilova qilişni istaysizmi?"
+
+#: composer/composerviewbase.cpp:1952
+#, kde-format
+msgctxt "@title:window"
+msgid "File Attachment Reminder"
+msgstr "Fayl ilova qiliş eslatmasi"
+
+#: composer/composerviewbase.cpp:1953
+#, kde-format
+msgctxt "@action:button"
+msgid "&Attach File..."
+msgstr "&Faylni ilova qiliş..."
+
+#: composer/composerviewbase.cpp:1954
+#, kde-format
+msgctxt "@action:button"
+msgid "&Send as Is"
+msgstr "&Boriça yuboriş"
+
+#: composer/composerviewbase.cpp:2006
+#, kde-format
+msgid ""
+"Examination of the recipient's signing preferences yielded that you be asked "
+"whether or not to sign this message.\n"
+"Sign this message?"
+msgstr ""
+"Qabul qiluvçining imzolaş sozlamalarini tekşiriş natijasida sizdan uşbu "
+"xabarni imzolaş yoki imzolamaslik söralişi kerakligi aniqlandi.\n"
+"Uşbu xabar imzolansinmi?"
+
+#: composer/composerviewbase.cpp:2012 composer/composerviewbase.cpp:2040
+#, kde-format
+msgctxt "@title:window"
+msgid "Sign Message?"
+msgstr "Xabar imzolansinmi?"
+
+#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
+#, kde-format
+msgctxt "to sign"
+msgid "&Sign"
+msgstr "&Imzolaş"
+
+#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#, kde-format
+msgctxt "@action:button"
+msgid "Do &Not Sign"
+msgstr "&Imzolamaslik"
+
+#: composer/composerviewbase.cpp:2035
+#, kde-format
+msgid ""
+"There are conflicting signing preferences for these recipients.\n"
+"Sign this message?"
+msgstr ""
+"Uşbu qabul qiluvçilar uçun imzolaş sozlamalarida ziddiyat mavjud.\n"
+"Uşbu xabar imzolansinmi?"
+
+#: composer/composerviewbase.cpp:2062
+#, kde-format
+msgid ""
+"You have requested to sign this message, but no valid signing keys have been "
+"configured for this identity."
+msgstr ""
+"Siz uşbu xabarni imzolaşni söradingiz, ammo uşbu şaxsiyat uçun haqiqiy "
+"imzolaş kalitlari sozlanmagan."
+
+#: composer/composerviewbase.cpp:2067
+#, kde-format
+msgctxt "@title:window"
+msgid "Send Unsigned?"
+msgstr "Imzosiz yuborilsinmi?"
+
+#: composer/composerviewbase.cpp:2068
+#, kde-format
+msgctxt "@action:button"
+msgid "Send &Unsigned"
+msgstr "&Imzosiz yuboriş"
+
+#: composer/composerviewbase.cpp:2083
+#, kde-format
+msgid ""
+"Some parts of this message will not be signed.\n"
+"Sending only partially signed messages might violate site policy.\n"
+"Sign all parts instead?"
+msgstr ""
+"Uşbu xabarning baʼzi qismlari imzolanmaydi.\n"
+"Faqat qisman imzolangan xabarlarni yuboriş sayt siyosatini buzişi mumkin.\n"
+"Buning örniga barça qismlar imzolansinmi?"
+
+#: composer/composerviewbase.cpp:2087
+#, kde-format
+msgid ""
+"This message will not be signed.\n"
+"Sending unsigned message might violate site policy.\n"
+"Sign message instead?"
+msgstr ""
+"Uşbu xabar imzolanmaydi.\n"
+"Imzosiz xabar yuboriş sayt siyosatini buzişi mumkin.\n"
+"Buning örniga xabar imzolansinmi?"
+
+#: composer/composerviewbase.cpp:2090
+#, kde-format
+msgid "&Sign All Parts"
+msgstr "&Barça qismlarni imzolaş"
+
+#: composer/composerviewbase.cpp:2090
+#, kde-format
+msgid "&Sign"
+msgstr "&Imzolaş"
+
+#: composer/composerviewbase.cpp:2093
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsigned-Message Warning"
+msgstr "Imzosiz xabar haqida ogohlantiriş"
+
+#: composer/composerviewbase.cpp:2095
+#, kde-format
+msgctxt "@action:button"
+msgid "Send &As Is"
+msgstr "&Boriça yuboriş"
+
+#: composer/composerviewbase.cpp:2142
+#, kde-format
+msgid ""
+"Valid trusted encryption keys were found for all recipients.\n"
+"Encrypt this message?"
+msgstr ""
+"Barça qabul qiluvçilar uçun haqiqiy işonçli şifrlaş kalitlari topildi.\n"
+"Uşbu xabar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2145
+#, kde-format
+msgid ""
+"Examination of the recipient's encryption preferences yielded that you be "
+"asked whether or not to encrypt this message.\n"
+"Encrypt this message?"
+msgstr ""
+"Qabul qiluvçining şifrlaş sozlamalarini tekşiriş natijasida sizdan uşbu "
+"xabarni şifrlaş yoki şifrlamaslik söralişi kerakligi aniqlandi.\n"
+"Uşbu xabar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2151 composer/composerviewbase.cpp:2181
+#, kde-format
+msgid "Encrypt Message?"
+msgstr "Xabar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2152
+#, kde-format
+msgid "Sign && &Encrypt"
+msgstr "Imzolaş && &Şifrlaş"
+
+#: composer/composerviewbase.cpp:2152 composer/composerviewbase.cpp:2234
+#, kde-format
+msgid "&Encrypt"
+msgstr "&Şifrlaş"
+
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#, kde-format
+msgid "&Sign Only"
+msgstr "&Faqat imzolaş"
+
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#, kde-format
+msgid "&Send As-Is"
+msgstr "&Boriça yuboriş"
+
+#: composer/composerviewbase.cpp:2174
+#, kde-format
+msgid ""
+"There are conflicting encryption preferences for these recipients.\n"
+"Encrypt this message?"
+msgstr ""
+"Uşbu qabul qiluvçilar uçun şifrlaş sozlamalarida ziddiyat mavjud.\n"
+"Uşbu xabar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2182 composer/keyresolver.cpp:1317
+#: composer/keyresolver.cpp:1358
+#, kde-format
+msgctxt "@action:button"
+msgid "&Encrypt"
+msgstr "&Şifrlaş"
+
+#: composer/composerviewbase.cpp:2183
+#, kde-format
+msgctxt "@action:button"
+msgid "Do &Not Encrypt"
+msgstr "&Şifrlamaslik"
+
+#: composer/composerviewbase.cpp:2203
+#, kde-format
+msgid ""
+"You have requested to encrypt this message, and to encrypt a copy to "
+"yourself, but no valid trusted encryption keys have been configured for this "
+"identity."
+msgstr ""
+"Siz uşbu xabarni şifrlaşni va özingizga nusxasini şifrlaşni söradingiz, ammo "
+"uşbu şaxsiyat uçun haqiqiy işonçli şifrlaş kalitlari sozlanmagan."
+
+#: composer/composerviewbase.cpp:2209
+#, kde-format
+msgctxt "@title:window"
+msgid "Send Unencrypted?"
+msgstr "Şifrlanmasdan yuborilsinmi?"
+
+#: composer/composerviewbase.cpp:2210 composer/keyresolver.cpp:1343
+#, kde-format
+msgctxt "@action:button"
+msgid "Send &Unencrypted"
+msgstr "&Şifrlanmasdan yuboriş"
+
+#: composer/composerviewbase.cpp:2225
+#, kde-format
+msgid ""
+"Some parts of this message will not be encrypted.\n"
+"Sending only partially encrypted messages might violate site policy and/or "
+"leak sensitive information.\n"
+"Encrypt all parts instead?"
+msgstr ""
+"Uşbu xabarning baʼzi qismlari şifrlanmaydi.\n"
+"Faqat qisman şifrlangan xabarlarni yuboriş sayt siyosatini buzişi va/yoki "
+"maxfiy maʼlumotlarning sizib çiqişiga olib kelişi mumkin.\n"
+"Buning örniga barça qismlar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2230
+#, kde-format
+msgid ""
+"This message will not be encrypted.\n"
+"Sending unencrypted messages might violate site policy and/or leak sensitive "
+"information.\n"
+"Encrypt messages instead?"
+msgstr ""
+"Uşbu xabar şifrlanmaydi.\n"
+"Şifrlanmagan xabarlarni yuboriş sayt siyosatini buzişi va/yoki maxfiy "
+"maʼlumotlarning sizib çiqişiga olib kelişi mumkin.\n"
+"Buning örniga xabarlar şifrlansinmi?"
+
+#: composer/composerviewbase.cpp:2234
+#, kde-format
+msgid "&Encrypt All Parts"
+msgstr "&Barça qismlarni şifrlaş"
+
+#: composer/composerviewbase.cpp:2237
+#, kde-format
+msgctxt "@title:window"
+msgid "Unencrypted Message Warning"
+msgstr "Şifrlanmagan xabar haqida ogohlantiriş"
+
+#: composer/keyresolver.cpp:312
+#, kde-format
+msgid ""
+"One or more of your configured OpenPGP encryption keys or S/MIME "
+"certificates is not fully trusted for encryption."
+msgstr ""
+"Sozlangan OpenPGP şifrlaş kalitlari yoki S/MIME sertifikatlaridan biri yoki "
+"bir neçtasi şifrlaş uçun töliq işonçli emas."
+
+#: composer/keyresolver.cpp:316
+#, kde-format
+msgid ""
+"One or more of the OpenPGP encryption keys or S/MIME certificates for "
+"recipient \"%1\" is not fully trusted for encryption."
+msgstr ""
+"\"%1\" qabul qiluvçisining OpenPGP şifrlaş kalitlari yoki S/MIME "
+"sertifikatlaridan biri yoki bir neçtasi şifrlaş uçun töliq işonçli emas."
+
+#: composer/keyresolver.cpp:323
+#, kde-format
+msgid ""
+"\n"
+"The following keys are only marginally trusted: \n"
+msgstr ""
+"\n"
+"Quyidagi kalitlar faqat qisman işonçli: \n"
+
+#: composer/keyresolver.cpp:327
+#, kde-format
+msgid ""
+"\n"
+"The following keys or certificates have unknown trust level: \n"
+msgstr ""
+"\n"
+"Quyidagi kalitlar yoki sertifikatlarning işonçlilik darajasi nomaʼlum: \n"
+
+#: composer/keyresolver.cpp:331
+#, kde-format
+msgid ""
+"\n"
+"The following keys or certificates are <b>revoked</b>: \n"
+msgstr ""
+"\n"
+"Quyidagi kalitlar yoki sertifikatlar <b>bekor qilingan</b>: \n"
+
+#: composer/keyresolver.cpp:337
+#, kde-format
+msgctxt "@title:window"
+msgid "Not Fully Trusted Encryption Keys"
+msgstr "Töliq işonçli bölmagan şifrlaş kalitlari"
+
+#: composer/keyresolver.cpp:645
+#, kde-format
+msgid ""
+"One or more of your configured OpenPGP encryption keys or S/MIME "
+"certificates is not usable for encryption. Please reconfigure your "
+"encryption keys and certificates for this identity in the identity "
+"configuration dialog.\n"
+"If you choose to continue, and the keys are needed later on, you will be "
+"prompted to specify the keys to use."
+msgstr ""
+"Sozlangan OpenPGP şifrlaş kalitlari yoki S/MIME sertifikatlaridan biri yoki "
+"bir neçtasi şifrlaş uçun yaroqsiz. Iltimos, şaxsiyatni sozlaş oynasida uşbu "
+"şaxsiyat uçun şifrlaş kalitlari va sertifikatlarini qayta sozlang.\n"
+"Agar davom etişni tanlasangiz va keyinroq kalitlar kerak bölsa, foydalaniş "
+"uçun kalitlarni körsatiş söraladi."
+
+#: composer/keyresolver.cpp:655 composer/keyresolver.cpp:1008
+#: composer/keyresolver.cpp:1037
+#, kde-format
+msgctxt "@title:window"
+msgid "Unusable Encryption Keys"
+msgstr "Yaroqsiz şifrlaş kalitlari"
+
+#: composer/keyresolver.cpp:687
+#, kde-format
+msgid ""
+"One or more of your configured OpenPGP signing keys or S/MIME signing "
+"certificates is not usable for signing. Please reconfigure your signing keys "
+"and certificates for this identity in the identity configuration dialog.\n"
+"If you choose to continue, and the keys are needed later on, you will be "
+"prompted to specify the keys to use."
+msgstr ""
+"Sozlangan OpenPGP imzolaş kalitlari yoki S/MIME imzolaş sertifikatlaridan "
+"biri yoki bir neçtasi imzolaş uçun yaroqsiz. Iltimos, şaxsiyatni sozlaş "
+"oynasida uşbu şaxsiyat uçun imzolaş kalitlari va sertifikatlarini qayta "
+"sozlang.\n"
+"Agar davom etişni tanlasangiz va keyinroq kalitlar kerak bölsa, foydalaniş "
+"uçun kalitlarni körsatiş söraladi."
+
+#: composer/keyresolver.cpp:697 composer/keyresolver.cpp:1066
+#: composer/keyresolver.cpp:1084
+#, kde-format
+msgctxt "@title:window"
+msgid "Unusable Signing Keys"
+msgstr "Yaroqsiz imzolaş kalitlari"
+
+#: composer/keyresolver.cpp:998
+#, kde-format
+msgid ""
+"Examination of recipient's encryption preferences yielded that the message "
+"should be encrypted using OpenPGP, at least for some recipients;\n"
+"however, you have not configured valid trusted OpenPGP encryption keys for "
+"this identity.\n"
+"You may continue without encrypting to yourself, but be aware that you will "
+"not be able to read your own messages if you do so."
+msgstr ""
+"Qabul qiluvçining şifrlaş sozlamalarini tekşiriş xabar heç bölmasa baʼzi "
+"qabul qiluvçilar uçun OpenPGP yordamida şifrlanişi kerakligini körsatdi;\n"
+"biroq siz uşbu şaxsiyat uçun haqiqiy işonçli OpenPGP şifrlaş kalitlarini "
+"sozlamagansiz.\n"
+"Özingiz uçun şifrlamasdan davom etişingiz mumkin, ammo şunday qilsangiz, öz "
+"xabarlaringizni öqiy olmasligingizni unutmang."
+
+#: composer/keyresolver.cpp:1027
+#, kde-format
+msgid ""
+"Examination of recipient's encryption preferences yielded that the message "
+"should be encrypted using S/MIME, at least for some recipients;\n"
+"however, you have not configured valid S/MIME encryption certificates for "
+"this identity.\n"
+"You may continue without encrypting to yourself, but be aware that you will "
+"not be able to read your own messages if you do so."
+msgstr ""
+"Qabul qiluvçining şifrlaş sozlamalarini tekşiriş xabar heç bölmasa baʼzi "
+"qabul qiluvçilar uçun S/MIME yordamida şifrlanişi kerakligini körsatdi;\n"
+"biroq siz uşbu şaxsiyat uçun haqiqiy S/MIME şifrlaş sertifikatlarini "
+"sozlamagansiz.\n"
+"Özingiz uçun şifrlamasdan davom etişingiz mumkin, ammo şunday qilsangiz, öz "
+"xabarlaringizni öqiy olmasligingizni unutmang."
+
+#: composer/keyresolver.cpp:1059
+#, kde-format
+msgid ""
+"Examination of recipient's signing preferences yielded that the message "
+"should be signed using OpenPGP, at least for some recipients;\n"
+"however, you have not configured valid OpenPGP signing certificates for this "
+"identity."
+msgstr ""
+"Qabul qiluvçining imzolaş sozlamalarini tekşiriş xabar heç bölmasa baʼzi "
+"qabul qiluvçilar uçun OpenPGP yordamida imzolanişi kerakligini körsatdi;\n"
+"biroq siz uşbu şaxsiyat uçun haqiqiy OpenPGP imzolaş sertifikatlarini "
+"sozlamagansiz."
+
+#: composer/keyresolver.cpp:1067
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not OpenPGP-Sign"
+msgstr "OpenPGP bilan imzolamaslik"
+
+#: composer/keyresolver.cpp:1077
+#, kde-format
+msgid ""
+"Examination of recipient's signing preferences yielded that the message "
+"should be signed using S/MIME, at least for some recipients;\n"
+"however, you have not configured valid S/MIME signing certificates for this "
+"identity."
+msgstr ""
+"Qabul qiluvçining imzolaş sozlamalarini tekşiriş xabar heç bölmasa baʼzi "
+"qabul qiluvçilar uçun S/MIME yordamida imzolanişi kerakligini körsatdi;\n"
+"biroq siz uşbu şaxsiyat uçun haqiqiy S/MIME imzolaş sertifikatlarini "
+"sozlamagansiz."
+
+#: composer/keyresolver.cpp:1085
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not S/MIME-Sign"
+msgstr "S/MIME bilan imzolamaslik"
+
+#: composer/keyresolver.cpp:1147
+#, kde-format
+msgid ""
+"Examination of recipient's signing preferences showed no common type of "
+"signature matching your available signing keys.\n"
+"Send message without signing?"
+msgstr ""
+"Qabul qiluvçining imzolaş sozlamalarini tekşiriş mavjud imzolaş "
+"kalitlaringizga mos keladigan umumiy imzo turini topmadi.\n"
+"Xabar imzolanmasdan yuborilsinmi?"
+
+#: composer/keyresolver.cpp:1151
+#, kde-format
+msgctxt "@title:window"
+msgid "No signing possible"
+msgstr "Imzolab bölmaydi"
+
+#: composer/keyresolver.cpp:1314
+#, kde-format
+msgid ""
+"You did not select an encryption key for yourself (encrypt to self). You "
+"will not be able to decrypt your own message if you encrypt it."
+msgstr ""
+"Siz özingiz uçun şifrlaş kalitini tanlamadingiz (öziga şifrlaş). Agar "
+"xabarni şifrlasangiz, öz xabaringizni deşifrlay olmaysiz."
+
+#: composer/keyresolver.cpp:1317 composer/keyresolver.cpp:1342
+#: composer/keyresolver.cpp:1358
+#, kde-format
+msgctxt "@title:window"
+msgid "Missing Key Warning"
+msgstr "Kalit yetişmayotganligi haqida ogohlantiriş"
+
+#: composer/keyresolver.cpp:1333
+#, kde-format
+msgid ""
+"You did not select an encryption key for the recipient of this message; "
+"therefore, the message will not be encrypted."
+msgstr ""
+"Siz uşbu xabar qabul qiluvçisi uçun şifrlaş kalitini tanlamadingiz; şuning "
+"uçun xabar şifrlanmaydi."
+
+#: composer/keyresolver.cpp:1337
+#, kde-format
+msgid ""
+"You did not select an encryption key for any of the recipients of this "
+"message; therefore, the message will not be encrypted."
+msgstr ""
+"Siz uşbu xabar qabul qiluvçilaridan heç biri uçun şifrlaş kalitini "
+"tanlamadingiz; şuning uçun xabar şifrlanmaydi."
+
+#: composer/keyresolver.cpp:1350
+#, kde-format
+msgid ""
+"You did not select an encryption key for one of the recipients: this person "
+"will not be able to decrypt the message if you encrypt it."
+msgstr ""
+"Siz qabul qiluvçilardan biri uçun şifrlaş kalitini tanlamadingiz: agar "
+"xabarni şifrlasangiz, uşbu şaxs uni deşifrlay olmaydi."
+
+#: composer/keyresolver.cpp:1354
+#, kde-format
+msgid ""
+"You did not select encryption keys for some of the recipients: these persons "
+"will not be able to decrypt the message if you encrypt it."
+msgstr ""
+"Siz baʼzi qabul qiluvçilar uçun şifrlaş kalitlarini tanlamadingiz: agar "
+"xabarni şifrlasangiz, uşbu şaxslar uni deşifrlay olmaydi."
+
+#: composer/keyresolver.cpp:1431
+#, kde-format
+msgid "Encryption Key Selection"
+msgstr "Şifrlaş kalitini tanlaş"
+
+#: composer/keyresolver.cpp:1475
+#, kde-format
+msgctxt ""
+"if in your language something like 'certificate(s)' is not possible please "
+"use the plural in the translation"
+msgid ""
+"There is a problem with the encryption certificate(s) for \"%1\".\n"
+"\n"
+"Please re-select the certificate(s) which should be used for this recipient."
+msgstr ""
+"\"%1\" uçun şifrlaş sertifikatlarida muammo bor.\n"
+"\n"
+"Iltimos, uşbu qabul qiluvçi uçun işlatilişi kerak bölgan sertifikatlarni "
+"qayta tanlang."
+
+#: composer/keyresolver.cpp:1547
+#, kde-format
+msgctxt ""
+"if in your language something like 'certificate(s)' is not possible please "
+"use the plural in the translation"
+msgid ""
+"<qt>No valid and trusted encryption certificate was found for \"%1\".<br/"
+"><br/>Select the certificate(s) which should be used for this recipient. If "
+"there is no suitable certificate in the list you can also search for "
+"external certificates by clicking the button: search for external "
+"certificates.</qt>"
+msgstr ""
+"<qt>\"%1\" uçun haqiqiy va işonçli şifrlaş sertifikati topilmadi.<br/><br/"
+">Uşbu qabul qiluvçi uçun işlatilişi kerak bölgan sertifikatlarni tanlang. "
+"Agar röyxatda mos sertifikat bölmasa, «Taşqi sertifikatlarni qidiriş» "
+"tugmasini bosiş orqali taşqi sertifikatlarni ham qidirişingiz mumkin.</qt>"
+
+#: composer/keyresolver.cpp:1557
+#, kde-format
+msgctxt ""
+"if in your language something like 'certificate(s)' is not possible please "
+"use the plural in the translation"
+msgid ""
+"More than one certificate matches \"%1\".\n"
+"\n"
+"Select the certificate(s) which should be used for this recipient."
+msgstr ""
+"\"%1\" ga birdan ortiq sertifikat mos keladi.\n"
+"\n"
+"Uşbu qabul qiluvçi uçun işlatilişi kerak bölgan sertifikatlarni tanlang."
+
+#: contactpreference/savecontactpreferencejob.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Name Selection"
+msgstr "Nomni tanlaş"
+
+#: contactpreference/savecontactpreferencejob.cpp:73
+#, kde-format
+msgid "Which name shall the contact '%1' have in your address book?"
+msgstr "Manzillar daftaringizda '%1' kontaktining nomi qanday bölsin?"
+
+#: contactpreference/savecontactpreferencejob.cpp:85
+#, kde-format
+msgid "Select the address book folder to store the new contact in:"
+msgstr "Yangi kontaktni saqlaş uçun manzillar daftari jildini tanlang:"
+
+#: followupreminder/followupremindercreatejob.cpp:78
+#, kde-format
+msgid "Wait answer from \"%1\" send to \"%2\""
+msgstr "\"%2\" ga yuborilgan \"%1\" dan javob kutilmoqda"
+
+#: followupreminder/followupremindercreatejob.cpp:101
+#, kde-format
+msgid ""
+"Failed to store a new reminder: an error occurred while trying to create a "
+"new to-do in your calendar: %1"
+msgstr ""
+"Yangi eslatmani saqlab bölmadi: taqvimingizda yangi vazifa yaratişga "
+"urinişda xatolik yuz berdi: %1"
+
+#: followupreminder/followupremindercreatejob.cpp:121
+#, kde-format
+msgid ""
+"Failed to store a new reminder: the follow-up reminder agent is not running."
+msgstr ""
+"Yangi eslatmani saqlab bölmadi: kuzatuv eslatmalari agenti işlamayapti."
+
+#: followupreminder/followupremindercreatejob.cpp:136
+#, kde-format
+msgid "Failed to store a new reminder: %1"
+msgstr "Yangi eslatmani saqlab bölmadi: %1"
+
+#: followupreminder/followupreminderselectdatedialog.cpp:38
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Date"
+msgstr "Sanani tanlaş"
+
+#: followupreminder/followupreminderselectdatedialog.cpp:66
+#, kde-format
+msgid "Date:"
+msgstr "Sana:"
+
+#: followupreminder/followupreminderselectdatedialog.cpp:74
+#, kde-format
+msgid "Store to-do in:"
+msgstr "Vazifani şunda saqlaş:"
+
+#: followupreminder/followupreminderselectdatedialog.cpp:108
+#, kde-format
+msgid "The selected date must be greater than the current date."
+msgstr "Tanlangan sana joriy sanadan keyingi bölişi kerak."
+
+#: followupreminder/followupreminderselectdatedialog.cpp:108
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid date"
+msgstr "Notöğri sana"
+
+#: followupreminder/followupreminderselectdatedialog.cpp:112
+#, kde-format
+msgid "The selected folder is not valid."
+msgstr "Tanlangan jild yaroqsiz."
+
+#: followupreminder/followupreminderselectdatedialog.cpp:112
+#, kde-format
+msgctxt "@title:window"
+msgid "Invalid folder"
+msgstr "Yaroqsiz jild"
+
+#: helper/messagefactoryng.cpp:428 helper/messagefactoryng.cpp:757
+#, kde-format
+msgid "forwarded message"
+msgstr "yönaltirilgan xabar"
+
+#: helper/messagefactoryng.cpp:599
+#, kde-format
+msgid "Receipt: "
+msgstr "Qabul qiluvçi: "
+
+#: helper/messagefactoryng.cpp:726
+#, kde-format
+msgid ""
+"\n"
+"This is a MIME digest forward. The content of the message is contained in "
+"the attachment(s).\n"
+"\n"
+"\n"
+msgstr ""
+"\n"
+"Bu MIME dayjest yönaltirişi. Xabar mazmuni ilovalarda joylaşgan.\n"
+"\n"
+"\n"
+
+#: imagescaling/imagescalingselectformat.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Image Format"
+msgstr "Tasvir formatini tanlaş"
+
+#: imagescaling/imagescalingselectformat.cpp:89
+#, kde-format
+msgctxt "@action:button"
+msgid "Select Format..."
+msgstr "Formatni tanlaş..."
+
+#: imagescaling/imagescalingwidget.cpp:109
+#, kde-format
+msgid "<a href=\"whatsthis\">How does this work?</a>"
+msgstr "<a href=\"whatsthis\">Bu qanday işlaydi?</a>"
+
+#: imagescaling/imagescalingwidget.cpp:119
+#, kde-format
+msgid ""
+"<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
+"current time</li><li>%d set current date</li><li>%n original filename</"
+"li><li>%e original extension</li><li>%x new extension</li></ul></qt>"
+msgstr ""
+"<qt><p>Bu yerda tasvir fayl nomini belgilaşingiz mumkin. Quyidagilardan "
+"foydalanişingiz mumkin:</p><ul><li>%t joriy vaqtni örnatadi</li><li>%d joriy "
+"sanani örnatadi</li><li>%n asl fayl nomi</li><li>%e asl kengaytma</li><li>%x "
+"yangi kengaytma</li></ul></qt>"
+
+#: imagescaling/imagescalingwidget.cpp:189
+#, kde-format
+msgid "Custom"
+msgstr "Maxsus"
+
+#: imagescaling/imagescalingwidget.cpp:317
+#, kde-format
+msgid "Please verify minimum and maximum values."
+msgstr "Iltimos, minimal va maksimal qiymatlarni tekşiring."
+
+#: imagescaling/imagescalingwidget.cpp:317
+#, kde-format
+msgctxt "@title:window"
+msgid "Error in minimum Maximum value"
+msgstr "Minimal va maksimal qiymatda xatolik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, enabledAutoResize)
+#: imagescaling/ui/imagescalingwidget.ui:17
+#, kde-format
+msgid "Automatically resize images"
+msgstr "Tasvirlar ölçamini avtomatik özgartiriş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: imagescaling/ui/imagescalingwidget.ui:28
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), widget (QCheckBox, KeepImageRatio)
+#: imagescaling/ui/imagescalingwidget.ui:34
+#, kde-format
+msgid "Keep ratio"
+msgstr "Nisbatni saqlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, AskBeforeResizing)
+#: imagescaling/ui/imagescalingwidget.ui:41
+#, kde-format
+msgid "Ask before resizing"
+msgstr "Ölçamini özgartirişdan oldin söraş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: imagescaling/ui/imagescalingwidget.ui:50
+#, kde-format
+msgid "Fallback to format:"
+msgstr "Zaxira formati:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: imagescaling/ui/imagescalingwidget.ui:89
+#, kde-format
+msgid "Image"
+msgstr "Rasm"
+
+#. i18n: ectx: property (text), widget (QCheckBox, ReduceImageToMaximum)
+#: imagescaling/ui/imagescalingwidget.ui:95
+#, kde-format
+msgid "Reduce image to maximum dimension:"
+msgstr "Tasvirni maksimal ölçamgaca kiçraytiriş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: imagescaling/ui/imagescalingwidget.ui:109
+#, kde-format
+msgid "Maximum width:"
+msgstr "Eng katta kenglik:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: imagescaling/ui/imagescalingwidget.ui:116
+#, kde-format
+msgid "Maximum height:"
+msgstr "Maksimal balandlik:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, customMaximumWidth)
+#. i18n: ectx: property (suffix), widget (QSpinBox, customMaximumHeight)
+#. i18n: ectx: property (suffix), widget (QSpinBox, customMinimumWidth)
+#. i18n: ectx: property (suffix), widget (QSpinBox, customMinimumHeight)
+#: imagescaling/ui/imagescalingwidget.ui:133
+#: imagescaling/ui/imagescalingwidget.ui:146
+#: imagescaling/ui/imagescalingwidget.ui:198
+#: imagescaling/ui/imagescalingwidget.ui:211
+#, kde-format
+msgid " px"
+msgstr " piks."
+
+#. i18n: ectx: property (text), widget (QCheckBox, EnlargeImageToMinimum)
+#: imagescaling/ui/imagescalingwidget.ui:163
+#, kde-format
+msgid "Enlarge image to minimum dimension"
+msgstr "Tasvirni minimal ölçamgaca kattalaştiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: imagescaling/ui/imagescalingwidget.ui:174
+#, kde-format
+msgid "Minimum width:"
+msgstr "Minimal eni:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: imagescaling/ui/imagescalingwidget.ui:181
+#, kde-format
+msgid "Minimum height:"
+msgstr "Minimal balandligi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, skipImageSizeLower)
+#: imagescaling/ui/imagescalingwidget.ui:230
+#, kde-format
+msgid "Skip image whose size of the source file is lower than:"
+msgstr ""
+"Manba faylining ölçami quyidagidan kiçik bölgan tasvirni ötkazib yuboriş:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, imageSize)
+#: imagescaling/ui/imagescalingwidget.ui:237
+#, kde-format
+msgid " KiB"
+msgstr " KiB"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: imagescaling/ui/imagescalingwidget.ui:263
+#, kde-format
+msgid "Filename"
+msgstr "Fayl nomi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, filterSourceGroupBox)
+#: imagescaling/ui/imagescalingwidget.ui:269
+#, kde-format
+msgid "Source filter"
+msgstr "Manba filtri"
+
+#. i18n: ectx: property (text), widget (QRadioButton, notFilterFilename)
+#: imagescaling/ui/imagescalingwidget.ui:275
+#, kde-format
+msgid "Do not filter (All files are included)"
+msgstr "Filtrlamaslik (Barça fayllar kiritiladi)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, includeFilesWithPattern)
+#: imagescaling/ui/imagescalingwidget.ui:285
+#, kde-format
+msgid "Include all files whose names contains one of the patterns"
+msgstr "Nomida şablonlardan biri bölgan barça fayllarni kiritiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, excludeFilesWithPattern)
+#: imagescaling/ui/imagescalingwidget.ui:292
+#, kde-format
+msgid "Exclude all files whose names contains one of the patterns"
+msgstr "Nomida şablonlardan biri bölgan barça fayllarni çiqarib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, patternLabel)
+#: imagescaling/ui/imagescalingwidget.ui:301
+#, kde-format
+msgid "Pattern:"
+msgstr "Şablon:"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, pattern)
+#: imagescaling/ui/imagescalingwidget.ui:308
+#, kde-format
+msgid "This line allows to define several pattern. Separate them with ';'."
+msgstr ""
+"Uşbu satr bir neçta şablonni belgilaş imkonini beradi. Ularni ';' bilan "
+"ajrating."
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, pattern)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, resizeEmailsPattern)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, doNotResizePattern)
+#: imagescaling/ui/imagescalingwidget.ui:311
+#: imagescaling/ui/imagescalingwidget.ui:419
+#: imagescaling/ui/imagescalingwidget.ui:443
+#, kde-format
+msgid "Specify patterns separate with ';'"
+msgstr "Şablonlarni ';' bilan ajratib körsating"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: imagescaling/ui/imagescalingwidget.ui:326
+#, kde-format
+msgid "Image Format"
+msgstr "Tasvir formati"
+
+#. i18n: ectx: property (text), widget (QCheckBox, resizeImageWithFormats)
+#: imagescaling/ui/imagescalingwidget.ui:332
+#, kde-format
+msgid "Resize all images with one of these formats"
+msgstr "Uşbu formatlardan biridagi barça tasvirlar ölçamini özgartiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: imagescaling/ui/imagescalingwidget.ui:345
+#, kde-format
+msgid "Resize filename"
+msgstr "Ölçami özgartirilgan fayl nomi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, renameResizedImage)
+#: imagescaling/ui/imagescalingwidget.ui:371
+#, kde-format
+msgid "Rename resized images with following pattern:"
+msgstr "Ölçami özgartirilgan tasvirlarni quyidagi şablon bilan qayta nomlaş:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
+#: imagescaling/ui/imagescalingwidget.ui:389
+#, kde-format
+msgid "Recipients"
+msgstr "Qabul qiluvçilar"
+
+#. i18n: ectx: property (text), widget (QRadioButton, doNotFilterRecipients)
+#: imagescaling/ui/imagescalingwidget.ui:395
+#, kde-format
+msgid "Do not filter (All recipients are allowed)"
+msgstr "Filtrlamaslik (Barça qabul qiluvçilarga ruxsat beriladi)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, resizeEachEmails)
+#: imagescaling/ui/imagescalingwidget.ui:405
+#, kde-format
+msgid "Resize if each emails address contains one of the pattern"
+msgstr ""
+"Har bir elektron poçta manzilida şablonlardan biri bölsa ölçamini özgartiriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, resizeOneEmails)
+#: imagescaling/ui/imagescalingwidget.ui:412
+#, kde-format
+msgid "Resize if one emails address contains one of the pattern"
+msgstr ""
+"Bitta elektron poçta manzilida şablonlardan biri bölsa ölçamini özgartiriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, doNotResizeEachEmails)
+#: imagescaling/ui/imagescalingwidget.ui:429
+#, kde-format
+msgid "Do not resize if each emails address contains one of the pattern"
+msgstr ""
+"Har bir elektron poçta manzilida şablonlardan biri bölsa ölçamini "
+"özgartirmaslik"
+
+#. i18n: ectx: property (text), widget (QRadioButton, doNotResizeOneEmails)
+#: imagescaling/ui/imagescalingwidget.ui:436
+#, kde-format
+msgid "Do not resize if one emails address contains one of the pattern"
+msgstr ""
+"Bitta elektron poçta manzilida şablonlardan biri bölsa ölçamini "
+"özgartirmaslik"
+
+#: job/attachmentclipboardjob.cpp:42
+#, kde-format
+msgid "No text found in Clipboard"
+msgstr "Almaşuv buferida matn topilmadi"
+
+#: job/attachmentclipboardjob.cpp:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Define Attachment Name"
+msgstr "Ilova nomini belgilaş"
+
+#: job/attachmentclipboardjob.cpp:46
+#, kde-format
+msgid "Attachment Name:"
+msgstr "Ilova nomi:"
+
+#: job/attachmentclipboardjob.cpp:49
+#, kde-format
+msgid "Clipboard Text"
+msgstr "Almaşuv buferi matni"
+
+#: job/attachmentfrompublickeyjob.cpp:50
+#, kde-format
+msgid "OpenPGP key 0x%1"
+msgstr "OpenPGP kaliti 0x%1"
+
+#: job/attachmentfrompublickeyjob.cpp:63 job/autocryptheadersjob.cpp:81
+#, kde-format
+msgid ""
+"<p>An error occurred while trying to export the key from the backend:</"
+"p><p><b>%1</b></p>"
+msgstr ""
+"<p>Kalitni tizimdan eksport qilişda xatolik yuz berdi:</p><p><b>%1</b></p>"
+
+#: job/attachmentfrompublickeyjob.cpp:108
+#, kde-format
+msgid "Exporting key..."
+msgstr "Kalit eksport qilinmoqda..."
+
+#: job/attachmentvcardfromaddressbookjob.cpp:77
+#, kde-format
+msgid "Unknown Contact Type"
+msgstr "Nomaʼlum kontakt turi"
+
+#: job/attachmentvcardfromaddressbookjob.cpp:88
+#, kde-format
+msgid "Invalid Contact"
+msgstr "Yaroqsiz kontakt"
+
+#: job/attachmentvcardfromaddressbookjob.cpp:104
+#, kde-format
+msgid "Impossible to generate vCard."
+msgstr "vCard yaratib bölmaydi."
+
+#: job/autocryptheadersjob.cpp:94
+#, kde-format
+msgid ""
+"<p>An error occurred while trying to export the key from the backend:</"
+"p><p><b>No valid key found for user %1 (%2)</b></p>"
+msgstr ""
+"<p>Kalitni tizimdan eksport qilişda xatolik yuz berdi:</p><p><b>%1 (%2) "
+"foydalanuvçisi uçun haqiqiy kalit topilmadi</b></p>"
+
+#: job/composerjob.cpp:291
+#, kde-format
+msgid "No key data for recipients found."
+msgstr "Qabul qiluvçilar uçun kalit maʼlumotlari topilmadi."
+
+#: job/maintextjob.cpp:56
+#, kde-format
+msgid "Asked to use word wrapping, but not given wrapped plain text."
+msgstr ""
+"Sözlarni köçirişdan foydalaniş söralgan, ammo köçirilgan oddiy matn "
+"berilmagan."
+
+#: job/maintextjob.cpp:63
+#, kde-format
+msgid "Asked not to use word wrapping, but not given clean plain text."
+msgstr ""
+"Sözlarni köçirişdan foydalanmaslik söralgan, ammo toza oddiy matn berilmagan."
+
+#: job/maintextjob.cpp:88
+#, kde-format
+msgid "Could not get text codec for charset \"%1\"."
+msgstr "\"%1\" kodirovkasi uçun matn kodekini olib bölmadi."
+
+#: job/singlepartjob.cpp:65
+#, kde-format
+msgid "%1 Content-Transfer-Encoding cannot correctly encode this message."
+msgstr "%1 Content-Transfer-Encoding uşbu xabarni töğri kodlay olmaydi."
+
+#: mdn/mdnadvicedialog.cpp:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Message Disposition Notification Request"
+msgstr "Xabar holati haqida bildirişnoma sörovi"
+
+#: mdn/mdnadvicedialog.cpp:30
+#, kde-format
+msgid "Send \"&denied\""
+msgstr "\"&Rad etildi\" javobini yuboriş"
+
+#: mdn/mdnadvicedialog.cpp:32
+#, kde-format
+msgid "&Ignore"
+msgstr "&Eʼtiborsiz qoldiriş"
+
+#: mdn/mdnadvicedialog.cpp:34
+#, kde-format
+msgid "&Send"
+msgstr "&Yuboriş"
+
+#: mdn/mdnadvicehelper.cpp:27
+msgid ""
+"This message contains a request to return a notification about your "
+"reception of the message.\n"
+"You can either ignore the request or let the mail program send a \"denied\" "
+"or normal response."
+msgstr ""
+"Uşbu xabarda xabarni qabul qilganingiz haqida bildirişnoma qaytariş sörovi "
+"mavjud.\n"
+"Siz sörovni eʼtiborsiz qoldirişingiz yoki poçta dasturiga «rad etildi» yoxud "
+"oddiy javob yuborişiga ruxsat berişingiz mumkin."
+
+#: mdn/mdnadvicehelper.cpp:33
+msgid ""
+"This message contains a request to send a notification about your reception "
+"of the message.\n"
+"It contains a processing instruction that is marked as \"required\", but "
+"which is unknown to the mail program.\n"
+"You can either ignore the request or let the mail program send a \"failed\" "
+"response."
+msgstr ""
+"Uşbu xabarda xabarni qabul qilganingiz haqida bildirişnoma yuboriş sörovi "
+"mavjud.\n"
+"Unda «majburiy» deb belgilangan, ammo poçta dasturiga nomaʼlum bölgan qayta "
+"işlaş körsatmasi bor.\n"
+"Siz sörovni eʼtiborsiz qoldirişingiz yoki poçta dasturiga «amalga oşmadi» "
+"javobini yuborişiga ruxsat berişingiz mumkin."
+
+#: mdn/mdnadvicehelper.cpp:41
+msgid ""
+"This message contains a request to send a notification about your reception "
+"of the message,\n"
+"but it is requested to send the notification to more than one address.\n"
+"You can either ignore the request or let the mail program send a \"denied\" "
+"or normal response."
+msgstr ""
+"Uşbu xabarda xabarni qabul qilganingiz haqida bildirişnoma yuboriş sörovi "
+"mavjud,\n"
+"ammo bildirişnomani birdan ortiq manzilga yuboriş söralgan.\n"
+"Siz sörovni eʼtiborsiz qoldirişingiz yoki poçta dasturiga «rad etildi» yoxud "
+"oddiy javob yuborişiga ruxsat berişingiz mumkin."
+
+#: mdn/mdnadvicehelper.cpp:49
+msgid ""
+"This message contains a request to send a notification about your reception "
+"of the message,\n"
+"but there is no return-path set.\n"
+"You can either ignore the request or let the mail program send a \"denied\" "
+"or normal response."
+msgstr ""
+"Uşbu xabarda xabarni qabul qilganingiz haqida bildirişnoma yuboriş sörovi "
+"mavjud,\n"
+"ammo qaytiş manzili (return-path) örnatilmagan.\n"
+"Siz sörovni eʼtiborsiz qoldirişingiz yoki poçta dasturiga «rad etildi» yoxud "
+"oddiy javob yuborişiga ruxsat berişingiz mumkin."
+
+#: mdn/mdnadvicehelper.cpp:56
+msgid ""
+"This message contains a request to send a notification about your reception "
+"of the message,\n"
+"but the return-path address differs from the address the notification was "
+"requested to be sent to.\n"
+"You can either ignore the request or let the mail program send a \"denied\" "
+"or normal response."
+msgstr ""
+"Uşbu xabarda xabarni qabul qilganingiz haqida bildirişnoma yuboriş sörovi "
+"mavjud,\n"
+"ammo qaytiş manzili (return-path) bildirişnoma yuboriş söralgan manzildan "
+"farq qiladi.\n"
+"Siz sörovni eʼtiborsiz qoldirişingiz yoki poçta dasturiga «rad etildi» yoxud "
+"oddiy javob yuborişiga ruxsat berişingiz mumkin."
+
+#: recipient/distributionlistdialog.cpp:97
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Distribution List"
+msgstr "Tarqatma röyxatini saqlaş"
+
+#: recipient/distributionlistdialog.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Save List"
+msgstr "Röyxatni saqlaş"
+
+#: recipient/distributionlistdialog.cpp:122
+#, kde-format
+msgctxt "@label:textbox Name of the distribution list."
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: recipient/distributionlistdialog.cpp:126
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Name of Distribution List"
+msgstr "Tarqatma röyxati nomi"
+
+#: recipient/distributionlistdialog.cpp:133
+#, kde-format
+msgctxt "@title:column Name of the recipient"
+msgid "Name"
+msgstr "Nomi"
+
+#: recipient/distributionlistdialog.cpp:134
+#, kde-format
+msgctxt "@title:column Email of the recipient"
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: recipient/distributionlistdialog.cpp:241
+#, kde-format
+msgctxt "@info"
+msgid ""
+"There are no recipients in your list. First select some recipients, then try "
+"again."
+msgstr ""
+"Röyxatingizda qabul qiluvçilar yöq. Avval bir neçta qabul qiluvçini tanlang, "
+"söng qayta urinib köring."
+
+#: recipient/distributionlistdialog.cpp:252
+#, kde-format
+msgctxt "@title:window"
+msgid "New Distribution List"
+msgstr "Yangi tarqatma röyxati"
+
+#: recipient/distributionlistdialog.cpp:253
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Please enter name:"
+msgstr "Iltimos, nomini kiriting:"
+
+#: recipient/distributionlistdialog.cpp:277
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Distribution list with the given name <resource>%1</resource> already "
+"exists. Please select a different name.</para>"
+msgstr ""
+"<para><resource>%1</resource> nomli tarqatma röyxati allaqaçon mavjud. "
+"Iltimos, boşqa nom tanlang.</para>"
+
+#: recipient/distributionlistdialog.cpp:286
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Address Book"
+msgstr "Manzil daftarini tanlang"
+
+#: recipient/distributionlistdialog.cpp:287
+#, kde-format
+msgid "Select the address book folder to store the contact group in:"
+msgstr "Kontaktlar guruhini saqlaş uçun manzillar daftari jildini tanlang:"
+
+#: recipient/distributionlistdialog.cpp:323
+#, kde-format
+msgid "Unable to create distribution list: %1"
+msgstr "Tarqatma röyxatini yaratib bölmadi: %1"
+
+#: recipient/recipient.cpp:99
+#, kde-format
+msgctxt "@label:listbox Recipient of an email message."
+msgid "To"
+msgstr "Kimga"
+
+#: recipient/recipient.cpp:101
+#, kde-format
+msgctxt "@label:listbox Carbon Copy recipient of an email message."
+msgid "CC"
+msgstr "Nusxa (CC)"
+
+#: recipient/recipient.cpp:103
+#, kde-format
+msgctxt "@label:listbox Blind carbon copy recipient of an email message."
+msgid "BCC"
+msgstr "Yaşirin nusxa (BCC)"
+
+#: recipient/recipient.cpp:105
+#, kde-format
+msgctxt "@label:listbox Reply-To recipient of an email message."
+msgid "Reply-To"
+msgstr "Javob manzili (Reply-To)"
+
+#: recipient/recipient.cpp:110
+#, kde-kuit-format
+msgctxt "@label:listbox"
+msgid "<placeholder>Undefined Recipient Type</placeholder>"
+msgstr "<placeholder>Aniqlanmagan qabul qiluvçi turi</placeholder>"
+
+#: recipient/recipientline.cpp:71
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Select type of recipient"
+msgstr "Qabul qiluvçi turini tanlaş"
+
+#: recipient/recipientline.cpp:72
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the list of email addresses to receive this message"
+msgstr "Uşbu xabarni oladigan elektron poçta manzillari röyxatini belgilang"
+
+#: recipient/recipientseditor.cpp:115
+#, kde-format
+msgctxt "@info:status"
+msgid "Truncating recipients list to %2 of %1 entry."
+msgid_plural "Truncating recipients list to %2 of %1 entries."
+msgstr[0] "Qabul qiluvçilar röyxati %1 tadan %2 taga qisqartirilmoqda."
+msgstr[1] "Qabul qiluvçilar röyxati %1 tadan %2 taga qisqartirilmoqda."
+
+#: recipient/recipientseditorsidewidget.cpp:30
+#, kde-format
+msgctxt "@action:button"
+msgid "Save List..."
+msgstr "Röyxatni saqlaş..."
+
+#: recipient/recipientseditorsidewidget.cpp:31
+#, kde-format
+msgctxt "@action:button Open recipient selection dialog."
+msgid "Se&lect..."
+msgstr "Tan&laş..."
+
+#: recipient/recipientseditorsidewidget.cpp:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save recipients as distribution list"
+msgstr "Qabul qiluvçilarni tarqatma röyxati sifatida saqlaş"
+
+#: recipient/recipientseditorsidewidget.cpp:52
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select recipients from address book"
+msgstr "Manzillar daftaridan qabul qiluvçilarni tanlaş"
+
+#: recipient/recipientseditorsidewidget.cpp:79
+#, kde-format
+msgctxt "@info:status No recipients selected"
+msgid "No recipients"
+msgstr "Qabul qiluvçilar yöq"
+
+#: recipient/recipientseditorsidewidget.cpp:81
+#, kde-format
+msgctxt "@info:status Number of recipients selected"
+msgid "1 recipient"
+msgid_plural "%1 recipients"
+msgstr[0] "1 ta qabul qiluvçi"
+msgstr[1] "%1 ta qabul qiluvçi"
+
+#: recipient/recipientseditorsidewidget.cpp:131
+#, kde-format
+msgctxt "@info:tooltip %1 list of emails"
+msgid "To:%1"
+msgstr "Kimga:%1"
+
+#: recipient/recipientseditorsidewidget.cpp:133
+#, kde-format
+msgctxt "@info:tooltip %1 list of emails"
+msgid "CC:%1"
+msgstr "CC:%1"
+
+#: recipient/recipientseditorsidewidget.cpp:136
+#, kde-format
+msgctxt "@info:tooltip %1 list of emails"
+msgid "BCC:%1"
+msgstr "BCC:%1"
+
+#: recipient/recipientseditorsidewidget.cpp:139
+#, kde-format
+msgctxt "@info:tooltip %1 list of emails"
+msgid "Reply-To:%1"
+msgstr "Javob manzili:%1"
+
+#: recipient/recipientspicker.cpp:49
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Recipient"
+msgstr "Qabul qiluvçini tanlaş"
+
+#: recipient/recipientspicker.cpp:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Search &Directory Service"
+msgstr "&Katalog xizmatidan qidiriş"
+
+#: recipient/recipientspicker.cpp:80
+#, kde-format
+msgid "Add as &Reply-To"
+msgstr "&Javob manzili sifatida qöşiş"
+
+#: recipient/recipientspicker.cpp:81
+#, kde-format
+msgid "Add as &To"
+msgstr "&Kimga sifatida qöşiş"
+
+#: recipient/recipientspicker.cpp:82
+#, kde-format
+msgid "Add as CC"
+msgstr "CC sifatida qöşiş"
+
+#: recipient/recipientspicker.cpp:83
+#, kde-format
+msgid "Add as &BCC"
+msgstr "&BCC sifatida qöşiş"
+
+#: recipient/recipientspicker.cpp:103
+#, kde-format
+msgid "%1 selected email"
+msgid_plural "%1 selected emails"
+msgstr[0] "%1 ta tanlangan xat"
+msgstr[1] "%1 ta tanlangan xat"
+
+#: recipient/recipientspicker.cpp:170
+#, kde-format
+msgid ""
+"You selected 1 recipient. The maximum supported number of recipients is %2.\n"
+"Please adapt the selection."
+msgid_plural ""
+"You selected %1 recipients. The maximum supported number of recipients is "
+"%2.\n"
+"Please adapt the selection."
+msgstr[0] ""
+"Siz 1 ta qabul qiluvçini tanladingiz. Qöllab-quvvatlanadigan maksimal qabul "
+"qiluvçilar soni — %2.\n"
+"Iltimos, tanlovni özgartiring."
+msgstr[1] ""
+"Siz %1 ta qabul qiluvçini tanladingiz. Qöllab-quvvatlanadigan maksimal qabul "
+"qiluvçilar soni — %2.\n"
+"Iltimos, tanlovni özgartiring."
+
+#: recipient/recipientspicker.cpp:187
+#, kde-format
+msgid "You can not add more recipients."
+msgstr "Bundan ortiq qabul qiluvçi qöşa olmaysiz."
+
+#: sendlater/sendlatercreatejob.cpp:34
+#, kde-format
+msgid "Failed to schedule message for sending later: %1"
+msgstr "Xabarni keyinroq yuborişni rejalaştirib bölmadi: %1"
+
+#: sendlater/sendlaterdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Send Later"
+msgstr "Keyinroq yuboriş"
+
+#: sendlater/sendlaterdialog.cpp:50
+#, kde-format
+msgid "Send Later"
+msgstr "Keyinroq yuboriş"
+
+#: sendlater/sendlaterdialog.cpp:51
+#, kde-format
+msgctxt "@option:check"
+msgid "Delay"
+msgstr "Keçikiş"
+
+#: sendlater/sendlaterdialog.cpp:68
+#, kde-format
+msgid "Days"
+msgstr "Kunlar"
+
+#: sendlater/sendlaterdialog.cpp:68
+#, kde-format
+msgid "Weeks"
+msgstr "Haftalar"
+
+#: sendlater/sendlaterdialog.cpp:68
+#, kde-format
+msgid "Months"
+msgstr "Oylar"
+
+#: sendlater/sendlaterdialog.cpp:68
+#, kde-format
+msgid "Years"
+msgstr "Yillar"
+
+#: sendlater/sendlaterjob.cpp:33
+#, kde-format
+msgid "The Send Later agent is not running."
+msgstr "Keyinroq yuboriş agenti işlamayapti."
+
+#: sendlater/sendlaterremovejob.cpp:28
+#, kde-format
+msgid "Failed to removed message from send later schedule: %1"
+msgstr "Xabarni keyinroq yuboriş jadvalidan olib taşlab bölmadi: %1"
+
+#: sendlater/sendlatertimedatewidget.cpp:37
+#, kde-format
+msgid "You cannot select a date prior to the current date."
+msgstr "Joriy sanadan oldingi sanani tanlay olmaysiz."
+
+#. i18n: ectx: property (text), widget (QLabel, mLabel)
+#: sendlater/ui/sendlaterwidget.ui:29
+#, kde-format
+msgid "Send at:"
+msgstr "Yuboriş vaqti:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, mRecurrence)
+#: sendlater/ui/sendlaterwidget.ui:39
+#, kde-format
+msgid "Repeat every:"
+msgstr "Takrorlaş oraliği:"
+
+#. i18n: ectx: label, entry (ActivateQuickTextFormat), group (Composer)
+#: settings/messagecomposer.kcfg:6
+#, kde-format
+msgid "Show Quick Text Format Bar"
+msgstr "Tezkor matn formatlaş panelini körsatiş"
+
+#. i18n: ectx: label, entry (QuoteSelectionOnly), group (Composer)
+#: settings/messagecomposer.kcfg:10
+#, kde-format
+msgid "Only quote selected text when replying"
+msgstr "Javob berişda faqat tanlangan matndan iqtibos keltiriş"
+
+#. i18n: ectx: label, entry (AutoTextSignature), group (Composer)
+#: settings/messagecomposer.kcfg:14
+#, kde-format
+msgid "A&utomatically insert signature"
+msgstr "Imzoni &avtomatik kiritiş"
+
+#. i18n: ectx: label, entry (PrependSignature), group (Composer)
+#: settings/messagecomposer.kcfg:18
+#, kde-format
+msgid "Insert signature above quoted text"
+msgstr "Imzoni iqtibos keltirilgan matndan yuqoriga kiritiş"
+
+#. i18n: ectx: label, entry (DashDashSignature), group (Composer)
+#: settings/messagecomposer.kcfg:22
+#, kde-format
+msgid "Prepend separator to signature"
+msgstr "Imzodan oldin ajratkiç qöşiş"
+
+#. i18n: ectx: label, entry (ShowBalooSearchInComposer), group (Composer)
+#: settings/messagecomposer.kcfg:26
+#, kde-format
+msgid "Use addresses indexed from emails for autocompletion"
+msgstr "Avtomatik töldiriş uçun xatlardan indekslangan manzillardan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (ShowBalooSearchInComposer), group (Composer)
+#: settings/messagecomposer.kcfg:27
+#, kde-format
+msgid ""
+"Disable this option if you only want contacts from your addressbooks to "
+"appear in the autocompletion list in the composer's address fields."
+msgstr ""
+"Agar xabar tuzuvçining manzil maydonlaridagi avtomatik töldiriş röyxatida "
+"faqat manzillar daftaringizdagi kontaktlar körinişini istasangiz, uşbu "
+"parametrni öçiring."
+
+#. i18n: ectx: label, entry (ShowRecentAddressesInComposer), group (Composer)
+#: settings/messagecomposer.kcfg:31
+#, kde-format
+msgid "Use recent addresses for autocompletion"
+msgstr "Avtomatik töldiriş uçun oxirgi manzillardan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (ShowRecentAddressesInComposer), group (Composer)
+#: settings/messagecomposer.kcfg:32
+#, kde-format
+msgid ""
+"Disable this option if you do not want recently used addresses to appear in "
+"the autocompletion list in the composer's address fields."
+msgstr ""
+"Agar xabar tuzuvçining manzil maydonlaridagi avtomatik töldiriş röyxatida "
+"yaqinda işlatilgan manzillar körinişini istamasangiz, uşbu parametrni "
+"öçiring."
+
+#. i18n: ectx: label, entry (MaximumRecipients), group (Composer)
+#: settings/messagecomposer.kcfg:36
+#, kde-format
+msgid "Maximum number of recipient entries:"
+msgstr "Qabul qiluvçi yozuvlarining maksimal soni:"
+
+#. i18n: ectx: label, entry (WordWrap), group (Composer)
+#: settings/messagecomposer.kcfg:40
+#, kde-format
+msgid "Word &wrap at column:"
+msgstr "Sözlarni &ustunda köçiriş:"
+
+#. i18n: ectx: label, entry (ImprovePlainTextOfHtmlMessage), group (Composer)
+#: settings/messagecomposer.kcfg:50
+#, kde-format
+msgid "Improve plain text version of HTML message"
+msgstr "HTML xabarning oddiy matnli versiyasini yaxşilaş"
+
+#. i18n: ectx: label, entry (CryptoAutoSign), group (Composer)
+#: settings/messagecomposer.kcfg:54
+#, kde-format
+msgid "Sign all messages, if possible"
+msgstr "Imkon bölsa, barça xabarlarni imzolaş"
+
+#. i18n: ectx: label, entry (CryptoAutoEncrypt), group (Composer)
+#: settings/messagecomposer.kcfg:58
+#, kde-format
+msgid "Enable encryption, if we found keys for all recipients"
+msgstr "Agar barça qabul qiluvçilar uçun kalitlar topilsa, şifrlaşni yoqiş"
+
+#. i18n: ectx: label, entry (CryptoWarningUnencrypted), group (Composer)
+#: settings/messagecomposer.kcfg:62
+#, kde-format
+msgid "Warn before sending unencrypted messages"
+msgstr "Şifrlanmagan xabarlarni yuborişdan oldin ogohlantiriş"
+
+#. i18n: ectx: label, entry (CryptoWarningUnsigned), group (Composer)
+#: settings/messagecomposer.kcfg:66
+#, kde-format
+msgid "Warn before sending unsigned messages"
+msgstr "Imzolanmagan xabarlarni yuborişdan oldin ogohlantiriş"
+
+#. i18n: ectx: label, entry (CryptoWarnWhenNearExpire), group (Composer)
+#: settings/messagecomposer.kcfg:70
+#, kde-format
+msgid "Warn if certificates/keys expire soon (configure thresholds below)"
+msgstr ""
+"Sertifikatlar/kalitlarning muddati tez orada tugasa ogohlantiriş "
+"(çegaralarni quyida sozlang)"
+
+#. i18n: ectx: label, entry (CryptoWarnOwnEncrKeyNearExpiryThresholdDays), group (Composer)
+#. i18n: ectx: label, entry (CryptoWarnEncrKeyNearExpiryThresholdDays), group (Composer)
+#: settings/messagecomposer.kcfg:74 settings/messagecomposer.kcfg:78
+#, kde-format
+msgid ""
+"The minimum number of days that the encryption certificate should be valid "
+"before issuing a warning"
+msgstr ""
+"Ogohlantiriş berilişidan oldin şifrlaş sertifikati amal qilişi kerak bölgan "
+"minimal kunlar soni"
+
+#. i18n: ectx: label, entry (CryptoWarnEncrChaincertNearExpiryThresholdDays), group (Composer)
+#: settings/messagecomposer.kcfg:82
+#, kde-format
+msgid ""
+"The minimum number of days that all certificates in the chain should be "
+"valid before issuing a warning"
+msgstr ""
+"Ogohlantiriş berilişidan oldin zanjirdagi barça sertifikatlar amal qilişi "
+"kerak bölgan minimal kunlar soni"
+
+#. i18n: ectx: label, entry (CryptoWarnEncrRootNearExpiryThresholdDays), group (Composer)
+#: settings/messagecomposer.kcfg:86
+#, kde-format
+msgid ""
+"The minimum number of days that the root certificate should be valid before "
+"issuing a warning"
+msgstr ""
+"Ogohlantiriş berilişidan oldin ildiz sertifikat amal qilişi kerak bölgan "
+"minimal kunlar soni"
+
+#. i18n: ectx: label, entry (CryptoShowKeysForApproval), group (Composer)
+#: settings/messagecomposer.kcfg:90
+#, kde-format
+msgid ""
+"Always show the list of encryption keys to select the one which will be used"
+msgstr ""
+"Işlatiladigan kalitni tanlaş uçun doim şifrlaş kalitlari röyxatini körsatiş"
+
+#: snippet/convertsnippetvariablemenu.cpp:27
+#, kde-format
+msgid "To"
+msgstr "Kimga"
+
+#: snippet/convertsnippetvariablemenu.cpp:28
+#, kde-format
+msgid "To Field Address"
+msgstr "«Kimga» maydoni manzili"
+
+#: snippet/convertsnippetvariablemenu.cpp:31
+#, kde-format
+msgid "To Field Last Name"
+msgstr "«Kimga» maydoni familiyasi"
+
+#: snippet/convertsnippetvariablemenu.cpp:34
+#, kde-format
+msgid "To Field First Name"
+msgstr "«Kimga» maydoni ismi"
+
+#: snippet/convertsnippetvariablemenu.cpp:37
+#, kde-format
+msgid "To Field Name"
+msgstr "«Kimga» maydoni nomi"
+
+#: snippet/convertsnippetvariablemenu.cpp:42
+#, kde-format
+msgid "From"
+msgstr "Kimdan"
+
+#: snippet/convertsnippetvariablemenu.cpp:43
+#, kde-format
+msgid "From Field Address"
+msgstr "«Kimdan» maydoni manzili"
+
+#: snippet/convertsnippetvariablemenu.cpp:46
+#, kde-format
+msgid "From Field Last Name"
+msgstr "«Kimdan» maydoni familiyasi"
+
+#: snippet/convertsnippetvariablemenu.cpp:49
+#, kde-format
+msgid "From Field First Name"
+msgstr "«Kimdan» maydoni ismi"
+
+#: snippet/convertsnippetvariablemenu.cpp:52
+#, kde-format
+msgid "From Field Name"
+msgstr "«Kimdan» maydoni nomi"
+
+#: snippet/convertsnippetvariablemenu.cpp:57
+#, kde-format
+msgid "CC"
+msgstr "CC"
+
+#: snippet/convertsnippetvariablemenu.cpp:58
+#, kde-format
+msgid "CC Field Address"
+msgstr "«CC» maydoni manzili"
+
+#: snippet/convertsnippetvariablemenu.cpp:61
+#, kde-format
+msgid "CC Field Last Name"
+msgstr "«CC» maydoni familiyasi"
+
+#: snippet/convertsnippetvariablemenu.cpp:64
+#, kde-format
+msgid "CC Field First Name"
+msgstr "«CC» maydoni ismi"
+
+#: snippet/convertsnippetvariablemenu.cpp:67
+#, kde-format
+msgid "CC Field Name"
+msgstr "«CC» maydoni nomi"
+
+#: snippet/convertsnippetvariablemenu.cpp:73
+#, kde-format
+msgid "Bcc"
+msgstr "Bcc"
+
+#: snippet/convertsnippetvariablemenu.cpp:74
+#, kde-format
+msgid "BCC Field Address"
+msgstr "«BCC» maydoni manzili"
+
+#: snippet/convertsnippetvariablemenu.cpp:77
+#, kde-format
+msgid "BCC Field Last Name"
+msgstr "«BCC» maydoni familiyasi"
+
+#: snippet/convertsnippetvariablemenu.cpp:80
+#, kde-format
+msgid "BCC Field First Name"
+msgstr "«BCC» maydoni ismi"
+
+#: snippet/convertsnippetvariablemenu.cpp:83
+#, kde-format
+msgid "BCC Field Name"
+msgstr "«BCC» maydoni nomi"
+
+#: snippet/convertsnippetvariablemenu.cpp:89
+#, kde-format
+msgid "Attachment"
+msgstr "Ilova"
+
+#: snippet/convertsnippetvariablemenu.cpp:90
+#, kde-format
+msgid "Number Of Attachments"
+msgstr "Ilovalar soni"
+
+#: snippet/convertsnippetvariablemenu.cpp:93
+#, kde-format
+msgid "Names"
+msgstr "Nomlar"
+
+#: snippet/convertsnippetvariablemenu.cpp:96
+#, kde-format
+msgid "Filenames"
+msgstr "Fayl nomlari"
+
+#: snippet/convertsnippetvariablemenu.cpp:99
+#, kde-format
+msgid "Names and Sizes"
+msgstr "Nomlar va ölçamlar"
+
+#: snippet/convertsnippetvariablemenu.cpp:103
+#: snippet/convertsnippetvariablemenu.cpp:126
+#, kde-format
+msgid "Date/Time"
+msgstr "Sana/Vaqt"
+
+#: snippet/convertsnippetvariablemenu.cpp:104
+#, kde-format
+msgid "Day Of Week (%1)"
+msgstr "Hafta kuni (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:107
+#, kde-format
+msgid "Date (%1)"
+msgstr "Sana (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:110
+#, kde-format
+msgid "Long Date (%1)"
+msgstr "Uzun sana (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:113
+#, kde-format
+msgid "Custom Date (%1)"
+msgstr "Maxsus sana (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:116
+#, kde-format
+msgid "Short Time (%1)"
+msgstr "Qisqa vaqt (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:119
+#, kde-format
+msgid "Time (%1)"
+msgstr "Vaqt (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:122
+#, kde-format
+msgid "Year (%1)"
+msgstr "Yil (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:130
+#, kde-format
+msgid "Last Year (%1)"
+msgstr "Ötgan yil (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:133
+#, kde-format
+msgid "Next Year (%1)"
+msgstr "Kelgusi yil (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:136
+#, kde-format
+msgid "Month Number (%1)"
+msgstr "Oy raqami (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:139
+#, kde-format
+msgid "Day Number (%1)"
+msgstr "Kun raqami (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:142
+#, kde-format
+msgid "Day Of Month (%1)"
+msgstr "Oyning kuni (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:145
+#, kde-format
+msgid "Week Number (%1)"
+msgstr "Hafta raqami (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:148
+#, kde-format
+msgid "Month Name Short (%1)"
+msgstr "Oyning qisqa nomi (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:151
+#, kde-format
+msgid "Month Name Long (%1)"
+msgstr "Oyning töliq nomi (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:154
+#, kde-format
+msgid "Last Month Name Long (%1)"
+msgstr "Ötgan oyning töliq nomi (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:157
+#, kde-format
+msgid "Day Of Week Number (%1)"
+msgstr "Hafta kuni raqami (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:160
+#, kde-format
+msgid "Day Of Week Name Short (%1)"
+msgstr "Hafta kunining qisqa nomi (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:163
+#, kde-format
+msgid "Day Of Week Name Long (%1)"
+msgstr "Hafta kunining töliq nomi (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:166
+#, kde-format
+msgid "Year Last Month (%1)"
+msgstr "Ötgan oyning yili (%1)"
+
+#: snippet/convertsnippetvariablemenu.cpp:171
+#, kde-format
+msgid "Misc"
+msgstr "Har xil"
+
+#: snippet/convertsnippetvariablemenu.cpp:172
+#, kde-format
+msgid "Subject"
+msgstr "Mavzu"
+
+#: utils/util.cpp:234
+#, kde-format
+msgctxt ""
+"comma-separated list of keywords that are used to detect whether the user "
+"forgot to attach his attachment. Do not add space between words."
+msgid "attachment,attached"
+msgstr "ilova,biriktirilgan"
+
+#: utils/util.cpp:268
+#, kde-format
+msgid ""
+"The mail dispatcher is not set up, so mails cannot be sent. Do you want to "
+"create a mail dispatcher?"
+msgstr ""
+"Poçta dispetçeri sozlanmagan, şuning uçun xatlarni yuborib bölmaydi. Poçta "
+"dispetçerini yaratişni istaysizmi?"
+
+#: utils/util.cpp:269
+#, kde-format
+msgctxt "@title:window"
+msgid "No mail dispatcher."
+msgstr "Poçta dispetçeri yöq."
+
+#: utils/util.cpp:271
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Mail Dispatcher"
+msgstr "Poçta dispetçerini yaratiş"
+
+#: utils/util.cpp:286
+#, kde-format
+msgid ""
+"The mail dispatcher is offline, so mails cannot be sent. Do you want to make "
+"it online?"
+msgstr ""
+"Poçta dispetçeri oflayn holatda, şuning uçun xatlarni yuborib bölmaydi. Uni "
+"onlayn holatga ötkazişni istaysizmi?"
+
+#: utils/util.cpp:287
+#, kde-format
+msgctxt "@title:window"
+msgid "Mail dispatcher offline."
+msgstr "Poçta dispetçeri oflayn."
+
+#: utils/util.cpp:288
+#, kde-format
+msgctxt "@action:button"
+msgid "Set Online"
+msgstr "Onlayn qiliş"

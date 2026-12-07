@@ -1,0 +1,371 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: libmessagecore6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: attachment/attachmentcompressjob.cpp:51
+#, kde-format
+msgid "Could not initiate attachment compression."
+msgstr "Ilovani siqişni boşlab bölmadi."
+
+#: attachment/attachmentcompressjob.cpp:61
+#, kde-format
+msgid "Could not compress the attachment."
+msgstr "Ilovani siqib bölmadi."
+
+#: attachment/attachmentfromfolderjob.cpp:52
+#, kde-format
+msgid "Could not create compressed file."
+msgstr "Siqilgan faylni yaratib bölmadi."
+
+#: attachment/attachmentfromfolderjob.cpp:90
+#, kde-format
+msgid ""
+"The resulting attachment would be larger than the maximum allowed size, "
+"aborting."
+msgstr ""
+"Hosil bölgan ilova ruxsat etilgan maksimal ölçamdan katta böladi, "
+"töxtatilmoqda."
+
+#: attachment/attachmentfromfolderjob.cpp:100
+#: attachment/attachmentfromfolderjob.cpp:119
+#, kde-format
+msgid "Could not add %1 to the archive"
+msgstr "%1 ni arxivga qöşib bölmadi"
+
+#: attachment/attachmentfromfolderjob.cpp:113
+#, kde-format
+msgid "Could not open %1 for reading."
+msgstr "%1 ni öqiş uçun oçib bölmadi."
+
+#: attachment/attachmentfromurljob.cpp:69
+#, kde-format
+msgctxt "a file called 'unknown.ext'"
+msgid "unknown.%1"
+msgstr "nomaʼlum.%1"
+
+#: attachment/attachmentfromurljob.cpp:71
+#, kde-format
+msgctxt "a file called 'unknown'"
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: attachment/attachmentfromurljob.cpp:103
+#, kde-format
+msgid "\"%1\" not found. Please specify the full path."
+msgstr "\"%1\" topilmadi. Iltimos, töliq yölni körsating."
+
+#: attachment/attachmentfromurljob.cpp:112
+#, kde-format
+msgid "You may not attach files bigger than %1. Share it with storage service."
+msgstr ""
+"%1 dan katta fayllarni ilova qilişingiz mumkin emas. Uni saqlaş xizmati "
+"orqali ulaşing."
+
+#: attachment/attachmentpropertiesdialog.cpp:136
+#, kde-format
+msgid ""
+"<p>The <em>MIME type</em> of the file:</p><p>Normally, you do not need to "
+"touch this setting, since the type of the file is automatically checked; "
+"but, sometimes, %1 may not detect the type correctly -- here is where you "
+"can fix that.</p>"
+msgstr ""
+"<p>Faylning <em>MIME turi</em>:</p><p>Odatda bu sozlamaga tegişingiz şart "
+"emas, çunki fayl turi avtomatik tekşiriladi; ammo baʼzan %1 turni töğri "
+"aniqlamasligi mumkin — buni şu yerda tuzatişingiz mumkin.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:144
+#, kde-format
+msgid ""
+"<p>The estimated size of the attachment:</p><p>Note that, in an email "
+"message, a binary file encoded with base64 will take up four thirds the "
+"actual size of the file.</p>"
+msgstr ""
+"<p>Ilovaning taxminiy ölçami:</p><p>Şuni yodda tutingki, elektron xatda "
+"base64 bilan kodlangan ikkilik fayl faylning haqiqiy ölçamidan tört uçdan "
+"bir qism köproq joy egallaydi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:149
+#, kde-format
+msgid ""
+"<p>The file name of the part:</p><p>Although this defaults to the name of "
+"the attached file, it does not specify the file to be attached; rather, it "
+"suggests a file name to be used by the recipient's mail agent when saving "
+"the part to disk.</p>"
+msgstr ""
+"<p>Qismning fayl nomi:</p><p>Bu standart böyiça ilova qilingan fayl nomi "
+"bölsa-da, ilova qilinadigan faylni belgilamaydi; aksinça, qabul qiluvçining "
+"poçta agenti qismni diskka saqlaşda foydalanadigan fayl nomini taklif qiladi."
+"</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:156
+#, kde-format
+msgid ""
+"<p>A description of the part:</p><p>This is just an informational "
+"description of the part, much like the Subject is for the whole message; "
+"most mail agents will show this information in their message previews "
+"alongside the attachment's icon.</p>"
+msgstr ""
+"<p>Qismning tavsifi:</p><p>Bu xuddi Mavzu butun xabar uçun bölgani kabi "
+"qismning şunçaki maʼlumot beruvçi tavsifidir; aksariyat poçta agentlari uşbu "
+"maʼlumotni xabarni oldindan körişda ilova nişonçasi yonida körsatadi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:163
+#, kde-format
+msgid ""
+"<p>The transport encoding of this part:</p><p>Normally, you do not need to "
+"change this, since %1 will use a decent default encoding, depending on the "
+"MIME type; yet, sometimes, you can significantly reduce the size of the "
+"resulting message, e.g. if a PostScript file does not contain binary data, "
+"but consists of pure text -- in this case, choosing \"quoted-printable\" "
+"over the default \"base64\" will save up to 25% in resulting message size.</"
+"p>"
+msgstr ""
+"<p>Uşbu qismning transport kodlaşi:</p><p>Odatda buni özgartirişingiz şart "
+"emas, çunki %1 MIME turiga qarab munosib standart kodlaşdan foydalanadi; "
+"şunga qaramay, baʼzan hosil bölgan xabar ölçamini sezilarli darajada "
+"kamaytirişingiz mumkin, masalan, agar PostScript faylida ikkilik maʼlumotlar "
+"bölmasa, balki faqat matndan iborat bölsa — bu holda standart \"base64\" "
+"örniga \"quoted-printable\" ni tanlaş natijaviy xabar ölçamini 25% gaça "
+"tejaydi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:174
+#, kde-format
+msgid ""
+"<p>Check this option if you want to suggest to the recipient the automatic "
+"(inline) display of this part in the message preview, instead of the default "
+"icon view;</p><p>Technically, this is carried out by setting this part's "
+"<em>Content-Disposition</em> header field to \"inline\" instead of the "
+"default \"attachment\".</p>"
+msgstr ""
+"<p>Agar qabul qiluvçiga standart nişonça körinişi örniga uşbu qismni xabarni "
+"oldindan körişda avtomatik (içki) körsatişni taklif qilmoqçi bölsangiz, uşbu "
+"parametrni belgilang;</p><p>Texnik jihatdan bu uşbu qismning <em>Content-"
+"Disposition</em> sarlavha maydonini standart \"attachment\" örniga \"inline"
+"\" ga özgartiriş orqali amalga oşiriladi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:182
+#, kde-format
+msgid ""
+"<p>Check this option if you want this message part to be signed.</p><p>The "
+"signature will be made with the key that you associated with the currently-"
+"selected identity.</p>"
+msgstr ""
+"<p>Agar uşbu xabar qismi imzolanişini istasangiz, uşbu parametrni belgilang."
+"</p><p>Imzo siz hozirda tanlangan şaxsiyat bilan boğlagan kalit yordamida "
+"qöyiladi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:188
+#, kde-format
+msgid ""
+"<p>Check this option if you want this message part to be encrypted.</"
+"p><p>The part will be encrypted for the recipients of this message.</p>"
+msgstr ""
+"<p>Agar uşbu xabar qismi şifrlanişini istasangiz, uşbu parametrni belgilang."
+"</p><p>Qism uşbu xabarni qabul qiluvçilar uçun şifrlanadi.</p>"
+
+#: attachment/attachmentpropertiesdialog.cpp:308
+#: attachment/attachmentpropertiesdialog.cpp:323
+#, kde-format
+msgctxt "@title:window"
+msgid "Attachment Properties"
+msgstr "Ilova xossalari"
+
+#: attachment/attachmentupdatejob.cpp:40
+#, kde-format
+msgid "URL is empty."
+msgstr "URL manzil böş."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: attachment/ui/attachmentpropertiesdialog.ui:39
+#: attachment/ui/attachmentpropertiesdialog_readonly.ui:60
+#, kde-format
+msgctxt "MIME type of this attachment"
+msgid "Type:"
+msgstr "Turi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: attachment/ui/attachmentpropertiesdialog.ui:82
+#: attachment/ui/attachmentpropertiesdialog_readonly.ui:87
+#, kde-format
+msgctxt "size of the attachment"
+msgid "Size:"
+msgstr "Ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: attachment/ui/attachmentpropertiesdialog.ui:109
+#: attachment/ui/attachmentpropertiesdialog_readonly.ui:114
+#, kde-format
+msgctxt "file name of the attachment"
+msgid "Name:"
+msgstr "Nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, descriptionLabel)
+#: attachment/ui/attachmentpropertiesdialog.ui:139
+#: attachment/ui/attachmentpropertiesdialog_readonly.ui:134
+#, kde-format
+msgctxt "description of the attachment"
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: attachment/ui/attachmentpropertiesdialog.ui:169
+#: attachment/ui/attachmentpropertiesdialog_readonly.ui:154
+#, kde-format
+msgctxt "encoding of the attachment"
+msgid "Encoding:"
+msgstr "Kodlaş:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, autoDisplay)
+#: attachment/ui/attachmentpropertiesdialog.ui:187
+#, kde-format
+msgid "Suggest automatic display"
+msgstr "Avtomatik körsatişni taklif qiliş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, encrypt)
+#: attachment/ui/attachmentpropertiesdialog.ui:194
+#, kde-format
+msgid "Encrypt this attachment"
+msgstr "Uşbu ilovani şifrlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sign)
+#: attachment/ui/attachmentpropertiesdialog.ui:201
+#, kde-format
+msgid "Sign this attachment"
+msgstr "Uşbu ilovani imzolaş"
+
+#: dkim-verify/dkimmanagerkeymodel.cpp:84
+#, kde-format
+msgid "DKIM Key"
+msgstr "DKIM kaliti"
+
+#: dkim-verify/dkimmanagerkeymodel.cpp:86
+#, kde-format
+msgid "Selector"
+msgstr "Tanlagiç"
+
+#: dkim-verify/dkimmanagerkeymodel.cpp:88
+#, kde-format
+msgid "SDID"
+msgstr "SDID"
+
+#: dkim-verify/dkimmanagerkeymodel.cpp:90
+#, kde-format
+msgid "Inserted"
+msgstr "Qöşildi"
+
+#: dkim-verify/dkimmanagerkeymodel.cpp:92
+#, kde-format
+msgid "Last Used"
+msgstr "Oxirgi işlatilgan"
+
+#. i18n: ectx: whatsthis, entry (OverrideCharacterEncoding), group (Reader)
+#: settings/messagecore.kcfg:25
+#, kde-format
+msgid ""
+"Changing this from its default 'Auto' will force the use of the specified "
+"encoding for all emails, regardless of what they specify themselves."
+msgstr ""
+"Buni standart 'Avto' dan özgartiriş barça elektron xatlar uçun ularning "
+"özida nima körsatilganidan qatʼi nazar, körsatilgan kodlaşdan majburiy "
+"foydalanişga olib keladi."
+
+#. i18n: ectx: label, entry (QuotedText3), group (Reader)
+#: settings/messagecore.kcfg:28
+#, kde-format
+msgid "This is the color used in the 3rd level of quoted text"
+msgstr "Bu iqtibos matnining 3-darajasida işlatiladigan rang"
+
+#. i18n: ectx: label, entry (QuotedText2), group (Reader)
+#: settings/messagecore.kcfg:32
+#, kde-format
+msgid "This is the color used in the 2nd level of quoted text"
+msgstr "Bu iqtibos matnining 2-darajasida işlatiladigan rang"
+
+#. i18n: ectx: label, entry (QuotedText1), group (Reader)
+#: settings/messagecore.kcfg:36
+#, kde-format
+msgid "This is the color used in the 1st level of quoted text"
+msgstr "Bu iqtibos matnining 1-darajasida işlatiladigan rang"
+
+#. i18n: ectx: label, entry (DisplayOwnIdentity), group (Reader)
+#: settings/messagecore.kcfg:41
+#, kde-format
+msgid "Display Own Identity"
+msgstr "Öz şaxsiyatini körsatiş"
+
+#. i18n: ectx: label, entry (ReplaceReplyPrefix), group (Composer)
+#: settings/messagecore.kcfg:49
+#, kde-format
+msgid "Replace recognized prefi&x with \"Re:\""
+msgstr "Aniqlangan &old qöşimçani \"Re:\" bilan almaştiriş"
+
+#. i18n: ectx: label, entry (ReplaceForwardPrefix), group (Composer)
+#: settings/messagecore.kcfg:56
+#, kde-format
+msgid "Replace recognized prefix with \"&Fwd:\""
+msgstr "Aniqlangan old qöşimçani \"&Fwd:\" bilan almaştiriş"
+
+#. i18n: ectx: label, entry (MaximumAttachmentSize), group (Composer)
+#: settings/messagecore.kcfg:60
+#, kde-format
+msgid ""
+"The maximum size in bits that email attachments are allowed to have (-1 for "
+"no limit)"
+msgstr ""
+"Elektron poçta ilovalari ega bölişi mumkin bölgan maksimal ölçam bitlarda "
+"(-1 çeksiz uçun)"
+
+#: utils/dateformatter.cpp:167
+#, kde-format
+msgctxt "invalid time specified"
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: utils/dateformatter.cpp:179
+#, kde-format
+msgid "Today %1"
+msgstr "Bugun %1"
+
+#: utils/dateformatter.cpp:182
+#, kde-format
+msgid "Yesterday %1"
+msgstr "Keça %1"
+
+#: utils/dateformatter.cpp:187
+#, kde-format
+msgctxt "1. weekday, 2. time"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: utils/stringutil.cpp:398
+#, kde-format
+msgctxt "signal that this email is defined in my identity"
+msgid "Me"
+msgstr "Men"
