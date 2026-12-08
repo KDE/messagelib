@@ -3941,6 +3941,8 @@ void ModelPrivate::viewItemJobStep()
     QModelIndex currentIndexBeforeStep = mView->currentIndex();
     Item *currentItemBeforeStep = currentIndexBeforeStep.isValid() ? static_cast<Item *>(currentIndexBeforeStep.internalPointer()) : nullptr;
 
+    const bool currentItemWasSelected = currentIndexBeforeStep.isValid() && mView->selectionModel()->isSelected(currentIndexBeforeStep);
+
     // mCurrentItemToRestoreAfterViewItemJobStep will be zeroed out if it's killed
     mCurrentItemToRestoreAfterViewItemJobStep = currentItemBeforeStep;
 
@@ -4100,7 +4102,16 @@ void ModelPrivate::viewItemJobStep()
             }
         }
 
-        // FIXME: If it was selected before the change, then re-select it (it may happen that it's not)
+        // Restore the selection if the current item was selected before the change.
+        if (mCurrentItemToRestoreAfterViewItemJobStep == currentItemBeforeStep && currentItemWasSelected) {
+            const QModelIndex restoredIndex = q->index(mCurrentItemToRestoreAfterViewItemJobStep, 0);
+            if (!mView->selectionModel()->isSelected(restoredIndex)) {
+                QItemSelection selection;
+                selection.append(QItemSelectionRange(restoredIndex));
+                mView->selectionModel()->select(selection, QItemSelectionModel::Select | QItemSelectionModel::Rows);
+            }
+        }
+
         if (lockViewDirection == 0) {
             // we prefer to keep the currently selected item steady in the view
             QRect rectAfterViewItemJobStep = mView->visualRect(q->index(mCurrentItemToRestoreAfterViewItemJobStep, 0));
