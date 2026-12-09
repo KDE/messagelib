@@ -72,6 +72,7 @@ void DKIMManagerKeyDialog::loadKeys()
 void DKIMManagerKeyDialog::slotAccept()
 {
     mManagerWidget->saveKeys();
+    accept();
 }
 
 #include "moc_dkimmanagerkeydialog.cpp"
