@@ -58,6 +58,7 @@
 #include <KMime/Content>
 
 #include <QFileDialog>
+#include <memory>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageComposer;
@@ -645,8 +646,7 @@ void AttachmentControllerBase::openAttachment(const AttachmentPart::Ptr &part)
 
 void AttachmentControllerBase::viewAttachment(const AttachmentPart::Ptr &part)
 {
-    auto composer = new MessageComposer::ComposerJob;
-    auto attachmentJob = new MessageComposer::AttachmentJob(part, composer);
+    auto attachmentJob = new MessageComposer::AttachmentJob(part, this);
     connect(attachmentJob, &AttachmentJob::result, this, [this](KJob *job) {
         d->slotAttachmentContentCreated(job);
     });
