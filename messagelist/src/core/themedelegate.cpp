@@ -235,7 +235,9 @@ static inline void compute_bounding_rect_for_left_aligned_elided_text(const QStr
 
 static inline const QPixmap *get_read_state_icon(const Theme *theme, Item *item)
 {
-    if (item->status().isQueued()) {
+    if (item->status().isDeleted()) {
+        return theme->pixmap(Theme::IconDeleted);
+    } else if (item->status().isQueued()) {
         return theme->pixmap(Theme::IconQueued);
     } else if (item->status().isSent()) {
         return theme->pixmap(Theme::IconSent);
@@ -243,8 +245,6 @@ static inline const QPixmap *get_read_state_icon(const Theme *theme, Item *item)
         return theme->pixmap(Theme::IconRead);
     } else if (!item->status().isRead()) {
         return theme->pixmap(Theme::IconUnread);
-    } else if (item->status().isDeleted()) {
-        return theme->pixmap(Theme::IconDeleted);
     }
 
     // Uhm... should never happen.. but fallback to "read"...
