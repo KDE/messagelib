@@ -244,7 +244,8 @@ void ComposerViewBase::setMessage(const std::shared_ptr<KMime::Message> &msg, bo
         m_editor->setPlainText(otp.plainTextContent());
     } else {
         // Bug 372085 <div id="name"> is replaced in qtextedit by <a id="name">... => break url
-        htmlContent.replace(QRegularExpression(u"<div\\s*id=\".*\">"_s), u"<div>"_s);
+        static const QRegularExpression reg(u"<div\\s*id=\".*\">"_s);
+        htmlContent.replace(reg, u"<div>"_s);
         m_editor->setHtml(htmlContent);
         Q_EMIT enableHtml();
         collectImages(m_msg.get());
