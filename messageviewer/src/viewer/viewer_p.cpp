@@ -929,6 +929,10 @@ qreal ViewerPrivate::webViewZoomFactor() const
 
 void ViewerPrivate::slotWheelZoomChanged(int numSteps)
 {
+    if (!mZoomActionMenu) {
+        return;
+    }
+
     const qreal factor = mZoomActionMenu->zoomFactor() + numSteps * 10;
     applyZoomValue(factor);
 }
