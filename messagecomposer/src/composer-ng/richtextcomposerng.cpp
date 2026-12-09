@@ -446,7 +446,7 @@ void RichTextComposerNg::insertSignature(const KIdentityManagementCore::Signatur
         }
 
         if (!ok && !errorMessage.isEmpty()) {
-            KMessageBox::error(nullptr, errorMessage);
+            KMessageBox::error(this, errorMessage);
         }
 
         insertSignatureHelper(signatureStr,
