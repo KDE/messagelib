@@ -197,6 +197,7 @@ public:
 private:
     class AttachmentPartPrivate;
     AttachmentPartPrivate *const d;
+    Q_DISABLE_COPY(AttachmentPart)
 };
 }
 
