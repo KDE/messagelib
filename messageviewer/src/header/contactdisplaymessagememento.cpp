@@ -49,16 +49,17 @@ void ContactDisplayMessageMemento::slotSearchJobFinished(KJob *job)
         return;
     }
 
-    const int contactSize(searchJob->contacts().size());
+    const auto contacts = searchJob->contacts();
+    const int contactSize = contacts.size();
     if (contactSize >= 1) {
         bool useGravatar = true;
         if (contactSize > 1) {
             qCWarning(MESSAGEVIEWER_VIEWER_FORMAT_LOG) << " more than 1 contact was found we return first contact";
         }
 
-        const KContacts::Addressee addressee = searchJob->contacts().at(0);
+        const KContacts::Addressee addressee = contacts.at(0);
         processAddress(addressee);
-        if (searchPhoto(searchJob->contacts())) {
+        if (searchPhoto(contacts)) {
             // We have a data raw => we can update message
             if (mPhoto.isIntern()) {
                 useGravatar = false;
