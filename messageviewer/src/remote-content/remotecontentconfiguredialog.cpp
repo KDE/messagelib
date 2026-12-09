@@ -29,7 +29,7 @@ RemoteContentConfigureDialog::RemoteContentConfigureDialog(QWidget *parent)
     mRemoteContentConfigureWidget->setObjectName("mRemoteContentConfigureWidget"_L1);
     mainLayout->addWidget(mRemoteContentConfigureWidget);
 
-    auto buttonBox = new QDialogButtonBox(QDialogButtonBox::Close, this);
+    auto buttonBox = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, this);
     buttonBox->setObjectName("buttonBox"_L1);
     connect(buttonBox, &QDialogButtonBox::accepted, this, &RemoteContentConfigureDialog::slotAccept);
     connect(buttonBox, &QDialogButtonBox::rejected, this, &RemoteContentConfigureDialog::reject);
