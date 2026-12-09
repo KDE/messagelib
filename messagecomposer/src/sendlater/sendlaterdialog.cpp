@@ -80,10 +80,7 @@ SendLaterDialog::SendLaterDialog(SendLaterInfo *info, QWidget *parent)
     resize(180, 120);
 }
 
-SendLaterDialog::~SendLaterDialog()
-{
-    delete mSendLaterWidget;
-}
+SendLaterDialog::~SendLaterDialog() = default;
 
 void SendLaterDialog::slotDateChanged(const QString &date)
 {

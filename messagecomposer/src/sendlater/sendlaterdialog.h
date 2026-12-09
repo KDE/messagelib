@@ -10,6 +10,7 @@
 #include <QDialog>
 
 #include "messagecomposer_export.h"
+#include <memory>
 
 class QCheckBox;
 class QPushButton;
@@ -73,7 +74,7 @@ private:
     QDateTime mSendDateTime;
     SendLaterAction mAction = Unknown;
     QCheckBox *mDelay = nullptr;
-    Ui::SendLaterWidget *const mSendLaterWidget;
+    std::unique_ptr<Ui::SendLaterWidget> mSendLaterWidget;
     SendLaterInfo *mInfo = nullptr;
     QPushButton *mOkButton = nullptr;
 };
