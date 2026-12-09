@@ -2069,6 +2069,7 @@ bool ComposerViewBase::determineWhetherToSign(bool doSignCompletely, KeyResolver
                                                KGuiItem(i18nc("@action:button", "Send &Unsigned")))
             == KMessageBox::Cancel) {
             result = false;
+            canceled = true;
             return false;
         } else {
             markAllAttachmentsForSigning(false);
