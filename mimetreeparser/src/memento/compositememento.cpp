@@ -23,8 +23,9 @@ bool CompositeMemento::start()
     mRunningMementos = 0;
     for (auto *memento : mMementos) {
         connect(memento, &CryptoBodyPartMemento::update, this, &CompositeMemento::subMementoFinished);
-        ++mRunningMementos;
-        memento->start();
+        if (memento->start()) {
+            ++mRunningMementos;
+        }
     }
 
     return true;
@@ -41,8 +42,9 @@ void CompositeMemento::exec()
                 el.quit();
             }
         });
-        memento->start();
-        ++counter;
+        if (memento->start()) {
+            ++counter;
+        }
     }
     el.exec();
 }

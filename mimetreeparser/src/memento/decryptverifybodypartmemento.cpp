@@ -31,6 +31,7 @@ bool DecryptVerifyBodyPartMemento::start()
     Q_ASSERT(m_job);
     if (const Error err = m_job->start(m_cipherText)) {
         m_dr = DecryptionResult(err);
+        m_job->deleteLater();
         return false;
     }
     connect(m_job.data(), &DecryptVerifyJob::result, this, &DecryptVerifyBodyPartMemento::slotResult);

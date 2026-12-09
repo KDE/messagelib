@@ -26,7 +26,7 @@ bool KeyCacheMemento::start()
         // delay completion
         QTimer::singleShot(0, this, &KeyCacheMemento::slotKeyCacheInitialized);
     } else {
-        connect(m_keyCache.get(), &Kleo::KeyCache::keyListingDone, this, &KeyCacheMemento::slotKeyCacheInitialized);
+        connect(m_keyCache.get(), &Kleo::KeyCache::keyListingDone, this, &KeyCacheMemento::slotKeyCacheInitialized, Qt::SingleShotConnection);
         m_keyCache->startKeyListing(m_protocol);
     }
 

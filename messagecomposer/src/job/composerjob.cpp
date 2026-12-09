@@ -452,8 +452,7 @@ void ComposerJobPrivate::composeWithLateAttachments(std::unique_ptr<KMime::Conte
             multiJob->appendSubjob(eJob);
         } else {
             qCDebug(MESSAGECOMPOSER_LOG) << "attaching plain non-crypto attachment";
-            auto attachSecondJob = new AttachmentJob(attachment, q);
-            multiJob->appendSubjob(attachSecondJob);
+            multiJob->appendSubjob(attachJob);
         }
     }
 

@@ -46,6 +46,7 @@ bool VerifyDetachedBodyPartMemento::start()
     connect(m_job.data(), &VerifyDetachedJob::result, this, &VerifyDetachedBodyPartMemento::slotResult);
     if (const Error err = m_job->start(m_signature, m_plainText)) {
         m_vr = VerificationResult(err);
+        m_job->deleteLater();
 #ifdef DEBUG_SIGNATURE
         qCDebug(MIMETREEPARSER_LOG) << "tokoe: VerifyDetachedBodyPartMemento stopped with error";
 #endif

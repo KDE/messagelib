@@ -44,6 +44,7 @@ bool VerifyOpaqueBodyPartMemento::start()
 #endif
     if (const Error err = m_job->start(m_signature)) {
         m_vr = VerificationResult(err);
+        m_job->deleteLater();
 #ifdef DEBUG_SIGNATURE
         qCDebug(MIMETREEPARSER_LOG) << "tokoe: VerifyOpaqueBodyPartMemento stopped with error";
 #endif
