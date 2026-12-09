@@ -36,7 +36,7 @@ static QString check_sender(const std::shared_ptr<KMime::Message> &message, QByt
         headerValue = header;
         header = header.mid(6, header.indexOf(u'@') - 6);
     } else {
-        const int index = header.indexOf("-owner@ "_L1);
+        const int index = header.indexOf("-owner@"_L1);
         if (index == -1) {
             return {};
         }
