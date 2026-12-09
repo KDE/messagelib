@@ -290,7 +290,6 @@ void AttachmentPropertiesDialog::AttachmentPropertiesDialogPrivate::saveToPart()
     mPart->setInline(ui->autoDisplay->isChecked());
     mPart->setSigned(ui->sign->isChecked());
     mPart->setEncrypted(ui->encrypt->isChecked());
-    mPart->setInline(ui->autoDisplay->isChecked());
 
     if (ui->mimeType->currentText().startsWith("message"_L1) && ui->encoding->itemData(ui->encoding->currentIndex()) != KMime::Headers::CE7Bit
         && ui->encoding->itemData(ui->encoding->currentIndex()) != KMime::Headers::CE8Bit) {
