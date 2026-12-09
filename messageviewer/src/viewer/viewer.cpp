@@ -27,13 +27,9 @@
 #include <TextAddonsWidgets/OpenSavedFileFolderWidget>
 #include <WebEngineViewer/WebEngineManageScript>
 
-#include <Akonadi/ErrorAttribute>
-
 #include <KLocalizedString>
 
 #include <QGuiApplication>
-
-#include <Akonadi/MDNStateAttribute>
 
 namespace MessageViewer
 {
@@ -540,8 +536,6 @@ Akonadi::ItemFetchJob *Viewer::createFetchJob(const Akonadi::Item &item)
     job->fetchScope().fetchAllAttributes();
     job->fetchScope().setAncestorRetrieval(Akonadi::ItemFetchScope::Parent);
     job->fetchScope().fetchFullPayload(true);
-    job->fetchScope().fetchAttribute<Akonadi::ErrorAttribute>();
-    job->fetchScope().fetchAttribute<Akonadi::MDNStateAttribute>();
     return job;
 }
 
