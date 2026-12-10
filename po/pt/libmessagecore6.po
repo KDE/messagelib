@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2019-12-17 11:45+0000\n"
 "Last-Translator: Pedro Morais <morais@kde.org>\n"
 "Language-Team: pt <kde-i18n-pt@kde.org>\n"
@@ -225,8 +225,8 @@ msgstr ""
 "<p>Assinale esta opção se desejar que esta componente seja cifrada;</p><p>a "
 "componente será cifrada para os destinatários desta mensagem</p>"
 
-#: attachment/attachmentpropertiesdialog.cpp:308
-#: attachment/attachmentpropertiesdialog.cpp:323
+#: attachment/attachmentpropertiesdialog.cpp:307
+#: attachment/attachmentpropertiesdialog.cpp:322
 #, kde-format
 msgctxt "@title:window"
 msgid "Attachment Properties"

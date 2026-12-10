@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecore\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-10-21 14:36+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -192,8 +192,8 @@ msgstr ""
 "p><p>Після цього програма зашифрує відповідну частину для отримувачів цього "
 "повідомлення</p>"
 
-#: attachment/attachmentpropertiesdialog.cpp:308
-#: attachment/attachmentpropertiesdialog.cpp:323
+#: attachment/attachmentpropertiesdialog.cpp:307
+#: attachment/attachmentpropertiesdialog.cpp:322
 #, kde-format
 msgctxt "@title:window"
 msgid "Attachment Properties"

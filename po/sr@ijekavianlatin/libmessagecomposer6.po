@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2017-12-15 12:38+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -20,14 +20,14 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Generator: Lokalize 1.0\n"
 
-#: attachment/attachmentcontrollerbase.cpp:161
+#: attachment/attachmentcontrollerbase.cpp:162
 #, fuzzy, kde-format
 #| msgid "Failed to compress attachment"
 msgctxt "@title:window"
 msgid "Failed to compress attachment"
 msgstr "Neuspelo kompresovanje priloga"
 
-#: attachment/attachmentcontrollerbase.cpp:172
+#: attachment/attachmentcontrollerbase.cpp:173
 #, kde-format
 msgid ""
 "The compressed attachment is larger than the original. Do you want to keep "
@@ -35,160 +35,160 @@ msgid ""
 msgstr ""
 "Kompresovani fajl je veći od originalnog. Želite li da zadržite originalni?"
 
-#: attachment/attachmentcontrollerbase.cpp:175
+#: attachment/attachmentcontrollerbase.cpp:176
 #, kde-format
 msgctxt "Do not compress"
 msgid "Keep"
 msgstr "Zadrži"
 
-#: attachment/attachmentcontrollerbase.cpp:176
+#: attachment/attachmentcontrollerbase.cpp:177
 #, fuzzy, kde-format
 #| msgid "Compress"
 msgctxt "@action:button"
 msgid "Compress"
 msgstr "Kompresuj"
 
-#: attachment/attachmentcontrollerbase.cpp:195
+#: attachment/attachmentcontrollerbase.cpp:196
 #: attachment/attachmentcontrollerbase.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach file"
 msgstr "Ne mogu da priložim fajl"
 
-#: attachment/attachmentcontrollerbase.cpp:272
+#: attachment/attachmentcontrollerbase.cpp:273
 #, fuzzy, kde-format
 #| msgid "Failed to reload attachment"
 msgctxt "@title:window"
 msgid "Failed to reload attachment"
 msgstr "Neuspelo ponovno učitavanje priloga"
 
-#: attachment/attachmentcontrollerbase.cpp:330
+#: attachment/attachmentcontrollerbase.cpp:331
 #, fuzzy, kde-format
 #| msgid "Failed to attach public key"
 msgctxt "@title:window"
 msgid "Failed to attach public key"
 msgstr "Ne mogu da priložim javni ključ"
 
-#: attachment/attachmentcontrollerbase.cpp:344
+#: attachment/attachmentcontrollerbase.cpp:345
 #, fuzzy, kde-format
 #| msgid "Failed to attach file"
 msgctxt "@title:window"
 msgid "Failed to attach vCard"
 msgstr "Ne mogu da priložim fajl"
 
-#: attachment/attachmentcontrollerbase.cpp:357
+#: attachment/attachmentcontrollerbase.cpp:358
 #, fuzzy, kde-format
 #| msgid "Failed to attach file"
 msgctxt "@title:window"
 msgid "Failed to attach text from clipboard"
 msgstr "Ne mogu da priložim fajl"
 
-#: attachment/attachmentcontrollerbase.cpp:419
+#: attachment/attachmentcontrollerbase.cpp:420
 #, fuzzy, kde-format
 #| msgid "Attach &Public Key..."
 msgctxt "@action"
 msgid "Attach &Public Key..."
 msgstr "Priloži &javni ključ..."
 
-#: attachment/attachmentcontrollerbase.cpp:422
+#: attachment/attachmentcontrollerbase.cpp:423
 #, fuzzy, kde-format
 #| msgid "Attach &My Public Key"
 msgctxt "@action"
 msgid "Attach &My Public Key"
 msgstr "Priloži &moj javni ključ"
 
-#: attachment/attachmentcontrollerbase.cpp:425
-#: attachment/attachmentcontrollerbase.cpp:430
-#: attachment/attachmentcontrollerbase.cpp:436
-#: attachment/attachmentcontrollerbase.cpp:445
+#: attachment/attachmentcontrollerbase.cpp:426
+#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:437
+#: attachment/attachmentcontrollerbase.cpp:446
 #, kde-format
 msgid "Attach"
 msgstr "Priloži"
 
-#: attachment/attachmentcontrollerbase.cpp:429
+#: attachment/attachmentcontrollerbase.cpp:430
 #, kde-format
 msgid "&Attach File..."
 msgstr "&Priloži fajl..."
 
-#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:432
 #, kde-format
 msgid "Add Attachment..."
 msgstr "Dodaj prilog..."
 
-#: attachment/attachmentcontrollerbase.cpp:435
+#: attachment/attachmentcontrollerbase.cpp:436
 #, kde-format
 msgid "&Attach Directory..."
 msgstr "&Priloži fasciklu..."
 
-#: attachment/attachmentcontrollerbase.cpp:439
+#: attachment/attachmentcontrollerbase.cpp:440
 #, fuzzy, kde-format
 #| msgid "Attach Own vCard"
 msgctxt "@action"
 msgid "Attach Own vCard"
 msgstr "Priloži moj vCard"
 
-#: attachment/attachmentcontrollerbase.cpp:440
+#: attachment/attachmentcontrollerbase.cpp:441
 #, kde-format
 msgid "Own vCard"
 msgstr "Moj vCard"
 
-#: attachment/attachmentcontrollerbase.cpp:444
+#: attachment/attachmentcontrollerbase.cpp:445
 #, kde-format
 msgid "&Attach vCards..."
 msgstr "&Priloži vCardove..."
 
-#: attachment/attachmentcontrollerbase.cpp:448
+#: attachment/attachmentcontrollerbase.cpp:449
 #, fuzzy, kde-format
 #| msgid "&Attach vCards..."
 msgid "&Attach Text From Clipboard..."
 msgstr "&Priloži vCardove..."
 
-#: attachment/attachmentcontrollerbase.cpp:449
+#: attachment/attachmentcontrollerbase.cpp:450
 #, kde-format
 msgid "Attach Text From Clipboard"
 msgstr ""
 
-#: attachment/attachmentcontrollerbase.cpp:461
+#: attachment/attachmentcontrollerbase.cpp:462
 #, kde-format
 msgid "&Remove Attachment"
 msgstr "&Ukloni prilog"
 
-#: attachment/attachmentcontrollerbase.cpp:462
+#: attachment/attachmentcontrollerbase.cpp:463
 #, kde-format
 msgid "Remove"
 msgstr "Ukloni"
 
 # skip-rule: t-view_menu
-#: attachment/attachmentcontrollerbase.cpp:470
+#: attachment/attachmentcontrollerbase.cpp:471
 #, kde-format
 msgctxt "to view"
 msgid "View"
 msgstr "Prikaži"
 
-#: attachment/attachmentcontrollerbase.cpp:475
+#: attachment/attachmentcontrollerbase.cpp:476
 #, kde-format
 msgctxt "to edit"
 msgid "Edit"
 msgstr "Uredi"
 
-#: attachment/attachmentcontrollerbase.cpp:480
+#: attachment/attachmentcontrollerbase.cpp:481
 #, fuzzy, kde-format
 #| msgid "Edit With..."
 msgctxt "@action"
 msgid "Edit With..."
 msgstr "Uredi pomoću..."
 
-#: attachment/attachmentcontrollerbase.cpp:485
+#: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "&Save Attachment As..."
 msgstr "&Sačuvaj prilog kao..."
 
-#: attachment/attachmentcontrollerbase.cpp:486
+#: attachment/attachmentcontrollerbase.cpp:487
 #, kde-format
 msgid "Save As..."
 msgstr "Sačuvaj kao..."
 
-#: attachment/attachmentcontrollerbase.cpp:494
+#: attachment/attachmentcontrollerbase.cpp:495
 #, fuzzy, kde-format
 #| msgid "Attachment Pr&operties..."
 msgctxt "@action"
@@ -196,33 +196,33 @@ msgid "Attachment Pr&operties..."
 msgstr "&Svojstva priloga..."
 
 # >> @item:inlistbox
-#: attachment/attachmentcontrollerbase.cpp:495
+#: attachment/attachmentcontrollerbase.cpp:496
 #, fuzzy, kde-format
 #| msgid "Properties"
 msgctxt "@action"
 msgid "Properties"
 msgstr "Svojstva"
 
-#: attachment/attachmentcontrollerbase.cpp:503
+#: attachment/attachmentcontrollerbase.cpp:504
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@action"
 msgid "Select All"
 msgstr "Izaberi sve"
 
-#: attachment/attachmentcontrollerbase.cpp:506
+#: attachment/attachmentcontrollerbase.cpp:507
 #, kde-format
 msgid "Reload"
 msgstr "Učitaj ponovo"
 
-#: attachment/attachmentcontrollerbase.cpp:629
+#: attachment/attachmentcontrollerbase.cpp:630
 #: attachment/attachmentcontrollerbase.cpp:682
 #, kde-format
 msgid "KMail was unable to write the attachment to a temporary file."
 msgstr "K‑pošta ne može da upiše prilog u privremeni fajl."
 
-#: attachment/attachmentcontrollerbase.cpp:630
-#: attachment/attachmentcontrollerbase.cpp:639
+#: attachment/attachmentcontrollerbase.cpp:631
+#: attachment/attachmentcontrollerbase.cpp:640
 #, fuzzy, kde-format
 #| msgid "Unable to open attachment"
 msgctxt "@title:window"
@@ -398,37 +398,37 @@ msgid ""
 "loss, editing the attachment will be aborted."
 msgstr ""
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign/encrypt"
 msgstr "&Zadrži obeležavanje, ne potpisuj/šifruj"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not encrypt"
 msgstr "&Zadrži obeležavanje, ne šifruj"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign"
 msgstr "&Zadrži obeležavanje, ne potpisuj"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign/Encrypt (delete markup)"
 msgstr "Potpiši/šifruj (obriši obeležavanje)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Encrypt (delete markup)"
 msgstr "Šifruj (obriši obeležavanje)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign (delete markup)"
 msgstr "Potpiši (obriši obeležavanje)"
 
-#: composer/composerviewbase.cpp:358
+#: composer/composerviewbase.cpp:359
 #, kde-format
 msgid ""
 "<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
@@ -437,25 +437,25 @@ msgstr ""
 "<qt><p>Utkano potpisivanje i šifrovanje HTML poruka nije moguće.</"
 "p><p>Želite li da obrišete obeležavanje?</p></qt>"
 
-#: composer/composerviewbase.cpp:360
+#: composer/composerviewbase.cpp:361
 #, fuzzy, kde-format
 #| msgid "Sign/Encrypt Message?"
 msgctxt "@title:window"
 msgid "Sign/Encrypt Message?"
 msgstr "Potpisati/šifrovati poruku?"
 
-#: composer/composerviewbase.cpp:536
+#: composer/composerviewbase.cpp:537
 #, kde-format
 msgid "It was not possible to create a message composer."
 msgstr "Nije bilo moguće napraviti sastavljač poruke."
 
-#: composer/composerviewbase.cpp:546
+#: composer/composerviewbase.cpp:547
 #, kde-format
 msgid "Do you want to resize images?"
 msgstr "Želite li da promenite veličine slika?"
 
 # >> @title:window
-#: composer/composerviewbase.cpp:547
+#: composer/composerviewbase.cpp:548
 #, fuzzy, kde-format
 #| msgid "Auto Resize Images"
 msgctxt "@title:window"
@@ -463,60 +463,60 @@ msgid "Auto Resize Images"
 msgstr "Promena veličine slike"
 
 # >> @title:window
-#: composer/composerviewbase.cpp:548
+#: composer/composerviewbase.cpp:549
 #, fuzzy, kde-format
 #| msgid "Auto Resize Images"
 msgctxt "@action:button"
 msgid "Auto Resize"
 msgstr "Promena veličine slike"
 
-#: composer/composerviewbase.cpp:549
+#: composer/composerviewbase.cpp:550
 #, fuzzy, kde-format
 #| msgid "Do &Not Sign"
 msgctxt "@action:button"
 msgid "Do Not Resize"
 msgstr "&Ne potpisuj"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, fuzzy, kde-format
 #| msgid "OpenPGP Key Expired"
 msgctxt "@title:window"
 msgid "OpenPGP Key Expired"
 msgstr "OpenPGP ključ je istekao"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, fuzzy, kde-format
 #| msgid "S/MIME Certificate Expired"
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
 msgstr "S/MIME sertifikat je istekao"
 
-#: composer/composerviewbase.cpp:756
+#: composer/composerviewbase.cpp:757
 #, fuzzy, kde-format
 #| msgid "OpenPGP Key Expires Soon"
 msgctxt "@title:window"
 msgid "OpenPGP Key Expires Soon"
 msgstr "OpenPGP ključ uskoro ističe"
 
-#: composer/composerviewbase.cpp:757
+#: composer/composerviewbase.cpp:758
 #, fuzzy, kde-format
 #| msgid "S/MIME Certificate Expires Soon"
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expires Soon"
 msgstr "S/MIME sertifikat uskoro ističe"
 
-#: composer/composerviewbase.cpp:831 composer/composerviewbase.cpp:845
-#: composer/composerviewbase.cpp:877
+#: composer/composerviewbase.cpp:832 composer/composerviewbase.cpp:846
+#: composer/composerviewbase.cpp:878
 #, kde-format
 msgid "Failed to resolve keys. Please report a bug."
 msgstr "Neuspelo razrešavanje ključeva. Prijavite ovo kao grešku."
 
-#: composer/composerviewbase.cpp:1086 composer/composerviewbase.cpp:1364
+#: composer/composerviewbase.cpp:1087 composer/composerviewbase.cpp:1365
 #, kde-format
 msgid "Job cancelled by the user"
 msgstr "Korisnik je otkazao posao"
 
-#: composer/composerviewbase.cpp:1091
+#: composer/composerviewbase.cpp:1092
 #, kde-format
 msgid ""
 "Could not compose message: %1 \n"
@@ -525,38 +525,38 @@ msgstr ""
 "Ne mogu da sastavim poruku: %1 \n"
 "Prijavite ovo kao grešku."
 
-#: composer/composerviewbase.cpp:1093
+#: composer/composerviewbase.cpp:1094
 #, kde-format
 msgid "Could not compose message: %1"
 msgstr "Ne mogu da sastavim poruku: %1"
 
-#: composer/composerviewbase.cpp:1198
+#: composer/composerviewbase.cpp:1199
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
 msgstr "Problemi pri pokušaju pripravljanja poruke za slanje: %1"
 
-#: composer/composerviewbase.cpp:1367
+#: composer/composerviewbase.cpp:1368
 #, kde-format
 msgid "Could not autosave message: %1"
 msgstr "Ne mogu da automatski sačuvam poruku: %1"
 
-#: composer/composerviewbase.cpp:1386
+#: composer/composerviewbase.cpp:1387
 #, kde-format
 msgid "Could not write all data to file."
 msgstr "Ne mogu da upišem sve podatke u fajl."
 
-#: composer/composerviewbase.cpp:1389
+#: composer/composerviewbase.cpp:1390
 #, kde-format
 msgid "Could not finalize the file."
 msgstr "Ne mogu da dovršim fajl."
 
-#: composer/composerviewbase.cpp:1393
+#: composer/composerviewbase.cpp:1394
 #, kde-format
 msgid "Could not open file."
 msgstr "Ne mogu da otvorim fajl."
 
 # >> %1 file name, %2 error message
-#: composer/composerviewbase.cpp:1400
+#: composer/composerviewbase.cpp:1401
 #, kde-format
 msgid ""
 "Autosaving the message as %1 failed.\n"
@@ -567,19 +567,19 @@ msgstr ""
 "%2\n"
 "Razlog: %3"
 
-#: composer/composerviewbase.cpp:1406
+#: composer/composerviewbase.cpp:1407
 #, fuzzy, kde-format
 #| msgid "Autosaving Message Failed"
 msgctxt "@title:window"
 msgid "Autosaving Message Failed"
 msgstr "Automatsko upisivanje poruke nije uspelo"
 
-#: composer/composerviewbase.cpp:1519
+#: composer/composerviewbase.cpp:1520
 #, kde-format
 msgid "Failed to save the message: %1"
 msgstr "Neuspelo upisivanje poruke: %1"
 
-#: composer/composerviewbase.cpp:1949
+#: composer/composerviewbase.cpp:1950
 #, kde-format
 msgid ""
 "The message you have composed seems to refer to an attached file but you "
@@ -590,28 +590,28 @@ msgstr ""
 "niste priložili.\n"
 "Želite li da priložite fajl uz poruku?"
 
-#: composer/composerviewbase.cpp:1952
+#: composer/composerviewbase.cpp:1953
 #, fuzzy, kde-format
 #| msgid "File Attachment Reminder"
 msgctxt "@title:window"
 msgid "File Attachment Reminder"
 msgstr "Podsetnik za prilaganje fajla"
 
-#: composer/composerviewbase.cpp:1953
+#: composer/composerviewbase.cpp:1954
 #, fuzzy, kde-format
 #| msgid "&Attach File..."
 msgctxt "@action:button"
 msgid "&Attach File..."
 msgstr "&Priloži fajl..."
 
-#: composer/composerviewbase.cpp:1954
+#: composer/composerviewbase.cpp:1955
 #, fuzzy, kde-format
 #| msgid "&Send as Is"
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "Poš&alji kako jeste"
 
-#: composer/composerviewbase.cpp:2006
+#: composer/composerviewbase.cpp:2007
 #, kde-format
 msgid ""
 "Examination of the recipient's signing preferences yielded that you be asked "
@@ -622,27 +622,27 @@ msgstr ""
 "pitati želite li da potpišete poruku ili ne.\n"
 "Potpisati poruku?"
 
-#: composer/composerviewbase.cpp:2012 composer/composerviewbase.cpp:2040
+#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
 #, fuzzy, kde-format
 #| msgid "Sign Message?"
 msgctxt "@title:window"
 msgid "Sign Message?"
 msgstr "Potpisati poruku?"
 
-#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
+#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
 #, kde-format
 msgctxt "to sign"
 msgid "&Sign"
 msgstr "&Potpiši"
 
-#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#: composer/composerviewbase.cpp:2015 composer/composerviewbase.cpp:2043
 #, fuzzy, kde-format
 #| msgid "Do &Not Sign"
 msgctxt "@action:button"
 msgid "Do &Not Sign"
 msgstr "&Ne potpisuj"
 
-#: composer/composerviewbase.cpp:2035
+#: composer/composerviewbase.cpp:2036
 #, kde-format
 msgid ""
 "There are conflicting signing preferences for these recipients.\n"
@@ -651,7 +651,7 @@ msgstr ""
 "Neke postavke potpisivanja u sukobu su za ove primaoce.\n"
 "Potpisati ovu poruku?"
 
-#: composer/composerviewbase.cpp:2062
+#: composer/composerviewbase.cpp:2063
 #, kde-format
 msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
@@ -660,14 +660,14 @@ msgstr ""
 "Zatražili ste potpisivanje ove poruke, ali za ovaj identitet nije podešen "
 "valjan ključ za potpisivanje."
 
-#: composer/composerviewbase.cpp:2067
+#: composer/composerviewbase.cpp:2068
 #, fuzzy, kde-format
 #| msgid "Send Unsigned?"
 msgctxt "@title:window"
 msgid "Send Unsigned?"
 msgstr "Poslati nešifrovano?"
 
-#: composer/composerviewbase.cpp:2068
+#: composer/composerviewbase.cpp:2069
 #, fuzzy, kde-format
 #| msgid "Send &Unsigned"
 msgctxt "@action:button"
@@ -675,7 +675,7 @@ msgid "Send &Unsigned"
 msgstr "Pošalji &nešifrovano"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2083
+#: composer/composerviewbase.cpp:2085
 #, kde-format
 msgid ""
 "Some parts of this message will not be signed.\n"
@@ -687,7 +687,7 @@ msgstr ""
 "Radije potpisati sve delove?"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2087
+#: composer/composerviewbase.cpp:2089
 #, kde-format
 msgid ""
 "This message will not be signed.\n"
@@ -698,31 +698,31 @@ msgstr ""
 "Slanje nepotpisane poruke može narušiti lokalne smernice.\n"
 "Radije potpisati poruku?"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign All Parts"
 msgstr "&Potpiši sve delove"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign"
 msgstr "&Potpiši"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2095
 #, fuzzy, kde-format
 #| msgid "Unsigned-Message Warning"
 msgctxt "@title:window"
 msgid "Unsigned-Message Warning"
 msgstr "Upozorenje o nepotpisanoj poruci"
 
-#: composer/composerviewbase.cpp:2095
+#: composer/composerviewbase.cpp:2097
 #, fuzzy, kde-format
 #| msgid "Send &As Is"
 msgctxt "@action:button"
 msgid "Send &As Is"
 msgstr "Pošalji &kako jeste"
 
-#: composer/composerviewbase.cpp:2142
+#: composer/composerviewbase.cpp:2144
 #, kde-format
 msgid ""
 "Valid trusted encryption keys were found for all recipients.\n"
@@ -731,7 +731,7 @@ msgstr ""
 "Nađeni su valjani pouzdani šifrarski ključevi za sve primaoce.\n"
 "Šifrovati ovu poruku?"
 
-#: composer/composerviewbase.cpp:2145
+#: composer/composerviewbase.cpp:2147
 #, kde-format
 msgid ""
 "Examination of the recipient's encryption preferences yielded that you be "
@@ -742,32 +742,32 @@ msgstr ""
 "pitati želite li da šifrujete ovu poruku.\n"
 "Šifrovati ovu poruku?"
 
-#: composer/composerviewbase.cpp:2151 composer/composerviewbase.cpp:2181
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2183
 #, kde-format
 msgid "Encrypt Message?"
 msgstr "Šifrovati poruku?"
 
-#: composer/composerviewbase.cpp:2152
+#: composer/composerviewbase.cpp:2154
 #, kde-format
 msgid "Sign && &Encrypt"
 msgstr "Potpiši &i šifruj"
 
-#: composer/composerviewbase.cpp:2152 composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt"
 msgstr "Ši&fruj"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Sign Only"
 msgstr "Samo &potpiši"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Send As-Is"
 msgstr "Pošalji &kako jeste"
 
-#: composer/composerviewbase.cpp:2174
+#: composer/composerviewbase.cpp:2176
 #, kde-format
 msgid ""
 "There are conflicting encryption preferences for these recipients.\n"
@@ -776,7 +776,7 @@ msgstr ""
 "Neke postavke šifrovanja u sukobu su za ove primaoce.\n"
 "Šifrovati ovu poruku?"
 
-#: composer/composerviewbase.cpp:2182 composer/keyresolver.cpp:1317
+#: composer/composerviewbase.cpp:2184 composer/keyresolver.cpp:1317
 #: composer/keyresolver.cpp:1358
 #, fuzzy, kde-format
 #| msgid "&Encrypt"
@@ -784,14 +784,14 @@ msgctxt "@action:button"
 msgid "&Encrypt"
 msgstr "Ši&fruj"
 
-#: composer/composerviewbase.cpp:2183
+#: composer/composerviewbase.cpp:2185
 #, fuzzy, kde-format
 #| msgid "Do &Not Encrypt"
 msgctxt "@action:button"
 msgid "Do &Not Encrypt"
 msgstr "&Ne šifruj"
 
-#: composer/composerviewbase.cpp:2203
+#: composer/composerviewbase.cpp:2205
 #, kde-format
 msgid ""
 "You have requested to encrypt this message, and to encrypt a copy to "
@@ -801,14 +801,14 @@ msgstr ""
 "Zatražili ste šifrovanje ove poruke, ali da bi se kopija šifrovala vama "
 "samima, za ovaj identitet nije podešen valjan pouzdan ključ za šifrovanje."
 
-#: composer/composerviewbase.cpp:2209
+#: composer/composerviewbase.cpp:2211
 #, fuzzy, kde-format
 #| msgid "Send Unencrypted?"
 msgctxt "@title:window"
 msgid "Send Unencrypted?"
 msgstr "Poslati nešifrovano?"
 
-#: composer/composerviewbase.cpp:2210 composer/keyresolver.cpp:1343
+#: composer/composerviewbase.cpp:2212 composer/keyresolver.cpp:1343
 #, fuzzy, kde-format
 #| msgid "Send &Unencrypted"
 msgctxt "@action:button"
@@ -816,7 +816,7 @@ msgid "Send &Unencrypted"
 msgstr "Pošalji &nešifrovano"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2225
+#: composer/composerviewbase.cpp:2227
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -830,7 +830,7 @@ msgstr ""
 "Radije šifrovati sve delove?"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2230
+#: composer/composerviewbase.cpp:2232
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -843,12 +843,12 @@ msgstr ""
 "osetljive informacije.\n"
 "Radije šifrovati poruku?"
 
-#: composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "Šifruj &sve delove"
 
-#: composer/composerviewbase.cpp:2237
+#: composer/composerviewbase.cpp:2239
 #, fuzzy, kde-format
 #| msgid "Unencrypted Message Warning"
 msgctxt "@title:window"

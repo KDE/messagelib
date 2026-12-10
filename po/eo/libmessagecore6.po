@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecore\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2024-08-03 07:26+0200\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: esperanto <kde-i18n-eo@kde.org>\n"
@@ -192,8 +192,8 @@ msgstr ""
 "<p>Marku ĉi tiun opcion se vi volas, ke ĉi tiu mesaĝo parto estu ĉifrita.</"
 "p><p>La parto estos ĉifrita por la ricevantoj de ĉi tiu mesaĝo.</p>"
 
-#: attachment/attachmentpropertiesdialog.cpp:308
-#: attachment/attachmentpropertiesdialog.cpp:323
+#: attachment/attachmentpropertiesdialog.cpp:307
+#: attachment/attachmentpropertiesdialog.cpp:322
 #, kde-format
 msgctxt "@title:window"
 msgid "Attachment Properties"

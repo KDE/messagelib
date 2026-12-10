@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2024-11-16 20:26+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -188,8 +188,8 @@ msgstr ""
 "<p>Jelölje be ezt a beállítást ha szeretné az üzenetrészt titkosítani.</"
 "p><p>A rész titkosítva lesz az üzenet címzettjének.</p>"
 
-#: attachment/attachmentpropertiesdialog.cpp:308
-#: attachment/attachmentpropertiesdialog.cpp:323
+#: attachment/attachmentpropertiesdialog.cpp:307
+#: attachment/attachmentpropertiesdialog.cpp:322
 #, kde-format
 msgctxt "@title:window"
 msgid "Attachment Properties"

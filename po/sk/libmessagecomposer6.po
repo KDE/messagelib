@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -17,192 +17,192 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Poedit 3.0\n"
 
-#: attachment/attachmentcontrollerbase.cpp:161
+#: attachment/attachmentcontrollerbase.cpp:162
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to compress attachment"
 msgstr "Zlyhalo komprimovanie prílohy"
 
-#: attachment/attachmentcontrollerbase.cpp:172
+#: attachment/attachmentcontrollerbase.cpp:173
 #, kde-format
 msgid ""
 "The compressed attachment is larger than the original. Do you want to keep "
 "the original one?"
 msgstr "Komprimovaná príloha je väčšia ako originál. Chcete zachovať originál?"
 
-#: attachment/attachmentcontrollerbase.cpp:175
+#: attachment/attachmentcontrollerbase.cpp:176
 #, kde-format
 msgctxt "Do not compress"
 msgid "Keep"
 msgstr "Ponechať"
 
-#: attachment/attachmentcontrollerbase.cpp:176
+#: attachment/attachmentcontrollerbase.cpp:177
 #, kde-format
 msgctxt "@action:button"
 msgid "Compress"
 msgstr "Komprimovať"
 
-#: attachment/attachmentcontrollerbase.cpp:195
+#: attachment/attachmentcontrollerbase.cpp:196
 #: attachment/attachmentcontrollerbase.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach file"
 msgstr "Zlyhalo pripojenie súboru"
 
-#: attachment/attachmentcontrollerbase.cpp:272
+#: attachment/attachmentcontrollerbase.cpp:273
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to reload attachment"
 msgstr "Zlyhalo nové načítanie prílohy"
 
-#: attachment/attachmentcontrollerbase.cpp:330
+#: attachment/attachmentcontrollerbase.cpp:331
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach public key"
 msgstr "Zlyhalo pripojenie verejného kľúča"
 
-#: attachment/attachmentcontrollerbase.cpp:344
+#: attachment/attachmentcontrollerbase.cpp:345
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach vCard"
 msgstr "Nepodarilo sa pripojiť vCard"
 
-#: attachment/attachmentcontrollerbase.cpp:357
+#: attachment/attachmentcontrollerbase.cpp:358
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach text from clipboard"
 msgstr "Nepodarilo sa pripojiť text zo schránky"
 
-#: attachment/attachmentcontrollerbase.cpp:419
+#: attachment/attachmentcontrollerbase.cpp:420
 #, kde-format
 msgctxt "@action"
 msgid "Attach &Public Key..."
 msgstr "&Pripojiť verejný kľúč..."
 
-#: attachment/attachmentcontrollerbase.cpp:422
+#: attachment/attachmentcontrollerbase.cpp:423
 #, kde-format
 msgctxt "@action"
 msgid "Attach &My Public Key"
 msgstr "Pripojiť &môj verejný kľúč"
 
-#: attachment/attachmentcontrollerbase.cpp:425
-#: attachment/attachmentcontrollerbase.cpp:430
-#: attachment/attachmentcontrollerbase.cpp:436
-#: attachment/attachmentcontrollerbase.cpp:445
+#: attachment/attachmentcontrollerbase.cpp:426
+#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:437
+#: attachment/attachmentcontrollerbase.cpp:446
 #, kde-format
 msgid "Attach"
 msgstr "Pripojiť"
 
-#: attachment/attachmentcontrollerbase.cpp:429
+#: attachment/attachmentcontrollerbase.cpp:430
 #, kde-format
 msgid "&Attach File..."
 msgstr "Pripojiť &súbor..."
 
-#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:432
 #, kde-format
 msgid "Add Attachment..."
 msgstr "Pridať prílohu..."
 
-#: attachment/attachmentcontrollerbase.cpp:435
+#: attachment/attachmentcontrollerbase.cpp:436
 #, kde-format
 msgid "&Attach Directory..."
 msgstr "Priložiť adresár..."
 
-#: attachment/attachmentcontrollerbase.cpp:439
+#: attachment/attachmentcontrollerbase.cpp:440
 #, kde-format
 msgctxt "@action"
 msgid "Attach Own vCard"
 msgstr "Pripojiť vlastnú vCard"
 
-#: attachment/attachmentcontrollerbase.cpp:440
+#: attachment/attachmentcontrollerbase.cpp:441
 #, kde-format
 msgid "Own vCard"
 msgstr "Vlastná vCard"
 
-#: attachment/attachmentcontrollerbase.cpp:444
+#: attachment/attachmentcontrollerbase.cpp:445
 #, kde-format
 msgid "&Attach vCards..."
 msgstr "Priložiť vCard..."
 
-#: attachment/attachmentcontrollerbase.cpp:448
+#: attachment/attachmentcontrollerbase.cpp:449
 #, kde-format
 msgid "&Attach Text From Clipboard..."
 msgstr "Pripojiť text zo schránky..."
 
-#: attachment/attachmentcontrollerbase.cpp:449
+#: attachment/attachmentcontrollerbase.cpp:450
 #, kde-format
 msgid "Attach Text From Clipboard"
 msgstr "Pripojiť text zo schránky"
 
-#: attachment/attachmentcontrollerbase.cpp:461
+#: attachment/attachmentcontrollerbase.cpp:462
 #, kde-format
 msgid "&Remove Attachment"
 msgstr "Odstrániť prílohu"
 
-#: attachment/attachmentcontrollerbase.cpp:462
+#: attachment/attachmentcontrollerbase.cpp:463
 #, kde-format
 msgid "Remove"
 msgstr "Odstrániť"
 
-#: attachment/attachmentcontrollerbase.cpp:470
+#: attachment/attachmentcontrollerbase.cpp:471
 #, kde-format
 msgctxt "to view"
 msgid "View"
 msgstr "Zobrazenie"
 
-#: attachment/attachmentcontrollerbase.cpp:475
+#: attachment/attachmentcontrollerbase.cpp:476
 #, kde-format
 msgctxt "to edit"
 msgid "Edit"
 msgstr "Upraviť"
 
-#: attachment/attachmentcontrollerbase.cpp:480
+#: attachment/attachmentcontrollerbase.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Edit With..."
 msgstr "Upraviť pomocou..."
 
-#: attachment/attachmentcontrollerbase.cpp:485
+#: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "&Save Attachment As..."
 msgstr "&Uložiť prílohu ako..."
 
-#: attachment/attachmentcontrollerbase.cpp:486
+#: attachment/attachmentcontrollerbase.cpp:487
 #, kde-format
 msgid "Save As..."
 msgstr "Uložiť ako..."
 
-#: attachment/attachmentcontrollerbase.cpp:494
+#: attachment/attachmentcontrollerbase.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Attachment Pr&operties..."
 msgstr "Vlastnosti prílohy..."
 
-#: attachment/attachmentcontrollerbase.cpp:495
+#: attachment/attachmentcontrollerbase.cpp:496
 #, kde-format
 msgctxt "@action"
 msgid "Properties"
 msgstr "Vlastnosti"
 
-#: attachment/attachmentcontrollerbase.cpp:503
+#: attachment/attachmentcontrollerbase.cpp:504
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Vybrať všetko"
 
-#: attachment/attachmentcontrollerbase.cpp:506
+#: attachment/attachmentcontrollerbase.cpp:507
 #, kde-format
 msgid "Reload"
 msgstr "Znovu načítať"
 
-#: attachment/attachmentcontrollerbase.cpp:629
+#: attachment/attachmentcontrollerbase.cpp:630
 #: attachment/attachmentcontrollerbase.cpp:682
 #, kde-format
 msgid "KMail was unable to write the attachment to a temporary file."
 msgstr "KMail nebol schopný zapísať prílohu do dočasného súboru."
 
-#: attachment/attachmentcontrollerbase.cpp:630
-#: attachment/attachmentcontrollerbase.cpp:639
+#: attachment/attachmentcontrollerbase.cpp:631
+#: attachment/attachmentcontrollerbase.cpp:640
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to open attachment"
@@ -361,37 +361,37 @@ msgstr ""
 "KMail nedokáže zistiť, kedy bol zvolený editor zatvorený. Aby sa predišlo "
 "strate údajov, úprava prílohy bude zrušená."
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign/encrypt"
 msgstr "Ponechať znač&ku, nepodpísať/nešifrovať"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not encrypt"
 msgstr "Ponechať znač&ku, nešifrovať"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign"
 msgstr "Ponechať znač&ku, nepodpisovať"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign/Encrypt (delete markup)"
 msgstr "Podpísať/Šifrovať (vymazať značku)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Encrypt (delete markup)"
 msgstr "Šifrovať (vymazať značku)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign (delete markup)"
 msgstr "Podpísať (vymazať značku)"
 
-#: composer/composerviewbase.cpp:358
+#: composer/composerviewbase.cpp:359
 #, kde-format
 msgid ""
 "<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
@@ -400,76 +400,76 @@ msgstr ""
 "<qt><p>Vložené podpisovanie/šifrovanie HTML správ nie je možné;</p><p>chcete "
 "vymazať vašu značku?</p></qt>"
 
-#: composer/composerviewbase.cpp:360
+#: composer/composerviewbase.cpp:361
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign/Encrypt Message?"
 msgstr "Podpísať/Šifrovať správu?"
 
-#: composer/composerviewbase.cpp:536
+#: composer/composerviewbase.cpp:537
 #, kde-format
 msgid "It was not possible to create a message composer."
 msgstr "Nebolo možné vytvoriť editor správ."
 
-#: composer/composerviewbase.cpp:546
+#: composer/composerviewbase.cpp:547
 #, kde-format
 msgid "Do you want to resize images?"
 msgstr "Chcete zmeniť veľkosť obrázkov?"
 
-#: composer/composerviewbase.cpp:547
+#: composer/composerviewbase.cpp:548
 #, kde-format
 msgctxt "@title:window"
 msgid "Auto Resize Images"
 msgstr "Automaticky zmeniť veľkosť obrázkov"
 
-#: composer/composerviewbase.cpp:548
+#: composer/composerviewbase.cpp:549
 #, kde-format
 msgctxt "@action:button"
 msgid "Auto Resize"
 msgstr "Automaticky zmeniť veľkosť"
 
-#: composer/composerviewbase.cpp:549
+#: composer/composerviewbase.cpp:550
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Resize"
 msgstr "Nemeniť veľkosť"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expired"
 msgstr "Platnosť OpenPGP kľúča vypršala"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
 msgstr "Platnosť S/MIME certifikátu vypršala"
 
-#: composer/composerviewbase.cpp:756
+#: composer/composerviewbase.cpp:757
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expires Soon"
 msgstr "Platnosť OpenPGP kľúča vyprší čoskoro"
 
-#: composer/composerviewbase.cpp:757
+#: composer/composerviewbase.cpp:758
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expires Soon"
 msgstr "Platnosť S/MIME certifikátu vyprší čoskoro"
 
-#: composer/composerviewbase.cpp:831 composer/composerviewbase.cpp:845
-#: composer/composerviewbase.cpp:877
+#: composer/composerviewbase.cpp:832 composer/composerviewbase.cpp:846
+#: composer/composerviewbase.cpp:878
 #, kde-format
 msgid "Failed to resolve keys. Please report a bug."
 msgstr "Nepodarilo sa rozpoznať kľúče.  Prosím, nahlásiť chybu."
 
-#: composer/composerviewbase.cpp:1086 composer/composerviewbase.cpp:1364
+#: composer/composerviewbase.cpp:1087 composer/composerviewbase.cpp:1365
 #, kde-format
 msgid "Job cancelled by the user"
 msgstr "Úloha zrušená užívateľom"
 
-#: composer/composerviewbase.cpp:1091
+#: composer/composerviewbase.cpp:1092
 #, kde-format
 msgid ""
 "Could not compose message: %1 \n"
@@ -478,37 +478,37 @@ msgstr ""
 "Nie je možné vytvoriť správu: %1 \n"
 " Prosím, nahlásiť túto chybu."
 
-#: composer/composerviewbase.cpp:1093
+#: composer/composerviewbase.cpp:1094
 #, kde-format
 msgid "Could not compose message: %1"
 msgstr "Nie je možné vytvoriť správu: %1"
 
-#: composer/composerviewbase.cpp:1198
+#: composer/composerviewbase.cpp:1199
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
 msgstr "Boli problémy pri snahe o zaradenie správy do fronty pre odoslanie: %1"
 
-#: composer/composerviewbase.cpp:1367
+#: composer/composerviewbase.cpp:1368
 #, kde-format
 msgid "Could not autosave message: %1"
 msgstr "Nie je možné automaticky uložiť správu: %1"
 
-#: composer/composerviewbase.cpp:1386
+#: composer/composerviewbase.cpp:1387
 #, kde-format
 msgid "Could not write all data to file."
 msgstr "Nie je možné zapísať všetky dáta do súboru."
 
-#: composer/composerviewbase.cpp:1389
+#: composer/composerviewbase.cpp:1390
 #, kde-format
 msgid "Could not finalize the file."
 msgstr "Nie je možné dokončiť súbor."
 
-#: composer/composerviewbase.cpp:1393
+#: composer/composerviewbase.cpp:1394
 #, kde-format
 msgid "Could not open file."
 msgstr "Nepodarilo sa otvoriť súbor."
 
-#: composer/composerviewbase.cpp:1400
+#: composer/composerviewbase.cpp:1401
 #, kde-format
 msgid ""
 "Autosaving the message as %1 failed.\n"
@@ -519,18 +519,18 @@ msgstr ""
 "%2\n"
 "Dôvod: %3"
 
-#: composer/composerviewbase.cpp:1406
+#: composer/composerviewbase.cpp:1407
 #, kde-format
 msgctxt "@title:window"
 msgid "Autosaving Message Failed"
 msgstr "Automatické uloženie správy zlyhalo"
 
-#: composer/composerviewbase.cpp:1519
+#: composer/composerviewbase.cpp:1520
 #, kde-format
 msgid "Failed to save the message: %1"
 msgstr "Zlyhalo uloženie správy: %1"
 
-#: composer/composerviewbase.cpp:1949
+#: composer/composerviewbase.cpp:1950
 #, kde-format
 msgid ""
 "The message you have composed seems to refer to an attached file but you "
@@ -541,25 +541,25 @@ msgstr ""
 "nemáte nič pripojené.\n"
 "Chcete pripojiť súbor k vašej správe?"
 
-#: composer/composerviewbase.cpp:1952
+#: composer/composerviewbase.cpp:1953
 #, kde-format
 msgctxt "@title:window"
 msgid "File Attachment Reminder"
 msgstr "Pripomenutie súboru prílohyu"
 
-#: composer/composerviewbase.cpp:1953
+#: composer/composerviewbase.cpp:1954
 #, kde-format
 msgctxt "@action:button"
 msgid "&Attach File..."
 msgstr "Pripojiť &súbor..."
 
-#: composer/composerviewbase.cpp:1954
+#: composer/composerviewbase.cpp:1955
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "&Poslať ako je"
 
-#: composer/composerviewbase.cpp:2006
+#: composer/composerviewbase.cpp:2007
 #, kde-format
 msgid ""
 "Examination of the recipient's signing preferences yielded that you be asked "
@@ -570,25 +570,25 @@ msgstr ""
 "či podpísať túto správu alebo nie.\n"
 "Podpísať túto správu?"
 
-#: composer/composerviewbase.cpp:2012 composer/composerviewbase.cpp:2040
+#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign Message?"
 msgstr "Podpísať správu?"
 
-#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
+#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
 #, kde-format
 msgctxt "to sign"
 msgid "&Sign"
 msgstr "Podpis"
 
-#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#: composer/composerviewbase.cpp:2015 composer/composerviewbase.cpp:2043
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Sign"
 msgstr "&Nepodpisovať"
 
-#: composer/composerviewbase.cpp:2035
+#: composer/composerviewbase.cpp:2036
 #, kde-format
 msgid ""
 "There are conflicting signing preferences for these recipients.\n"
@@ -597,7 +597,7 @@ msgstr ""
 "Sú konfliktné nastavenia podpisov pre týchto prijímateľov.\n"
 "Podpísať túto správu?"
 
-#: composer/composerviewbase.cpp:2062
+#: composer/composerviewbase.cpp:2063
 #, kde-format
 msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
@@ -606,19 +606,19 @@ msgstr ""
 "Vyžadujete podpísať túto správu, ale žiadne platné podpisové kľúče nie sú "
 "nastavené pre túto identitu."
 
-#: composer/composerviewbase.cpp:2067
+#: composer/composerviewbase.cpp:2068
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unsigned?"
 msgstr "Poslať nepodpísané?"
 
-#: composer/composerviewbase.cpp:2068
+#: composer/composerviewbase.cpp:2069
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "Poslať nepodpísané"
 
-#: composer/composerviewbase.cpp:2083
+#: composer/composerviewbase.cpp:2085
 #, kde-format
 msgid ""
 "Some parts of this message will not be signed.\n"
@@ -629,7 +629,7 @@ msgstr ""
 "Posielanie iba čiastočne podpísanej správy môže porušovať politiku servera.\n"
 "Podpísať všetky časti?"
 
-#: composer/composerviewbase.cpp:2087
+#: composer/composerviewbase.cpp:2089
 #, kde-format
 msgid ""
 "This message will not be signed.\n"
@@ -640,29 +640,29 @@ msgstr ""
 "Posielanie nepodpísanej správy môže porušovať politiku servera.\n"
 "Podpísať správu?"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign All Parts"
 msgstr "Podpísať všetky časti"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign"
 msgstr "Podpis"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2095
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned-Message Warning"
 msgstr "Upozornenie na nepodpísanú správu"
 
-#: composer/composerviewbase.cpp:2095
+#: composer/composerviewbase.cpp:2097
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &As Is"
 msgstr "Posl&ať ako je"
 
-#: composer/composerviewbase.cpp:2142
+#: composer/composerviewbase.cpp:2144
 #, kde-format
 msgid ""
 "Valid trusted encryption keys were found for all recipients.\n"
@@ -672,7 +672,7 @@ msgstr ""
 "prijímateľov.\n"
 "Zašifrovať túto správu?"
 
-#: composer/composerviewbase.cpp:2145
+#: composer/composerviewbase.cpp:2147
 #, kde-format
 msgid ""
 "Examination of the recipient's encryption preferences yielded that you be "
@@ -683,32 +683,32 @@ msgstr ""
 "či zašifrovať túto správu alebo nie.\n"
 "Zašifrovať túto správu?"
 
-#: composer/composerviewbase.cpp:2151 composer/composerviewbase.cpp:2181
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2183
 #, kde-format
 msgid "Encrypt Message?"
 msgstr "Zašifrovať správu?"
 
-#: composer/composerviewbase.cpp:2152
+#: composer/composerviewbase.cpp:2154
 #, kde-format
 msgid "Sign && &Encrypt"
 msgstr "Podpíš && &zašifruj"
 
-#: composer/composerviewbase.cpp:2152 composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt"
 msgstr "Šifrovať"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Sign Only"
 msgstr "Iba podpísať"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Send As-Is"
 msgstr "Po&slat ako je"
 
-#: composer/composerviewbase.cpp:2174
+#: composer/composerviewbase.cpp:2176
 #, kde-format
 msgid ""
 "There are conflicting encryption preferences for these recipients.\n"
@@ -717,20 +717,20 @@ msgstr ""
 "Sú konfliktné nastavenia šifrovania pre týchto príjemcov.\n"
 "Zašifrovať túto správu?"
 
-#: composer/composerviewbase.cpp:2182 composer/keyresolver.cpp:1317
+#: composer/composerviewbase.cpp:2184 composer/keyresolver.cpp:1317
 #: composer/keyresolver.cpp:1358
 #, kde-format
 msgctxt "@action:button"
 msgid "&Encrypt"
 msgstr "Šifrovať"
 
-#: composer/composerviewbase.cpp:2183
+#: composer/composerviewbase.cpp:2185
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Encrypt"
 msgstr "&Nešifrovať"
 
-#: composer/composerviewbase.cpp:2203
+#: composer/composerviewbase.cpp:2205
 #, kde-format
 msgid ""
 "You have requested to encrypt this message, and to encrypt a copy to "
@@ -740,19 +740,19 @@ msgstr ""
 "Vyžadujete zašifrovať túto správu a zašifrovať kópiu pre vás, ale žiadny "
 "platný dôveryhodný šifrovací kľúč nebol nastavený pre túto identitu."
 
-#: composer/composerviewbase.cpp:2209
+#: composer/composerviewbase.cpp:2211
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unencrypted?"
 msgstr "Poslať nezašifrované?"
 
-#: composer/composerviewbase.cpp:2210 composer/keyresolver.cpp:1343
+#: composer/composerviewbase.cpp:2212 composer/keyresolver.cpp:1343
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Poslať nezašifrované"
 
-#: composer/composerviewbase.cpp:2225
+#: composer/composerviewbase.cpp:2227
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -765,7 +765,7 @@ msgstr ""
 "a/alebo viesť k úniku citlivých informácií.\n"
 "Zašifrovať všetky časti?"
 
-#: composer/composerviewbase.cpp:2230
+#: composer/composerviewbase.cpp:2232
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -778,12 +778,12 @@ msgstr ""
 "uniknúť citlivé informácie.\n"
 "Chcete zašifrovať správy?"
 
-#: composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "Šifrovať všetky časti"
 
-#: composer/composerviewbase.cpp:2237
+#: composer/composerviewbase.cpp:2239
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"

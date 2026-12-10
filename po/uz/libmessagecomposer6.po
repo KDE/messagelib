@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecomposer6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -16,13 +16,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: attachment/attachmentcontrollerbase.cpp:161
+#: attachment/attachmentcontrollerbase.cpp:162
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to compress attachment"
 msgstr "Ilovani siqib bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:172
+#: attachment/attachmentcontrollerbase.cpp:173
 #, kde-format
 msgid ""
 "The compressed attachment is larger than the original. Do you want to keep "
@@ -30,179 +30,179 @@ msgid ""
 msgstr ""
 "Siqilgan ilova asl nusxadan kattaroq. Asl nusxani saqlab qolişni istaysizmi?"
 
-#: attachment/attachmentcontrollerbase.cpp:175
+#: attachment/attachmentcontrollerbase.cpp:176
 #, kde-format
 msgctxt "Do not compress"
 msgid "Keep"
 msgstr "Qoldiriş"
 
-#: attachment/attachmentcontrollerbase.cpp:176
+#: attachment/attachmentcontrollerbase.cpp:177
 #, kde-format
 msgctxt "@action:button"
 msgid "Compress"
 msgstr "Siqiş (arxivlaş)"
 
-#: attachment/attachmentcontrollerbase.cpp:195
+#: attachment/attachmentcontrollerbase.cpp:196
 #: attachment/attachmentcontrollerbase.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach file"
 msgstr "Faylni ilova qilib bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:272
+#: attachment/attachmentcontrollerbase.cpp:273
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to reload attachment"
 msgstr "Ilovani qayta yuklab bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:330
+#: attachment/attachmentcontrollerbase.cpp:331
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach public key"
 msgstr "Oçiq kalitni ilova qilib bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:344
+#: attachment/attachmentcontrollerbase.cpp:345
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach vCard"
 msgstr "vCard ni ilova qilib bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:357
+#: attachment/attachmentcontrollerbase.cpp:358
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach text from clipboard"
 msgstr "Almaşuv buferidan matnni ilova qilib bölmadi"
 
-#: attachment/attachmentcontrollerbase.cpp:419
+#: attachment/attachmentcontrollerbase.cpp:420
 #, kde-format
 msgctxt "@action"
 msgid "Attach &Public Key..."
 msgstr "&Oçiq kalitni ilova qiliş..."
 
-#: attachment/attachmentcontrollerbase.cpp:422
+#: attachment/attachmentcontrollerbase.cpp:423
 #, kde-format
 msgctxt "@action"
 msgid "Attach &My Public Key"
 msgstr "&Mening oçiq kalitimni ilova qiliş"
 
-#: attachment/attachmentcontrollerbase.cpp:425
-#: attachment/attachmentcontrollerbase.cpp:430
-#: attachment/attachmentcontrollerbase.cpp:436
-#: attachment/attachmentcontrollerbase.cpp:445
+#: attachment/attachmentcontrollerbase.cpp:426
+#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:437
+#: attachment/attachmentcontrollerbase.cpp:446
 #, kde-format
 msgid "Attach"
 msgstr "Ilova qiliş"
 
-#: attachment/attachmentcontrollerbase.cpp:429
+#: attachment/attachmentcontrollerbase.cpp:430
 #, kde-format
 msgid "&Attach File..."
 msgstr "&Faylni ilova qiliş..."
 
-#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:432
 #, kde-format
 msgid "Add Attachment..."
 msgstr "Biriktirma qöşiş..."
 
-#: attachment/attachmentcontrollerbase.cpp:435
+#: attachment/attachmentcontrollerbase.cpp:436
 #, kde-format
 msgid "&Attach Directory..."
 msgstr "&Jildni ilova qiliş..."
 
-#: attachment/attachmentcontrollerbase.cpp:439
+#: attachment/attachmentcontrollerbase.cpp:440
 #, kde-format
 msgctxt "@action"
 msgid "Attach Own vCard"
 msgstr "Öz vCard ini ilova qiliş"
 
-#: attachment/attachmentcontrollerbase.cpp:440
+#: attachment/attachmentcontrollerbase.cpp:441
 #, kde-format
 msgid "Own vCard"
 msgstr "Öz vCard i"
 
-#: attachment/attachmentcontrollerbase.cpp:444
+#: attachment/attachmentcontrollerbase.cpp:445
 #, kde-format
 msgid "&Attach vCards..."
 msgstr "&vCard larni ilova qiliş..."
 
-#: attachment/attachmentcontrollerbase.cpp:448
+#: attachment/attachmentcontrollerbase.cpp:449
 #, kde-format
 msgid "&Attach Text From Clipboard..."
 msgstr "&Almaşuv buferidan matn ilova qiliş..."
 
-#: attachment/attachmentcontrollerbase.cpp:449
+#: attachment/attachmentcontrollerbase.cpp:450
 #, kde-format
 msgid "Attach Text From Clipboard"
 msgstr "Almaşuv buferidan matn ilova qiliş"
 
-#: attachment/attachmentcontrollerbase.cpp:461
+#: attachment/attachmentcontrollerbase.cpp:462
 #, kde-format
 msgid "&Remove Attachment"
 msgstr "Ilovani &olib taşlaş"
 
-#: attachment/attachmentcontrollerbase.cpp:462
+#: attachment/attachmentcontrollerbase.cpp:463
 #, kde-format
 msgid "Remove"
 msgstr "Olib taşlaş"
 
-#: attachment/attachmentcontrollerbase.cpp:470
+#: attachment/attachmentcontrollerbase.cpp:471
 #, kde-format
 msgctxt "to view"
 msgid "View"
 msgstr "Köriniş"
 
-#: attachment/attachmentcontrollerbase.cpp:475
+#: attachment/attachmentcontrollerbase.cpp:476
 #, kde-format
 msgctxt "to edit"
 msgid "Edit"
 msgstr "Tahrirlaş"
 
-#: attachment/attachmentcontrollerbase.cpp:480
+#: attachment/attachmentcontrollerbase.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Edit With..."
 msgstr "Bu bilan tahrirlaş..."
 
-#: attachment/attachmentcontrollerbase.cpp:485
+#: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "&Save Attachment As..."
 msgstr "Ilovani &bu nom bilan saqlaş..."
 
-#: attachment/attachmentcontrollerbase.cpp:486
+#: attachment/attachmentcontrollerbase.cpp:487
 #, kde-format
 msgid "Save As..."
 msgstr "Boşqa nom bilan saqlaş..."
 
-#: attachment/attachmentcontrollerbase.cpp:494
+#: attachment/attachmentcontrollerbase.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Attachment Pr&operties..."
 msgstr "Ilova &xossalari..."
 
-#: attachment/attachmentcontrollerbase.cpp:495
+#: attachment/attachmentcontrollerbase.cpp:496
 #, kde-format
 msgctxt "@action"
 msgid "Properties"
 msgstr "Xususiyatlar"
 
-#: attachment/attachmentcontrollerbase.cpp:503
+#: attachment/attachmentcontrollerbase.cpp:504
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Hammasini tanlaş"
 
-#: attachment/attachmentcontrollerbase.cpp:506
+#: attachment/attachmentcontrollerbase.cpp:507
 #, kde-format
 msgid "Reload"
 msgstr "Qayta yuklaş"
 
-#: attachment/attachmentcontrollerbase.cpp:629
+#: attachment/attachmentcontrollerbase.cpp:630
 #: attachment/attachmentcontrollerbase.cpp:682
 #, kde-format
 msgid "KMail was unable to write the attachment to a temporary file."
 msgstr "KMail ilovani vaqtinçalik faylga yoza olmadi."
 
-#: attachment/attachmentcontrollerbase.cpp:630
-#: attachment/attachmentcontrollerbase.cpp:639
+#: attachment/attachmentcontrollerbase.cpp:631
+#: attachment/attachmentcontrollerbase.cpp:640
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to open attachment"
@@ -361,37 +361,37 @@ msgstr ""
 "KMail tanlangan muharrir qaçon yopilişini aniqlay olmadi. Maʼlumotlar "
 "yöqolişining oldini oliş uçun ilovani tahrirlaş bekor qilinadi."
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign/encrypt"
 msgstr "&Belgilarni saqlaş, imzolamaslik/şifrlamaslik"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not encrypt"
 msgstr "&Belgilarni saqlaş, şifrlamaslik"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign"
 msgstr "&Belgilarni saqlaş, imzolamaslik"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign/Encrypt (delete markup)"
 msgstr "Imzolaş/Şifrlaş (belgilarni öçiriş)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Encrypt (delete markup)"
 msgstr "Şifrlaş (belgilarni öçiriş)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign (delete markup)"
 msgstr "Imzolaş (belgilarni öçiriş)"
 
-#: composer/composerviewbase.cpp:358
+#: composer/composerviewbase.cpp:359
 #, kde-format
 msgid ""
 "<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
@@ -400,76 +400,76 @@ msgstr ""
 "<qt><p>HTML xabarlarni içki imzolaş/şifrlaşning iloji yöq;</"
 "p><p>belgilaringizni öçirişni istaysizmi?</p></qt>"
 
-#: composer/composerviewbase.cpp:360
+#: composer/composerviewbase.cpp:361
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign/Encrypt Message?"
 msgstr "Xabar imzolansinmi/şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:536
+#: composer/composerviewbase.cpp:537
 #, kde-format
 msgid "It was not possible to create a message composer."
 msgstr "Xabar tuzuvçini yaratib bölmadi."
 
-#: composer/composerviewbase.cpp:546
+#: composer/composerviewbase.cpp:547
 #, kde-format
 msgid "Do you want to resize images?"
 msgstr "Tasvirlar ölçamini özgartirişni istaysizmi?"
 
-#: composer/composerviewbase.cpp:547
+#: composer/composerviewbase.cpp:548
 #, kde-format
 msgctxt "@title:window"
 msgid "Auto Resize Images"
 msgstr "Tasvirlar ölçamini avtomatik özgartiriş"
 
-#: composer/composerviewbase.cpp:548
+#: composer/composerviewbase.cpp:549
 #, kde-format
 msgctxt "@action:button"
 msgid "Auto Resize"
 msgstr "Avtomatik ölçam"
 
-#: composer/composerviewbase.cpp:549
+#: composer/composerviewbase.cpp:550
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Resize"
 msgstr "Ölçamini özgartirmaslik"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expired"
 msgstr "OpenPGP kalitining muddati tugagan"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
 msgstr "S/MIME sertifikatining muddati tugagan"
 
-#: composer/composerviewbase.cpp:756
+#: composer/composerviewbase.cpp:757
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expires Soon"
 msgstr "OpenPGP kalitining muddati tez orada tugaydi"
 
-#: composer/composerviewbase.cpp:757
+#: composer/composerviewbase.cpp:758
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expires Soon"
 msgstr "S/MIME sertifikatining muddati tez orada tugaydi"
 
-#: composer/composerviewbase.cpp:831 composer/composerviewbase.cpp:845
-#: composer/composerviewbase.cpp:877
+#: composer/composerviewbase.cpp:832 composer/composerviewbase.cpp:846
+#: composer/composerviewbase.cpp:878
 #, kde-format
 msgid "Failed to resolve keys. Please report a bug."
 msgstr "Kalitlarni aniqlab bölmadi. Iltimos, xatolik haqida xabar bering."
 
-#: composer/composerviewbase.cpp:1086 composer/composerviewbase.cpp:1364
+#: composer/composerviewbase.cpp:1087 composer/composerviewbase.cpp:1365
 #, kde-format
 msgid "Job cancelled by the user"
 msgstr "Vazifa foydalanuvçi tomonidan bekor qilindi"
 
-#: composer/composerviewbase.cpp:1091
+#: composer/composerviewbase.cpp:1092
 #, kde-format
 msgid ""
 "Could not compose message: %1 \n"
@@ -478,37 +478,37 @@ msgstr ""
 "Xabarni tuzib bölmadi: %1 \n"
 " Iltimos, bu xatolik haqida xabar bering."
 
-#: composer/composerviewbase.cpp:1093
+#: composer/composerviewbase.cpp:1094
 #, kde-format
 msgid "Could not compose message: %1"
 msgstr "Xabarni tuzib bölmadi: %1"
 
-#: composer/composerviewbase.cpp:1198
+#: composer/composerviewbase.cpp:1199
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
 msgstr "Xabarni yuboriş navbatiga qöyişda muammolar yuz berdi: %1"
 
-#: composer/composerviewbase.cpp:1367
+#: composer/composerviewbase.cpp:1368
 #, kde-format
 msgid "Could not autosave message: %1"
 msgstr "Xabarni avtomatik saqlab bölmadi: %1"
 
-#: composer/composerviewbase.cpp:1386
+#: composer/composerviewbase.cpp:1387
 #, kde-format
 msgid "Could not write all data to file."
 msgstr "Barça maʼlumotlarni faylga yozib bölmadi."
 
-#: composer/composerviewbase.cpp:1389
+#: composer/composerviewbase.cpp:1390
 #, kde-format
 msgid "Could not finalize the file."
 msgstr "Faylni yakunlab bölmadi."
 
-#: composer/composerviewbase.cpp:1393
+#: composer/composerviewbase.cpp:1394
 #, kde-format
 msgid "Could not open file."
 msgstr "Faylni oçib bölmadi."
 
-#: composer/composerviewbase.cpp:1400
+#: composer/composerviewbase.cpp:1401
 #, kde-format
 msgid ""
 "Autosaving the message as %1 failed.\n"
@@ -519,18 +519,18 @@ msgstr ""
 "%2\n"
 "Sababi: %3"
 
-#: composer/composerviewbase.cpp:1406
+#: composer/composerviewbase.cpp:1407
 #, kde-format
 msgctxt "@title:window"
 msgid "Autosaving Message Failed"
 msgstr "Xabarni avtomatik saqlaş amalga oşmadi"
 
-#: composer/composerviewbase.cpp:1519
+#: composer/composerviewbase.cpp:1520
 #, kde-format
 msgid "Failed to save the message: %1"
 msgstr "Xabarni saqlab bölmadi: %1"
 
-#: composer/composerviewbase.cpp:1949
+#: composer/composerviewbase.cpp:1950
 #, kde-format
 msgid ""
 "The message you have composed seems to refer to an attached file but you "
@@ -541,25 +541,25 @@ msgstr ""
 "narsa ilova qilmadingiz.\n"
 "Xabaringizga fayl ilova qilişni istaysizmi?"
 
-#: composer/composerviewbase.cpp:1952
+#: composer/composerviewbase.cpp:1953
 #, kde-format
 msgctxt "@title:window"
 msgid "File Attachment Reminder"
 msgstr "Fayl ilova qiliş eslatmasi"
 
-#: composer/composerviewbase.cpp:1953
+#: composer/composerviewbase.cpp:1954
 #, kde-format
 msgctxt "@action:button"
 msgid "&Attach File..."
 msgstr "&Faylni ilova qiliş..."
 
-#: composer/composerviewbase.cpp:1954
+#: composer/composerviewbase.cpp:1955
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "&Boriça yuboriş"
 
-#: composer/composerviewbase.cpp:2006
+#: composer/composerviewbase.cpp:2007
 #, kde-format
 msgid ""
 "Examination of the recipient's signing preferences yielded that you be asked "
@@ -570,25 +570,25 @@ msgstr ""
 "xabarni imzolaş yoki imzolamaslik söralişi kerakligi aniqlandi.\n"
 "Uşbu xabar imzolansinmi?"
 
-#: composer/composerviewbase.cpp:2012 composer/composerviewbase.cpp:2040
+#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign Message?"
 msgstr "Xabar imzolansinmi?"
 
-#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
+#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
 #, kde-format
 msgctxt "to sign"
 msgid "&Sign"
 msgstr "&Imzolaş"
 
-#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#: composer/composerviewbase.cpp:2015 composer/composerviewbase.cpp:2043
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Sign"
 msgstr "&Imzolamaslik"
 
-#: composer/composerviewbase.cpp:2035
+#: composer/composerviewbase.cpp:2036
 #, kde-format
 msgid ""
 "There are conflicting signing preferences for these recipients.\n"
@@ -597,7 +597,7 @@ msgstr ""
 "Uşbu qabul qiluvçilar uçun imzolaş sozlamalarida ziddiyat mavjud.\n"
 "Uşbu xabar imzolansinmi?"
 
-#: composer/composerviewbase.cpp:2062
+#: composer/composerviewbase.cpp:2063
 #, kde-format
 msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
@@ -606,19 +606,19 @@ msgstr ""
 "Siz uşbu xabarni imzolaşni söradingiz, ammo uşbu şaxsiyat uçun haqiqiy "
 "imzolaş kalitlari sozlanmagan."
 
-#: composer/composerviewbase.cpp:2067
+#: composer/composerviewbase.cpp:2068
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unsigned?"
 msgstr "Imzosiz yuborilsinmi?"
 
-#: composer/composerviewbase.cpp:2068
+#: composer/composerviewbase.cpp:2069
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "&Imzosiz yuboriş"
 
-#: composer/composerviewbase.cpp:2083
+#: composer/composerviewbase.cpp:2085
 #, kde-format
 msgid ""
 "Some parts of this message will not be signed.\n"
@@ -629,7 +629,7 @@ msgstr ""
 "Faqat qisman imzolangan xabarlarni yuboriş sayt siyosatini buzişi mumkin.\n"
 "Buning örniga barça qismlar imzolansinmi?"
 
-#: composer/composerviewbase.cpp:2087
+#: composer/composerviewbase.cpp:2089
 #, kde-format
 msgid ""
 "This message will not be signed.\n"
@@ -640,29 +640,29 @@ msgstr ""
 "Imzosiz xabar yuboriş sayt siyosatini buzişi mumkin.\n"
 "Buning örniga xabar imzolansinmi?"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign All Parts"
 msgstr "&Barça qismlarni imzolaş"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign"
 msgstr "&Imzolaş"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2095
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned-Message Warning"
 msgstr "Imzosiz xabar haqida ogohlantiriş"
 
-#: composer/composerviewbase.cpp:2095
+#: composer/composerviewbase.cpp:2097
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &As Is"
 msgstr "&Boriça yuboriş"
 
-#: composer/composerviewbase.cpp:2142
+#: composer/composerviewbase.cpp:2144
 #, kde-format
 msgid ""
 "Valid trusted encryption keys were found for all recipients.\n"
@@ -671,7 +671,7 @@ msgstr ""
 "Barça qabul qiluvçilar uçun haqiqiy işonçli şifrlaş kalitlari topildi.\n"
 "Uşbu xabar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2145
+#: composer/composerviewbase.cpp:2147
 #, kde-format
 msgid ""
 "Examination of the recipient's encryption preferences yielded that you be "
@@ -682,32 +682,32 @@ msgstr ""
 "xabarni şifrlaş yoki şifrlamaslik söralişi kerakligi aniqlandi.\n"
 "Uşbu xabar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2151 composer/composerviewbase.cpp:2181
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2183
 #, kde-format
 msgid "Encrypt Message?"
 msgstr "Xabar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2152
+#: composer/composerviewbase.cpp:2154
 #, kde-format
 msgid "Sign && &Encrypt"
 msgstr "Imzolaş && &Şifrlaş"
 
-#: composer/composerviewbase.cpp:2152 composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Şifrlaş"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Sign Only"
 msgstr "&Faqat imzolaş"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&Boriça yuboriş"
 
-#: composer/composerviewbase.cpp:2174
+#: composer/composerviewbase.cpp:2176
 #, kde-format
 msgid ""
 "There are conflicting encryption preferences for these recipients.\n"
@@ -716,20 +716,20 @@ msgstr ""
 "Uşbu qabul qiluvçilar uçun şifrlaş sozlamalarida ziddiyat mavjud.\n"
 "Uşbu xabar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2182 composer/keyresolver.cpp:1317
+#: composer/composerviewbase.cpp:2184 composer/keyresolver.cpp:1317
 #: composer/keyresolver.cpp:1358
 #, kde-format
 msgctxt "@action:button"
 msgid "&Encrypt"
 msgstr "&Şifrlaş"
 
-#: composer/composerviewbase.cpp:2183
+#: composer/composerviewbase.cpp:2185
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Encrypt"
 msgstr "&Şifrlamaslik"
 
-#: composer/composerviewbase.cpp:2203
+#: composer/composerviewbase.cpp:2205
 #, kde-format
 msgid ""
 "You have requested to encrypt this message, and to encrypt a copy to "
@@ -739,19 +739,19 @@ msgstr ""
 "Siz uşbu xabarni şifrlaşni va özingizga nusxasini şifrlaşni söradingiz, ammo "
 "uşbu şaxsiyat uçun haqiqiy işonçli şifrlaş kalitlari sozlanmagan."
 
-#: composer/composerviewbase.cpp:2209
+#: composer/composerviewbase.cpp:2211
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unencrypted?"
 msgstr "Şifrlanmasdan yuborilsinmi?"
 
-#: composer/composerviewbase.cpp:2210 composer/keyresolver.cpp:1343
+#: composer/composerviewbase.cpp:2212 composer/keyresolver.cpp:1343
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&Şifrlanmasdan yuboriş"
 
-#: composer/composerviewbase.cpp:2225
+#: composer/composerviewbase.cpp:2227
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -764,7 +764,7 @@ msgstr ""
 "maxfiy maʼlumotlarning sizib çiqişiga olib kelişi mumkin.\n"
 "Buning örniga barça qismlar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2230
+#: composer/composerviewbase.cpp:2232
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -777,12 +777,12 @@ msgstr ""
 "maʼlumotlarning sizib çiqişiga olib kelişi mumkin.\n"
 "Buning örniga xabarlar şifrlansinmi?"
 
-#: composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&Barça qismlarni şifrlaş"
 
-#: composer/composerviewbase.cpp:2237
+#: composer/composerviewbase.cpp:2239
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"

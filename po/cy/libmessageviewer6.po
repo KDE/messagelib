@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2004-02-25 13:47+0000\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -1406,7 +1406,7 @@ msgid ""
 msgstr ""
 
 #. i18n: ectx: label, entry (UseFixedFont), group (Composer)
-#: settings/messageviewer.kcfg:206 viewer/viewer_p.cpp:1524
+#: settings/messageviewer.kcfg:206 viewer/viewer_p.cpp:1528
 #, kde-format
 msgid "Use Fi&xed Font"
 msgstr "Def&nyddio Wynebfath Penodol"
@@ -1794,7 +1794,7 @@ msgstr "Dogfennaeth"
 msgid "Turn on HTML rendering for this message."
 msgstr "Defnyddio llunio HTML ar gyfer y neges yma."
 
-#: viewer/urlhandlermanager.cpp:411 viewer/viewer_p.cpp:1593
+#: viewer/urlhandlermanager.cpp:411 viewer/viewer_p.cpp:1597
 #, fuzzy, kde-format
 msgid "Load external references from the Internet for this message."
 msgstr "&Caniatáu i negeseuon lwytho cyfeirnodau allanol o'r Ryngrwyd"
@@ -1884,7 +1884,7 @@ msgstr "Agor yn y Lyfr Cyfeiriadau"
 msgid "&Copy Email Address"
 msgstr "Cyfeiriad Ebost"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2688
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Copiwyd y cyfeiriad i'r gludfwrdd."
@@ -1941,7 +1941,7 @@ msgctxt "@action:button"
 msgid "Execute"
 msgstr "Gweithredu"
 
-#: viewer/viewer.cpp:148
+#: viewer/viewer.cpp:144
 #, fuzzy, kde-format
 msgid "Loading message..."
 msgstr "Methwyd symud y negeseuon."
@@ -1987,7 +1987,7 @@ msgid ""
 "supported."
 msgstr ""
 
-#: viewer/viewer_p.cpp:495 viewer/viewer_p.cpp:1706
+#: viewer/viewer_p.cpp:495 viewer/viewer_p.cpp:1710
 #, kde-format
 msgctxt "to view something"
 msgid "View"
@@ -2003,12 +2003,12 @@ msgstr ""
 msgid "Save As..."
 msgstr "Cad&w Fel..."
 
-#: viewer/viewer_p.cpp:514 viewer/viewer_p.cpp:1716
+#: viewer/viewer_p.cpp:514 viewer/viewer_p.cpp:1720
 #, fuzzy, kde-format
 msgid "Copy"
 msgstr "&Copïo I"
 
-#: viewer/viewer_p.cpp:525 viewer/viewer_p.cpp:1720
+#: viewer/viewer_p.cpp:525 viewer/viewer_p.cpp:1724
 #, fuzzy, kde-format
 #| msgid "&Remove Attachment"
 msgid "Delete Attachment"
@@ -2025,7 +2025,7 @@ msgstr "Ateb i'r A&wdur"
 msgid "Reply To All"
 msgstr "&Ateb"
 
-#: viewer/viewer_p.cpp:550 viewer/viewer_p.cpp:1725
+#: viewer/viewer_p.cpp:550 viewer/viewer_p.cpp:1729
 #, fuzzy, kde-format
 msgid "Properties"
 msgstr "&Priodweddau"
@@ -2041,282 +2041,282 @@ msgstr "KMail"
 msgid "The KDE Mail Client"
 msgstr "Dibynnydd Ebost KDE"
 
-#: viewer/viewer_p.cpp:1244
+#: viewer/viewer_p.cpp:1248
 #, fuzzy, kde-format
 #| msgid "View Attachment: %1"
 msgctxt "@title:window"
 msgid "View Attachment: %1"
 msgstr "Gweld Atodiad: %1"
 
-#: viewer/viewer_p.cpp:1446
+#: viewer/viewer_p.cpp:1450
 #, kde-format
 msgctxt "View->"
 msgid "&Attachments"
 msgstr "&Atodiadau"
 
-#: viewer/viewer_p.cpp:1448
+#: viewer/viewer_p.cpp:1452
 #, kde-format
 msgid "Choose display style of attachments"
 msgstr "Dewis arddull dangos yr atodiadau"
 
-#: viewer/viewer_p.cpp:1451
+#: viewer/viewer_p.cpp:1455
 #, kde-format
 msgctxt "View->attachments->"
 msgid "&As Icons"
 msgstr "Fel &Eiconau"
 
-#: viewer/viewer_p.cpp:1454
+#: viewer/viewer_p.cpp:1458
 #, kde-format
 msgid "Show all attachments as icons. Click to see them."
 msgstr "Dangos pob atodiad fel eicon.  Cliciwch i'w gweld nhw."
 
-#: viewer/viewer_p.cpp:1458
+#: viewer/viewer_p.cpp:1462
 #, kde-format
 msgctxt "View->attachments->"
 msgid "&Smart"
 msgstr "&Deallus"
 
-#: viewer/viewer_p.cpp:1461
+#: viewer/viewer_p.cpp:1465
 #, kde-format
 msgid "Show attachments as suggested by sender."
 msgstr "Dangos atodiadau fel yr awgrymir gan yr anfonwr."
 
-#: viewer/viewer_p.cpp:1465
+#: viewer/viewer_p.cpp:1469
 #, kde-format
 msgctxt "View->attachments->"
 msgid "&Inline"
 msgstr "&Mewnlin"
 
-#: viewer/viewer_p.cpp:1468
+#: viewer/viewer_p.cpp:1472
 #, kde-format
 msgid "Show all attachments inline (if possible)"
 msgstr "Dangos pob atodiad mewnlin (os bosibl)"
 
-#: viewer/viewer_p.cpp:1472
+#: viewer/viewer_p.cpp:1476
 #, kde-format
 msgctxt "View->attachments->"
 msgid "&Hide"
 msgstr "&Cuddio"
 
-#: viewer/viewer_p.cpp:1475
+#: viewer/viewer_p.cpp:1479
 #, fuzzy, kde-format
 msgid "Do not show attachments in the message viewer"
 msgstr "Peidio â dangos atodiadau yn y gwelydd negeseuon"
 
-#: viewer/viewer_p.cpp:1479
+#: viewer/viewer_p.cpp:1483
 #, kde-format
 msgctxt "View->attachments->"
 msgid "In Header Only"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1482
+#: viewer/viewer_p.cpp:1486
 #, fuzzy, kde-format
 #| msgid "Show all attachments as icons. Click to see them."
 msgid "Show Attachments only in the header of the mail"
 msgstr "Dangos pob atodiad fel eicon.  Cliciwch i'w gweld nhw."
 
-#: viewer/viewer_p.cpp:1487
+#: viewer/viewer_p.cpp:1491
 #, kde-format
 msgid "&Set Encoding"
 msgstr "&Gosod Amgodiad"
 
-#: viewer/viewer_p.cpp:1492 widgets/configurewidget.cpp:45
+#: viewer/viewer_p.cpp:1496 widgets/configurewidget.cpp:45
 #: widgets/configurewidget.cpp:79
 #, kde-format
 msgid "Auto"
 msgstr "Ymysgogol"
 
-#: viewer/viewer_p.cpp:1502
+#: viewer/viewer_p.cpp:1506
 #, fuzzy, kde-format
 #| msgid "&Copy To"
 msgid "Copy Text"
 msgstr "&Copïo I"
 
-#: viewer/viewer_p.cpp:1508
+#: viewer/viewer_p.cpp:1512
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Select All Text"
 msgstr "Dewis &Pob Neges"
 
-#: viewer/viewer_p.cpp:1514 viewer/viewer_p.cpp:2031
+#: viewer/viewer_p.cpp:1518 viewer/viewer_p.cpp:2035
 #, kde-format
 msgid "Copy Link Address"
 msgstr "Copïo Cyfeiriad Cyswllt"
 
-#: viewer/viewer_p.cpp:1519
+#: viewer/viewer_p.cpp:1523
 #, kde-format
 msgid "Open URL"
 msgstr "Agor URL"
 
-#: viewer/viewer_p.cpp:1530
+#: viewer/viewer_p.cpp:1534
 #, fuzzy, kde-format
 #| msgid "Message Structure Viewer"
 msgid "Show Message Structure"
 msgstr "Gwelydd Adeiledd y Neges"
 
-#: viewer/viewer_p.cpp:1535
+#: viewer/viewer_p.cpp:1539
 #, fuzzy, kde-format
 #| msgid "&View Source"
 msgctxt "@action"
 msgid "&View Source"
 msgstr "&Gweld Tarddiad"
 
-#: viewer/viewer_p.cpp:1540
+#: viewer/viewer_p.cpp:1544
 #, fuzzy, kde-format
 msgid "&Save Message..."
 msgstr "%1 neges, %2."
 
-#: viewer/viewer_p.cpp:1546
+#: viewer/viewer_p.cpp:1550
 #, fuzzy, kde-format
 #| msgid "&Save as Draft"
 msgctxt "@action"
 msgid "&Save Display Format"
 msgstr "&Cadw fel Drafft"
 
-#: viewer/viewer_p.cpp:1550
+#: viewer/viewer_p.cpp:1554
 #, fuzzy, kde-format
 #| msgid "&Save as Draft"
 msgctxt "@action"
 msgid "&Reset Display Format"
 msgstr "&Cadw fel Drafft"
 
-#: viewer/viewer_p.cpp:1557
+#: viewer/viewer_p.cpp:1561
 #, fuzzy, kde-format
 #| msgid "Select &All Messages"
 msgctxt "@action"
 msgid "Scroll Message Up"
 msgstr "Dewis &Pob Neges"
 
-#: viewer/viewer_p.cpp:1562
+#: viewer/viewer_p.cpp:1566
 #, fuzzy, kde-format
 #| msgid "Select &All Messages"
 msgctxt "@action"
 msgid "Scroll Message Down"
 msgstr "Dewis &Pob Neges"
 
-#: viewer/viewer_p.cpp:1567
+#: viewer/viewer_p.cpp:1571
 #, fuzzy, kde-format
 #| msgid "Select &All Messages"
 msgctxt "@action"
 msgid "Scroll Message Up (More)"
 msgstr "Dewis &Pob Neges"
 
-#: viewer/viewer_p.cpp:1572
+#: viewer/viewer_p.cpp:1576
 #, fuzzy, kde-format
 #| msgid "Select &All Messages"
 msgctxt "@action"
 msgid "Scroll Message Down (More)"
 msgstr "Dewis &Pob Neges"
 
-#: viewer/viewer_p.cpp:1582
+#: viewer/viewer_p.cpp:1586
 #, kde-format
 msgid "Toggle HTML Display Mode"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1586
+#: viewer/viewer_p.cpp:1590
 #, kde-format
 msgid "Toggle display mode between HTML and plain text"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1589
+#: viewer/viewer_p.cpp:1593
 #, kde-format
 msgctxt "@action"
 msgid "Load external references"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1595
+#: viewer/viewer_p.cpp:1599
 #, fuzzy, kde-format
 #| msgid "&Copy To"
 msgctxt "@action"
 msgid "Speak Text"
 msgstr "&Copïo I"
 
-#: viewer/viewer_p.cpp:1601
+#: viewer/viewer_p.cpp:1605
 #, fuzzy, kde-format
 #| msgid "Se&lect..."
 msgctxt "@action"
 msgid "Share Text..."
 msgstr "De&wis..."
 
-#: viewer/viewer_p.cpp:1619
+#: viewer/viewer_p.cpp:1623
 #, fuzzy, kde-format
 #| msgid "Choose Location"
 msgctxt "@action"
 msgid "Copy Image Location"
 msgstr "Dewis Lleoliad"
 
-#: viewer/viewer_p.cpp:1625
+#: viewer/viewer_p.cpp:1629
 #, kde-format
 msgid "&Find in Message..."
 msgstr "&Canfod mewn Neges..."
 
-#: viewer/viewer_p.cpp:1634
+#: viewer/viewer_p.cpp:1638
 #, kde-format
 msgid "Disable Emoticon"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1700
+#: viewer/viewer_p.cpp:1704
 #, kde-format
 msgid "Save &As..."
 msgstr "Cad&w Fel..."
 
-#: viewer/viewer_p.cpp:1711
+#: viewer/viewer_p.cpp:1715
 #, kde-format
 msgid "Save All Attachments..."
 msgstr "Cadw Pob Atodiad"
 
-#: viewer/viewer_p.cpp:1952
+#: viewer/viewer_p.cpp:1956
 #, kde-format
 msgid "The network is broken."
 msgstr ""
 
-#: viewer/viewer_p.cpp:1952 viewer/viewer_p.cpp:1955
+#: viewer/viewer_p.cpp:1956 viewer/viewer_p.cpp:1959
 #, kde-format
 msgctxt "@title:window"
 msgid "Check Phishing URL"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1955
+#: viewer/viewer_p.cpp:1959
 #, fuzzy, kde-format
 msgid "The URL %1 is not valid."
 msgstr "Mae'r llofnod wedi darfod."
 
-#: viewer/viewer_p.cpp:1975
+#: viewer/viewer_p.cpp:1979
 #, kde-format
 msgid "This web site is a malware, do you want to continue to show it?"
 msgstr ""
 
-#: viewer/viewer_p.cpp:1976
+#: viewer/viewer_p.cpp:1980
 #, kde-format
 msgctxt "@title:window"
 msgid "Malware"
 msgstr ""
 
-#: viewer/viewer_p.cpp:2029
+#: viewer/viewer_p.cpp:2033
 #, fuzzy, kde-format
 #| msgid "Email Address"
 msgid "Copy Email Address"
 msgstr "Cyfeiriad Ebost"
 
-#: viewer/viewer_p.cpp:2112
+#: viewer/viewer_p.cpp:2116
 #, fuzzy, kde-format
 #| msgid "Message as Plain Text"
 msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Neges fel Testun Plaen"
 
-#: viewer/viewer_p.cpp:2694
+#: viewer/viewer_p.cpp:2698
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "Copiwyd yr URL i'r gludfwrdd."
 
-#: viewer/viewer_p.cpp:2856
+#: viewer/viewer_p.cpp:2860
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Llofnodwyd y neges gan %1."
 
-#: viewer/viewer_p.cpp:2861
+#: viewer/viewer_p.cpp:2865
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."

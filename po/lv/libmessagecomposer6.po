@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2025-11-11 18:54+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -19,13 +19,13 @@ msgstr ""
 "2);\n"
 "X-Generator: Lokalize 25.08.2\n"
 
-#: attachment/attachmentcontrollerbase.cpp:161
+#: attachment/attachmentcontrollerbase.cpp:162
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to compress attachment"
 msgstr "Neizdevās saspiest piesaistni"
 
-#: attachment/attachmentcontrollerbase.cpp:172
+#: attachment/attachmentcontrollerbase.cpp:173
 #, kde-format
 msgid ""
 "The compressed attachment is larger than the original. Do you want to keep "
@@ -34,179 +34,179 @@ msgstr ""
 "Saspiestā piesaistne ir lielāka par oriģinālu. Vai vēlaties paturēt "
 "oriģinālu?"
 
-#: attachment/attachmentcontrollerbase.cpp:175
+#: attachment/attachmentcontrollerbase.cpp:176
 #, kde-format
 msgctxt "Do not compress"
 msgid "Keep"
 msgstr "Paturēt"
 
-#: attachment/attachmentcontrollerbase.cpp:176
+#: attachment/attachmentcontrollerbase.cpp:177
 #, kde-format
 msgctxt "@action:button"
 msgid "Compress"
 msgstr "Saspiest"
 
-#: attachment/attachmentcontrollerbase.cpp:195
+#: attachment/attachmentcontrollerbase.cpp:196
 #: attachment/attachmentcontrollerbase.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach file"
 msgstr "Neizdevās pievienot datni"
 
-#: attachment/attachmentcontrollerbase.cpp:272
+#: attachment/attachmentcontrollerbase.cpp:273
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to reload attachment"
 msgstr "Neizdevās pārlādēt piesaistni"
 
-#: attachment/attachmentcontrollerbase.cpp:330
+#: attachment/attachmentcontrollerbase.cpp:331
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach public key"
 msgstr "Neizdevās pievienot publisko atslēgu"
 
-#: attachment/attachmentcontrollerbase.cpp:344
+#: attachment/attachmentcontrollerbase.cpp:345
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach vCard"
 msgstr "Neizdevās pievienot „vCard“"
 
-#: attachment/attachmentcontrollerbase.cpp:357
+#: attachment/attachmentcontrollerbase.cpp:358
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to attach text from clipboard"
 msgstr "Neizdevās pievienot tekstu no starpliktuves"
 
-#: attachment/attachmentcontrollerbase.cpp:419
+#: attachment/attachmentcontrollerbase.cpp:420
 #, kde-format
 msgctxt "@action"
 msgid "Attach &Public Key..."
 msgstr "Pievienot &publisko atslēgu..."
 
-#: attachment/attachmentcontrollerbase.cpp:422
+#: attachment/attachmentcontrollerbase.cpp:423
 #, kde-format
 msgctxt "@action"
 msgid "Attach &My Public Key"
 msgstr "Pievienot &manu publisko atslēgu"
 
-#: attachment/attachmentcontrollerbase.cpp:425
-#: attachment/attachmentcontrollerbase.cpp:430
-#: attachment/attachmentcontrollerbase.cpp:436
-#: attachment/attachmentcontrollerbase.cpp:445
+#: attachment/attachmentcontrollerbase.cpp:426
+#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:437
+#: attachment/attachmentcontrollerbase.cpp:446
 #, kde-format
 msgid "Attach"
 msgstr "Pievienot"
 
-#: attachment/attachmentcontrollerbase.cpp:429
+#: attachment/attachmentcontrollerbase.cpp:430
 #, kde-format
 msgid "&Attach File..."
 msgstr "&Pievienot datni..."
 
-#: attachment/attachmentcontrollerbase.cpp:431
+#: attachment/attachmentcontrollerbase.cpp:432
 #, kde-format
 msgid "Add Attachment..."
 msgstr "Pievienot piesaistni..."
 
-#: attachment/attachmentcontrollerbase.cpp:435
+#: attachment/attachmentcontrollerbase.cpp:436
 #, kde-format
 msgid "&Attach Directory..."
 msgstr "&Pievienot mapi..."
 
-#: attachment/attachmentcontrollerbase.cpp:439
+#: attachment/attachmentcontrollerbase.cpp:440
 #, kde-format
 msgctxt "@action"
 msgid "Attach Own vCard"
 msgstr "Pievienot savu „vCard“"
 
-#: attachment/attachmentcontrollerbase.cpp:440
+#: attachment/attachmentcontrollerbase.cpp:441
 #, kde-format
 msgid "Own vCard"
 msgstr "Sava „vCard“"
 
-#: attachment/attachmentcontrollerbase.cpp:444
+#: attachment/attachmentcontrollerbase.cpp:445
 #, kde-format
 msgid "&Attach vCards..."
 msgstr "&Pievienot „vCard“..."
 
-#: attachment/attachmentcontrollerbase.cpp:448
+#: attachment/attachmentcontrollerbase.cpp:449
 #, kde-format
 msgid "&Attach Text From Clipboard..."
 msgstr "&Pievienot tekstu no starpliktuves..."
 
-#: attachment/attachmentcontrollerbase.cpp:449
+#: attachment/attachmentcontrollerbase.cpp:450
 #, kde-format
 msgid "Attach Text From Clipboard"
 msgstr "Pievienot tekstu un starpliktuves"
 
-#: attachment/attachmentcontrollerbase.cpp:461
+#: attachment/attachmentcontrollerbase.cpp:462
 #, kde-format
 msgid "&Remove Attachment"
 msgstr "&Noņemt piesaistni"
 
-#: attachment/attachmentcontrollerbase.cpp:462
+#: attachment/attachmentcontrollerbase.cpp:463
 #, kde-format
 msgid "Remove"
 msgstr "Noņemt"
 
-#: attachment/attachmentcontrollerbase.cpp:470
+#: attachment/attachmentcontrollerbase.cpp:471
 #, kde-format
 msgctxt "to view"
 msgid "View"
 msgstr "Skatīt"
 
-#: attachment/attachmentcontrollerbase.cpp:475
+#: attachment/attachmentcontrollerbase.cpp:476
 #, kde-format
 msgctxt "to edit"
 msgid "Edit"
 msgstr "Rediģēt"
 
-#: attachment/attachmentcontrollerbase.cpp:480
+#: attachment/attachmentcontrollerbase.cpp:481
 #, kde-format
 msgctxt "@action"
 msgid "Edit With..."
 msgstr "Rediģēt ar..."
 
-#: attachment/attachmentcontrollerbase.cpp:485
+#: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "&Save Attachment As..."
 msgstr "&Saglabāt piesaistni kā..."
 
-#: attachment/attachmentcontrollerbase.cpp:486
+#: attachment/attachmentcontrollerbase.cpp:487
 #, kde-format
 msgid "Save As..."
 msgstr "Saglabāt kā..."
 
-#: attachment/attachmentcontrollerbase.cpp:494
+#: attachment/attachmentcontrollerbase.cpp:495
 #, kde-format
 msgctxt "@action"
 msgid "Attachment Pr&operties..."
 msgstr "Piesaist&nes īpašības..."
 
-#: attachment/attachmentcontrollerbase.cpp:495
+#: attachment/attachmentcontrollerbase.cpp:496
 #, kde-format
 msgctxt "@action"
 msgid "Properties"
 msgstr "Īpašības"
 
-#: attachment/attachmentcontrollerbase.cpp:503
+#: attachment/attachmentcontrollerbase.cpp:504
 #, kde-format
 msgctxt "@action"
 msgid "Select All"
 msgstr "Atlasīt visu"
 
-#: attachment/attachmentcontrollerbase.cpp:506
+#: attachment/attachmentcontrollerbase.cpp:507
 #, kde-format
 msgid "Reload"
 msgstr "Pārlādēt"
 
-#: attachment/attachmentcontrollerbase.cpp:629
+#: attachment/attachmentcontrollerbase.cpp:630
 #: attachment/attachmentcontrollerbase.cpp:682
 #, kde-format
 msgid "KMail was unable to write the attachment to a temporary file."
 msgstr "„KMail“ neizdevās ierakstīt piesaistni pagaidu datnē."
 
-#: attachment/attachmentcontrollerbase.cpp:630
-#: attachment/attachmentcontrollerbase.cpp:639
+#: attachment/attachmentcontrollerbase.cpp:631
+#: attachment/attachmentcontrollerbase.cpp:640
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to open attachment"
@@ -365,37 +365,37 @@ msgstr ""
 "„KMail“ nespēj noteikt, vai izvēlētais redaktors ir aizvērts. Lai izvairītos "
 "no informācijas zuduma, piesaistnes rediģēšana tiks atcelta."
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign/encrypt"
 msgstr "&Paturēt formatūjumu, neparakstīt/nešifrēt"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not encrypt"
 msgstr "&Paturēt formatējumu, nešifrēt"
 
-#: composer/composerviewbase.cpp:355
+#: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign"
 msgstr "&Paturēt formatējumu, neparakstīt"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign/Encrypt (delete markup)"
 msgstr "Parakstīt/šifrēt (dzēst formatējumu)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Encrypt (delete markup)"
 msgstr "Šifrēt (dzēst formatējumu)"
 
-#: composer/composerviewbase.cpp:356
+#: composer/composerviewbase.cpp:357
 #, kde-format
 msgid "Sign (delete markup)"
 msgstr "Parakstīt (dzēst formatējumu)"
 
-#: composer/composerviewbase.cpp:358
+#: composer/composerviewbase.cpp:359
 #, kde-format
 msgid ""
 "<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
@@ -404,76 +404,76 @@ msgstr ""
 "<qt><p>HTML vēstuļu iekļauta parakstīšana/šifrēšana nav iespējama.</p><p>Vai "
 "vēlaties dzēst formatējumu?</p></qt>"
 
-#: composer/composerviewbase.cpp:360
+#: composer/composerviewbase.cpp:361
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign/Encrypt Message?"
 msgstr "Parakstīt/šifrēt vēstuli?"
 
-#: composer/composerviewbase.cpp:536
+#: composer/composerviewbase.cpp:537
 #, kde-format
 msgid "It was not possible to create a message composer."
 msgstr "Nebija iespējams izveidot vēstules rakstītāju."
 
-#: composer/composerviewbase.cpp:546
+#: composer/composerviewbase.cpp:547
 #, kde-format
 msgid "Do you want to resize images?"
 msgstr "Vai vēlaties mainīt attēlu izmēru?"
 
-#: composer/composerviewbase.cpp:547
+#: composer/composerviewbase.cpp:548
 #, kde-format
 msgctxt "@title:window"
 msgid "Auto Resize Images"
 msgstr "Automātiski mainīt attēlu izmēru"
 
-#: composer/composerviewbase.cpp:548
+#: composer/composerviewbase.cpp:549
 #, kde-format
 msgctxt "@action:button"
 msgid "Auto Resize"
 msgstr "Automātiski mainīt izmēru"
 
-#: composer/composerviewbase.cpp:549
+#: composer/composerviewbase.cpp:550
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Resize"
 msgstr "Nemainīt izmēru"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expired"
 msgstr "„OpenPGP“ atslēgas termiņš ir beidzies"
 
-#: composer/composerviewbase.cpp:754
+#: composer/composerviewbase.cpp:755
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
 msgstr "S/MIME sertifikāts ir beidzies"
 
-#: composer/composerviewbase.cpp:756
+#: composer/composerviewbase.cpp:757
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expires Soon"
 msgstr "„OpenPGP“ atslēgas termiņš drīz beidzas"
 
-#: composer/composerviewbase.cpp:757
+#: composer/composerviewbase.cpp:758
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expires Soon"
 msgstr "S/MIME sertifikāta termiņš drīz beidzas"
 
-#: composer/composerviewbase.cpp:831 composer/composerviewbase.cpp:845
-#: composer/composerviewbase.cpp:877
+#: composer/composerviewbase.cpp:832 composer/composerviewbase.cpp:846
+#: composer/composerviewbase.cpp:878
 #, kde-format
 msgid "Failed to resolve keys. Please report a bug."
 msgstr "Neizdevās atrisināt atslēgas. Ziņojiet par kļūdu."
 
-#: composer/composerviewbase.cpp:1086 composer/composerviewbase.cpp:1364
+#: composer/composerviewbase.cpp:1087 composer/composerviewbase.cpp:1365
 #, kde-format
 msgid "Job cancelled by the user"
 msgstr "Lietotājs darbu atcēla"
 
-#: composer/composerviewbase.cpp:1091
+#: composer/composerviewbase.cpp:1092
 #, kde-format
 msgid ""
 "Could not compose message: %1 \n"
@@ -482,37 +482,37 @@ msgstr ""
 "Neizdevās rakstīt vēstuli: %1\n"
 " Ziņojiet par šo kļūdu."
 
-#: composer/composerviewbase.cpp:1093
+#: composer/composerviewbase.cpp:1094
 #, kde-format
 msgid "Could not compose message: %1"
 msgstr "Neizdevās rakstīt vēstuli: %1"
 
-#: composer/composerviewbase.cpp:1198
+#: composer/composerviewbase.cpp:1199
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
 msgstr "Radās kļūda, mēģinot ierindot vēstules nosūtīšanai: %1"
 
-#: composer/composerviewbase.cpp:1367
+#: composer/composerviewbase.cpp:1368
 #, kde-format
 msgid "Could not autosave message: %1"
 msgstr "Neizdevās automātiski saglabāt ziņojumu: %1"
 
-#: composer/composerviewbase.cpp:1386
+#: composer/composerviewbase.cpp:1387
 #, kde-format
 msgid "Could not write all data to file."
 msgstr "Neizdevās rakstīt datus datnē."
 
-#: composer/composerviewbase.cpp:1389
+#: composer/composerviewbase.cpp:1390
 #, kde-format
 msgid "Could not finalize the file."
 msgstr "Neizdevās pabeigt datni."
 
-#: composer/composerviewbase.cpp:1393
+#: composer/composerviewbase.cpp:1394
 #, kde-format
 msgid "Could not open file."
 msgstr "Neizdevās atvērt datni."
 
-#: composer/composerviewbase.cpp:1400
+#: composer/composerviewbase.cpp:1401
 #, kde-format
 msgid ""
 "Autosaving the message as %1 failed.\n"
@@ -523,18 +523,18 @@ msgstr ""
 "%2\n"
 "Iemesls: %3"
 
-#: composer/composerviewbase.cpp:1406
+#: composer/composerviewbase.cpp:1407
 #, kde-format
 msgctxt "@title:window"
 msgid "Autosaving Message Failed"
 msgstr "Automātiskā saglabāšana neizdevās"
 
-#: composer/composerviewbase.cpp:1519
+#: composer/composerviewbase.cpp:1520
 #, kde-format
 msgid "Failed to save the message: %1"
 msgstr "Neizdevās saglabāt vēstuli: %1"
 
-#: composer/composerviewbase.cpp:1949
+#: composer/composerviewbase.cpp:1950
 #, kde-format
 msgid ""
 "The message you have composed seems to refer to an attached file but you "
@@ -545,25 +545,25 @@ msgstr ""
 "neesat tai neko pievienojis.\n"
 "Vai vēlaties vēstulei pievienot datni?"
 
-#: composer/composerviewbase.cpp:1952
+#: composer/composerviewbase.cpp:1953
 #, kde-format
 msgctxt "@title:window"
 msgid "File Attachment Reminder"
 msgstr "Datnes pievienošanas atgādinājums"
 
-#: composer/composerviewbase.cpp:1953
+#: composer/composerviewbase.cpp:1954
 #, kde-format
 msgctxt "@action:button"
 msgid "&Attach File..."
 msgstr "&Pievienot datni..."
 
-#: composer/composerviewbase.cpp:1954
+#: composer/composerviewbase.cpp:1955
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "&Nosūtīt bez izmaiņām"
 
-#: composer/composerviewbase.cpp:2006
+#: composer/composerviewbase.cpp:2007
 #, kde-format
 msgid ""
 "Examination of the recipient's signing preferences yielded that you be asked "
@@ -574,25 +574,25 @@ msgstr ""
 "lūgs, vai parakstīt šo vēstuli.\n"
 "Vai vēlaties parakstīt vēstuli?"
 
-#: composer/composerviewbase.cpp:2012 composer/composerviewbase.cpp:2040
+#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign Message?"
 msgstr "Parakstīt vēstuli?"
 
-#: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
+#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
 #, kde-format
 msgctxt "to sign"
 msgid "&Sign"
 msgstr "&Parakstīt"
 
-#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#: composer/composerviewbase.cpp:2015 composer/composerviewbase.cpp:2043
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Sign"
 msgstr "&Neparakstīt"
 
-#: composer/composerviewbase.cpp:2035
+#: composer/composerviewbase.cpp:2036
 #, kde-format
 msgid ""
 "There are conflicting signing preferences for these recipients.\n"
@@ -601,7 +601,7 @@ msgstr ""
 "Šiem saņēmējiem ir konfliktējoši parakstīšanas iestatījumi.\n"
 "Vai parakstīt vēstuli?"
 
-#: composer/composerviewbase.cpp:2062
+#: composer/composerviewbase.cpp:2063
 #, kde-format
 msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
@@ -610,19 +610,19 @@ msgstr ""
 "Jums pieprasīja parakstīt šo ziņojumu, tomēr šai identitātei nav "
 "konfigurētas derīgas paraksta atslēgas."
 
-#: composer/composerviewbase.cpp:2067
+#: composer/composerviewbase.cpp:2068
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unsigned?"
 msgstr "Vai nosūtīt neparakstītu?"
 
-#: composer/composerviewbase.cpp:2068
+#: composer/composerviewbase.cpp:2069
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "&Nosūtīt neparakstītu"
 
-#: composer/composerviewbase.cpp:2083
+#: composer/composerviewbase.cpp:2085
 #, kde-format
 msgid ""
 "Some parts of this message will not be signed.\n"
@@ -633,7 +633,7 @@ msgstr ""
 "Daļēji parakstītas vēstules sūtīšana var pārkāpt organizācijas noteikumus.\n"
 "Vai tā vietā parakstīt visas daļas?"
 
-#: composer/composerviewbase.cpp:2087
+#: composer/composerviewbase.cpp:2089
 #, kde-format
 msgid ""
 "This message will not be signed.\n"
@@ -644,29 +644,29 @@ msgstr ""
 "Neparakstītas vēstules nosūtīšana var pārkāpt organizācijas noteikumus.\n"
 "Vai tomēr parakstīt vēstuli?"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign All Parts"
 msgstr "&Parakstīt visas daļas"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2092
 #, kde-format
 msgid "&Sign"
 msgstr "&Parakstīt"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2095
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned-Message Warning"
 msgstr "Brīdinājums par neparakstītu vēstuli"
 
-#: composer/composerviewbase.cpp:2095
+#: composer/composerviewbase.cpp:2097
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &As Is"
 msgstr "N&osūtīt bez izmaiņām"
 
-#: composer/composerviewbase.cpp:2142
+#: composer/composerviewbase.cpp:2144
 #, kde-format
 msgid ""
 "Valid trusted encryption keys were found for all recipients.\n"
@@ -675,7 +675,7 @@ msgstr ""
 "Visiem saņēmējiem ir atrastas derīgas šifrēšanas atslēgas.\n"
 "Vai šifrēt šo vēstuli?"
 
-#: composer/composerviewbase.cpp:2145
+#: composer/composerviewbase.cpp:2147
 #, kde-format
 msgid ""
 "Examination of the recipient's encryption preferences yielded that you be "
@@ -686,32 +686,32 @@ msgstr ""
 "vēlaties vai nevēlaties šifrēt vēstuli.\n"
 "Vai šifrēt šo vēstuli?"
 
-#: composer/composerviewbase.cpp:2151 composer/composerviewbase.cpp:2181
+#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2183
 #, kde-format
 msgid "Encrypt Message?"
 msgstr "Vai šifrēt vēstuli?"
 
-#: composer/composerviewbase.cpp:2152
+#: composer/composerviewbase.cpp:2154
 #, kde-format
 msgid "Sign && &Encrypt"
 msgstr "&Parakstīt un šifrēt"
 
-#: composer/composerviewbase.cpp:2152 composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt"
 msgstr "Ši&frēt"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Sign Only"
 msgstr "&Tikai parakstīt"
 
-#: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&Nosūtīt šādu"
 
-#: composer/composerviewbase.cpp:2174
+#: composer/composerviewbase.cpp:2176
 #, kde-format
 msgid ""
 "There are conflicting encryption preferences for these recipients.\n"
@@ -720,20 +720,20 @@ msgstr ""
 "Šiem saņēmējiem ir konfliktējoši šifrēšanas iestatījumi.\n"
 "Vai šifrēt šo vēstuli?"
 
-#: composer/composerviewbase.cpp:2182 composer/keyresolver.cpp:1317
+#: composer/composerviewbase.cpp:2184 composer/keyresolver.cpp:1317
 #: composer/keyresolver.cpp:1358
 #, kde-format
 msgctxt "@action:button"
 msgid "&Encrypt"
 msgstr "Ši&frēt"
 
-#: composer/composerviewbase.cpp:2183
+#: composer/composerviewbase.cpp:2185
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Encrypt"
 msgstr "&Nešifrēt"
 
-#: composer/composerviewbase.cpp:2203
+#: composer/composerviewbase.cpp:2205
 #, kde-format
 msgid ""
 "You have requested to encrypt this message, and to encrypt a copy to "
@@ -743,19 +743,19 @@ msgstr ""
 "Jums ir lūgts šifrēt šo vēstuli un arī savu kopiju, tomēr šai identitātei "
 "nav konfigurētas uzticamas šifrēšanas atslēgas."
 
-#: composer/composerviewbase.cpp:2209
+#: composer/composerviewbase.cpp:2211
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unencrypted?"
 msgstr "Vai sūtīt nešifrētu?"
 
-#: composer/composerviewbase.cpp:2210 composer/keyresolver.cpp:1343
+#: composer/composerviewbase.cpp:2212 composer/keyresolver.cpp:1343
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Sūtīt &nešifrētu"
 
-#: composer/composerviewbase.cpp:2225
+#: composer/composerviewbase.cpp:2227
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -768,7 +768,7 @@ msgstr ""
 "atklāt sensitīvu informāciju.\n"
 "Vai tomēr šifrēt visas daļas?"
 
-#: composer/composerviewbase.cpp:2230
+#: composer/composerviewbase.cpp:2232
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -781,12 +781,12 @@ msgstr ""
 "atklāt sensitīvu informāciju.\n"
 "Vai tomēr šifrēt vēstules?"
 
-#: composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2236
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "Šifrēt visas &daļas"
 
-#: composer/composerviewbase.cpp:2237
+#: composer/composerviewbase.cpp:2239
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
