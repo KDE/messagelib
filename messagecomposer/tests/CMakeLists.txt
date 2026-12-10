@@ -11,11 +11,7 @@ target_sources(
 )
 target_link_libraries(
     recipienteditortest
-    KF6::KIOCore
-    KPim6::AkonadiContactWidgets
     KPim6::MessageComposer
-    KPim6::Libkdepim
-    KF6::Completion
     KF6::I18n
 )
 
@@ -28,6 +24,5 @@ target_link_libraries(
     composerlineedittest
     KPim6::MessageComposer
     KPim6::PimCommonAkonadi
-    KF6::Completion
     KF6::I18n
 )

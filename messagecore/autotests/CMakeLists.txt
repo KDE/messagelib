@@ -20,11 +20,9 @@ macro(add_messagecore_test _source)
     target_link_libraries(
         ${_name}
         Qt::Test
-        KPim6::Libkleo
         KPim6::MessageCore
         Qt::Widgets
         KF6::Archive
-        KF6::Completion
         KF6::ConfigCore
         KF6::CoreAddons
     )
@@ -44,10 +42,8 @@ macro(add_messagecore_cryptotest _source)
         ${_name}
         KF6::Archive
         KF6::Codecs
-        KF6::Completion
         KF6::ConfigCore
         KF6::CoreAddons
-        KPim6::Libkleo
         KPim6::MessageCore
         KPim6::MimeTreeParser
         Qt::Test

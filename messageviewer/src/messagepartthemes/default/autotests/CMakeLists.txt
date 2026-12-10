@@ -23,9 +23,7 @@ macro(add_messageviewer_crypto_unittest _source)
         ${_name}
         KPim6::MessageViewer
         Qt::Test
-        KF6::IconThemes
         KF6::Mime
-        KPim6::GrantleeTheme
     )
     add_gpg_crypto_test(${_name} messageviewer-messagepartthemes-${_name})
     set_tests_properties(

@@ -196,7 +196,6 @@ target_link_libraries(
         KF6::I18n
         KF6::CoreAddons
         KPim6::Libkleo
-        Qt::Gui
 )
 
 install(TARGETS KPim6MimeTreeParser EXPORT KPim6MimeTreeParserTargets ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})

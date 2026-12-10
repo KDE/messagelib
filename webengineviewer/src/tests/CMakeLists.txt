@@ -67,8 +67,6 @@ target_link_libraries(
     Qt::Widgets
     KPim6::WebEngineViewer
     Qt::WebEngineWidgets
-    KF6::XmlGui
-    KF6::IconThemes
     KPim6::MessageViewer
 )
 

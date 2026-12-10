@@ -315,9 +315,7 @@ target_link_libraries(
         KF6::XmlGui # for KActionCollection
         KF6::SonnetUi
         KF6::CalendarCore # for KCalendarCore/Todo
-        KF6::Archive
         KF6::Contacts
-        KF6::SonnetCore
         KF6::GuiAddons
         KF6::Codecs
         ${Inotify_LIBRARIES}

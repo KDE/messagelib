@@ -15,7 +15,6 @@ target_sources(
 )
 target_link_libraries(
     scamdetectionwebengine_gui
-    KF6::KIOCore
     KPim6::MessageViewer
     Qt::WebEngineWidgets
     KF6::I18n

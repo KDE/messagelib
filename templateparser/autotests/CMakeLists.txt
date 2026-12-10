@@ -20,15 +20,12 @@ macro(add_templateparser_unittest _source)
     ecm_mark_as_test(${_name})
     target_link_libraries(
         ${_name}
-        KPim6::Libkleo
         KPim6::TemplateParser
         KPim6::MimeTreeParser
         Qt::Test
         KF6::Mime
         KPim6::IdentityManagementCore
         KF6::XmlGui
-        KF6::IconThemes
-        Qt::WebEngineWidgets
     )
     add_gpg_crypto_test(${_name} templateparser-${_name})
     # needed for the CI to run webengine-related tests

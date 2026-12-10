@@ -12,7 +12,6 @@ add_executable(templateeditor_gui ${templateeditor_gui_SRCS})
 target_link_libraries(
     templateeditor_gui
     KPim6::TemplateParser
-    KPim6::PimTextEdit
     KF6::I18n
     KPim6::MessageViewer
 )
@@ -26,7 +25,6 @@ target_link_libraries(
     templateconfigurewidget_gui
     KPim6::TemplateParser
     KF6::I18n
-    KPim6::PimTextEdit
     KPim6::MessageViewer
 )
 
@@ -40,5 +38,4 @@ target_link_libraries(
     KPim6::TemplateParser
     KF6::I18n
     KPim6::MessageViewer
-    KPim6::PimTextEdit
 )

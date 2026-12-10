@@ -5,7 +5,6 @@ ecm_mark_as_test(statusbarlabeltoggledstatetest)
 target_link_libraries(
     statusbarlabeltoggledstatetest
     Qt::Test
-    KF6::KIOWidgets
     KF6::I18n
     KPim6::MessageComposer
 )
