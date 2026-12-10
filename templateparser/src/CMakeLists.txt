@@ -116,13 +116,10 @@ target_link_libraries(
         KPim6::IdentityManagementCore
         KPim6::MessageCore
         KF6::XmlGui
-        KF6::Completion
         KF6::CoreAddons
         KF6::Codecs
-        KF6::SonnetUi
         KF6::SyntaxHighlighting
         Qt::WebEngineCore
-        KPim6::PimTextEdit
         Gpgmepp
 )
 

@@ -29,8 +29,6 @@ macro(add_messagecomposer_test _source)
             KPim6::AkonadiCore
             KF6::XmlGui
             KPim6::Libkdepim
-            KF6::IconThemes
-            KF6::Completion
     )
 endmacro()
 
@@ -57,12 +55,9 @@ macro(add_messagecomposer_cryptotest _source)
         KPim6::PimTextEdit
         KPim6::AkonadiCore
         Qt::Test
-        KF6::IconThemes
-        KF6::Completion
         KPim6::MailTransport
         KF6::Contacts
         KPim6::MimeTreeParser
-        KF6::Service
     )
     add_gpg_crypto_test(${_name} messagecomposer-${_name})
     set_tests_properties(

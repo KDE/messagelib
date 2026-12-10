@@ -7,7 +7,6 @@ add_executable(
 )
 target_link_libraries(
     imagescaling_gui
-    KF6::KIOCore
     KPim6::MessageComposer
     KF6::I18n
 )
