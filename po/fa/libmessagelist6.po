@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-11 01:07+0000\n"
 "PO-Revision-Date: 2007-09-03 14:00+0330\n"
 "Last-Translator: Nazanin Kazemi <kazemi@itland.ir>\n"
 "Language-Team: Persian <kde-i18n-fa@kde.org>\n"
@@ -567,7 +567,7 @@ msgctxt "Message Aggregation Group Header: Month name and Year number"
 msgid "%1 %2"
 msgstr "نامه: %1"
 
-#: core/model.cpp:3798
+#: core/model.cpp:3797
 #, fuzzy, kde-format
 #| msgid "&Thread Messages"
 msgid "Processed 1 Message of %2"
@@ -575,7 +575,7 @@ msgid_plural "Processed %1 Messages of %2"
 msgstr[0] "پیامهای &رشته‌"
 msgstr[1] ""
 
-#: core/model.cpp:3804 core/model.cpp:3810
+#: core/model.cpp:3803 core/model.cpp:3809
 #, fuzzy, kde-format
 #| msgid "&Thread Messages"
 msgid "Threaded 1 Message of %2"
@@ -583,7 +583,7 @@ msgid_plural "Threaded %1 Messages of %2"
 msgstr[0] "پیامهای &رشته‌"
 msgstr[1] ""
 
-#: core/model.cpp:3816
+#: core/model.cpp:3815
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "&Expand Thread"
@@ -592,7 +592,7 @@ msgid_plural "Grouped %1 Threads of %2"
 msgstr[0] "&گسترش رشته‌"
 msgstr[1] ""
 
-#: core/model.cpp:3822
+#: core/model.cpp:3821
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "&Expand Thread"
@@ -601,7 +601,7 @@ msgid_plural "Updated %1 Groups of %2"
 msgstr[0] "&گسترش رشته‌"
 msgstr[1] ""
 
-#: core/model.cpp:3914
+#: core/model.cpp:3913
 #, fuzzy, kde-format
 #| msgid "Ready."
 msgctxt "@info:status Finished view fill"

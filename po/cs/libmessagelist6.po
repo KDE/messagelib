@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-11 01:07+0000\n"
 "PO-Revision-Date: 2026-12-06 23:33+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -520,7 +520,7 @@ msgctxt "Message Aggregation Group Header: Month name and Year number"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: core/model.cpp:3798
+#: core/model.cpp:3797
 #, kde-format
 msgid "Processed 1 Message of %2"
 msgid_plural "Processed %1 Messages of %2"
@@ -528,7 +528,7 @@ msgstr[0] "Zpracována 1 zpráva z %2"
 msgstr[1] "Zpracovány %1 zprávy z %2"
 msgstr[2] "Zpracováno %1 zpráv z %2"
 
-#: core/model.cpp:3804 core/model.cpp:3810
+#: core/model.cpp:3803 core/model.cpp:3809
 #, kde-format
 msgid "Threaded 1 Message of %2"
 msgid_plural "Threaded %1 Messages of %2"
@@ -536,7 +536,7 @@ msgstr[0] "Rozdělena do vláken 1 správ z %2"
 msgstr[1] "Rozděleny do vláken %1 správy z %2"
 msgstr[2] "Rozděleno do vláken %1 správ z %2"
 
-#: core/model.cpp:3816
+#: core/model.cpp:3815
 #, kde-format
 msgid "Grouped 1 Thread of %2"
 msgid_plural "Grouped %1 Threads of %2"
@@ -544,7 +544,7 @@ msgstr[0] "Seskupena 1 zpráva z %2"
 msgstr[1] "Seskupeny %1 zprávy z %2"
 msgstr[2] "Seskupeno %1 zpráv z %2"
 
-#: core/model.cpp:3822
+#: core/model.cpp:3821
 #, kde-format
 msgid "Updated 1 Group of %2"
 msgid_plural "Updated %1 Groups of %2"
@@ -552,7 +552,7 @@ msgstr[0] "Aktualizována %1 skupina z %2"
 msgstr[1] "Aktualizovány %1 skupiny z %2"
 msgstr[2] "Aktualizováno %1 skupin z %2"
 
-#: core/model.cpp:3914
+#: core/model.cpp:3913
 #, kde-format
 msgctxt "@info:status Finished view fill"
 msgid "Ready"

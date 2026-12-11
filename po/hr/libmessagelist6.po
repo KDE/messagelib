@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-11 01:07+0000\n"
 "PO-Revision-Date: 2011-07-22 17:18+0200\n"
 "Last-Translator: Marko Dimjašević <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -521,7 +521,7 @@ msgctxt "Message Aggregation Group Header: Month name and Year number"
 msgid "%1 %2"
 msgstr "%1 %2"
 
-#: core/model.cpp:3798
+#: core/model.cpp:3797
 #, kde-format
 msgid "Processed 1 Message of %2"
 msgid_plural "Processed %1 Messages of %2"
@@ -529,7 +529,7 @@ msgstr[0] "Obrađena %1 poruka od %2"
 msgstr[1] "Obrađene %1 poruke od %2"
 msgstr[2] "Obrađeno %1 poruka od %2"
 
-#: core/model.cpp:3804 core/model.cpp:3810
+#: core/model.cpp:3803 core/model.cpp:3809
 #, kde-format
 msgid "Threaded 1 Message of %2"
 msgid_plural "Threaded %1 Messages of %2"
@@ -537,7 +537,7 @@ msgstr[0] "U niti je %1 poruka od %2"
 msgstr[1] "U niti su %1 poruke od %2"
 msgstr[2] "U niti je %1 poruka od %2"
 
-#: core/model.cpp:3816
+#: core/model.cpp:3815
 #, kde-format
 msgid "Grouped 1 Thread of %2"
 msgid_plural "Grouped %1 Threads of %2"
@@ -545,7 +545,7 @@ msgstr[0] "Grupirana je %1 nit od %2"
 msgstr[1] "Grupirane su %1 niti od %2"
 msgstr[2] "Grupirano je %1 niti od %2"
 
-#: core/model.cpp:3822
+#: core/model.cpp:3821
 #, kde-format
 msgid "Updated 1 Group of %2"
 msgid_plural "Updated %1 Groups of %2"
@@ -553,7 +553,7 @@ msgstr[0] "Ažurirana %1 grupa %2"
 msgstr[1] "Ažurirane %1 grupe %2"
 msgstr[2] "Ažurirano %1 grupa %2"
 
-#: core/model.cpp:3914
+#: core/model.cpp:3913
 #, kde-format
 msgctxt "@info:status Finished view fill"
 msgid "Ready"
