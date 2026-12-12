@@ -48,7 +48,7 @@ using namespace MessageList::Utils;
 using namespace MessageList::Core;
 using namespace Qt::Literals::StringLiterals;
 
-static const char gThemeContentItemTypeDndMimeDataFormat[] = "application/x-kmail-messagelistview-theme-contentitem-type";
+static constexpr auto gThemeContentItemTypeDndMimeDataFormat = "application/x-kmail-messagelistview-theme-contentitem-type"_L1;
 
 ThemeColumnPropertiesDialog::ThemeColumnPropertiesDialog(QWidget *parent, Theme::Column *column, const QString &title)
     : QDialog(parent)
@@ -160,7 +160,7 @@ void ThemeContentItemSourceLabel::startDrag()
     QByteArray content;
     content.resize(sizeof(Theme::ContentItem::Type));
     *((Theme::ContentItem::Type *)content.data()) = mType;
-    data->setData(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat), content);
+    data->setData(gThemeContentItemTypeDndMimeDataFormat, content);
     auto drag = new QDrag(this);
     drag->setMimeData(data);
     // drag->setPixmap( pix );
@@ -431,7 +431,7 @@ void ThemePreviewWidget::internalHandleDragEnterEvent(QDragEnterEvent *e)
     if (!e->mimeData()) {
         return;
     }
-    if (!e->mimeData()->hasFormat(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat))) {
+    if (!e->mimeData()->hasFormat(gThemeContentItemTypeDndMimeDataFormat)) {
         return;
     }
 
@@ -471,11 +471,11 @@ void ThemePreviewWidget::internalHandleDragMoveEvent(QDragMoveEvent *e)
     if (!e->mimeData()) {
         return;
     }
-    if (!e->mimeData()->hasFormat(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat))) {
+    if (!e->mimeData()->hasFormat(gThemeContentItemTypeDndMimeDataFormat)) {
         return;
     }
 
-    QByteArray content = e->mimeData()->data(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat));
+    QByteArray content = e->mimeData()->data(gThemeContentItemTypeDndMimeDataFormat);
 
     if (content.size() != sizeof(Theme::ContentItem::Type)) {
         return; // ugh
@@ -516,11 +516,11 @@ void ThemePreviewWidget::dropEvent(QDropEvent *e)
         return;
     }
 
-    if (!e->mimeData()->hasFormat(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat))) {
+    if (!e->mimeData()->hasFormat(gThemeContentItemTypeDndMimeDataFormat)) {
         return;
     }
 
-    QByteArray content = e->mimeData()->data(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat));
+    QByteArray content = e->mimeData()->data(gThemeContentItemTypeDndMimeDataFormat);
 
     if (content.size() != sizeof(Theme::ContentItem::Type)) {
         return; // ugh
@@ -785,7 +785,7 @@ void ThemePreviewWidget::mouseMoveEvent(QMouseEvent *e)
     QByteArray content;
     content.resize(sizeof(Theme::ContentItem::Type));
     *((Theme::ContentItem::Type *)content.data()) = mSelectedThemeContentItem->type();
-    data->setData(QLatin1StringView(gThemeContentItemTypeDndMimeDataFormat), content);
+    data->setData(gThemeContentItemTypeDndMimeDataFormat, content);
     auto drag = new QDrag(this);
     drag->setMimeData(data);
 

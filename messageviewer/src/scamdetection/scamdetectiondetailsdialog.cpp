@@ -31,7 +31,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 namespace
 {
-const char myScamDetectionDetailsDialogConfigGroupName[] = "ScamDetectionDetailsDialog";
+constexpr auto myScamDetectionDetailsDialogConfigGroupName = "ScamDetectionDetailsDialog"_L1;
 }
 ScamDetectionDetailsDialog::ScamDetectionDetailsDialog(QWidget *parent)
     : QDialog(parent)
@@ -89,7 +89,7 @@ void ScamDetectionDetailsDialog::setDetails(const QString &details)
 
 void ScamDetectionDetailsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myScamDetectionDetailsDialogConfigGroupName), QSize(600, 200));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myScamDetectionDetailsDialogConfigGroupName, QSize(600, 200));
 }
 
 #include "moc_scamdetectiondetailsdialog.cpp"

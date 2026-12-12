@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageList::Core;
 namespace
 {
-const char myConfigureFiltersDialogConfigGroupName[] = "ConfigureFiltersDialog";
+constexpr auto myConfigureFiltersDialogConfigGroupName = "ConfigureFiltersDialog"_L1;
 }
 
 ConfigureFiltersDialog::ConfigureFiltersDialog(QWidget *parent)
@@ -40,7 +40,7 @@ ConfigureFiltersDialog::~ConfigureFiltersDialog() = default;
 
 void ConfigureFiltersDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigureFiltersDialogConfigGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigureFiltersDialogConfigGroupName, QSize(600, 400));
 }
 
 #include "moc_configurefiltersdialog.cpp"

@@ -14,7 +14,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myRemoteContentConfigureConfigGroupName[] = "RemoteContentConfigureDialog";
+constexpr auto myRemoteContentConfigureConfigGroupName = "RemoteContentConfigureDialog"_L1;
 }
 
 using namespace MessageViewer;
@@ -47,7 +47,7 @@ void RemoteContentConfigureDialog::slotAccept()
 
 void RemoteContentConfigureDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myRemoteContentConfigureConfigGroupName), QSize(600, 200));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myRemoteContentConfigureConfigGroupName, QSize(600, 200));
 }
 
 #include "moc_remotecontentconfiguredialog.cpp"

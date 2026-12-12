@@ -19,11 +19,12 @@
 #include <KSharedConfig>
 #include <QCursor>
 #include <QMouseEvent>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MessageViewer;
 namespace
 {
-const char myHtmlStatusBarConfigGroupName[] = "Reader";
+constexpr auto myHtmlStatusBarConfigGroupName = "Reader"_L1;
 }
 HtmlStatusBar::HtmlStatusBar(QWidget *parent)
     : QLabel(parent)
@@ -146,7 +147,7 @@ QString HtmlStatusBar::toolTip() const
 
 QColor HtmlStatusBar::fgColor() const
 {
-    KConfigGroup conf(KSharedConfig::openConfig(), QLatin1StringView(myHtmlStatusBarConfigGroupName));
+    KConfigGroup conf(KSharedConfig::openConfig(), myHtmlStatusBarConfigGroupName);
     QColor defaultColor;
     QColor color;
     switch (mode()) {
@@ -173,7 +174,7 @@ QColor HtmlStatusBar::fgColor() const
 
 QColor HtmlStatusBar::bgColor() const
 {
-    KConfigGroup conf(KSharedConfig::openConfig(), QLatin1StringView(myHtmlStatusBarConfigGroupName));
+    KConfigGroup conf(KSharedConfig::openConfig(), myHtmlStatusBarConfigGroupName);
 
     QColor defaultColor;
     QColor color;

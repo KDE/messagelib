@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace WebEngineViewer;
 namespace
 {
-const char myMailTrackingDetailsDialogConfigGroupName[] = "MailTrackingDetailsDialog";
+constexpr auto myMailTrackingDetailsDialogConfigGroupName = "MailTrackingDetailsDialog"_L1;
 }
 TrackingDetailsDialog::TrackingDetailsDialog(QWidget *parent)
     : QDialog(parent)
@@ -44,7 +44,7 @@ TrackingDetailsDialog::~TrackingDetailsDialog() = default;
 
 void TrackingDetailsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myMailTrackingDetailsDialogConfigGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myMailTrackingDetailsDialogConfigGroupName, QSize(600, 400));
 }
 
 void TrackingDetailsDialog::setDetails(const QString &details)

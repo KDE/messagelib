@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myDKIMRuleDialogConfigGroupName[] = "DKIMRuleDialog";
+constexpr auto myDKIMRuleDialogConfigGroupName = "DKIMRuleDialog"_L1;
 }
 using namespace MessageViewer;
 DKIMRuleDialog::DKIMRuleDialog(QWidget *parent)
@@ -54,7 +54,7 @@ DKIMRuleDialog::~DKIMRuleDialog() = default;
 
 void DKIMRuleDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myDKIMRuleDialogConfigGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myDKIMRuleDialogConfigGroupName, QSize(600, 400));
 }
 
 void DKIMRuleDialog::loadRule(const MessageCore::DKIMRule &rule)

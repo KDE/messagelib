@@ -31,6 +31,7 @@
 #include <QPushButton>
 #include <QTreeWidget>
 #include <QVBoxLayout>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace MessageComposer;
 
@@ -334,13 +335,13 @@ void DistributionListDialog::slotTitleChanged(const QString &text)
 
 namespace
 {
-const char myDistributionListDialogGroupName[] = "DistributionListDialog";
+constexpr auto myDistributionListDialogGroupName = "DistributionListDialog"_L1;
 }
 
 void DistributionListDialog::readConfig()
 {
     KSharedConfig::Ptr cfg = KSharedConfig::openStateConfig();
-    KConfigGroup group(cfg, QLatin1StringView(myDistributionListDialogGroupName));
+    KConfigGroup group(cfg, myDistributionListDialogGroupName);
     const QSize size = group.readEntry("Size", QSize());
     if (!size.isEmpty()) {
         resize(size);
@@ -351,7 +352,7 @@ void DistributionListDialog::readConfig()
 void DistributionListDialog::writeConfig()
 {
     KSharedConfig::Ptr cfg = KSharedConfig::openStateConfig();
-    KConfigGroup group(cfg, QLatin1StringView(myDistributionListDialogGroupName));
+    KConfigGroup group(cfg, myDistributionListDialogGroupName);
     group.writeEntry("Size", size());
     group.writeEntry("Header", mRecipientsList->header()->saveState());
 }

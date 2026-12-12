@@ -13,7 +13,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myScamDetectionWhiteListGroupName[] = "ScamDetectionWhiteList";
+constexpr auto myScamDetectionWhiteListGroupName = "ScamDetectionWhiteList"_L1;
 }
 using namespace MessageViewer;
 ScamDetectionWhiteListSettingsManager::ScamDetectionWhiteListSettingsManager(QObject *parent)
@@ -37,14 +37,14 @@ void ScamDetectionWhiteListSettingsManager::loadSettings()
 {
     mScamDetectionInfoList.clear();
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup group(config, QLatin1StringView(myScamDetectionWhiteListGroupName));
+    KConfigGroup group(config, myScamDetectionWhiteListGroupName);
     // TODO
 }
 
 void ScamDetectionWhiteListSettingsManager::writeSettings()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup group(config, QLatin1StringView(myScamDetectionWhiteListGroupName));
+    KConfigGroup group(config, myScamDetectionWhiteListGroupName);
     // TODO
 }
 

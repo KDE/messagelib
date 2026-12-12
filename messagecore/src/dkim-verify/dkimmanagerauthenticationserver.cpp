@@ -14,7 +14,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageCore;
 namespace
 {
-const char myDKIMManagerAuthenticationServerConfigGroupName[] = "AuthenticationServer";
+constexpr auto myDKIMManagerAuthenticationServerConfigGroupName = "AuthenticationServer"_L1;
 }
 DKIMManagerAuthenticationServer::DKIMManagerAuthenticationServer(QObject *parent)
     : QObject(parent)
@@ -43,14 +43,14 @@ void DKIMManagerAuthenticationServer::setServerList(const QStringList &serverLis
 void DKIMManagerAuthenticationServer::load()
 {
     const KSharedConfig::Ptr &config = KSharedConfig::openConfig(MessageCore::DKIMUtil::defaultConfigFileName(), KConfig::NoGlobals);
-    const KConfigGroup grp(config, QLatin1StringView(myDKIMManagerAuthenticationServerConfigGroupName));
+    const KConfigGroup grp(config, myDKIMManagerAuthenticationServerConfigGroupName);
     mServerList = grp.readEntry("ServerList", QStringList());
 }
 
 void DKIMManagerAuthenticationServer::save()
 {
     const KSharedConfig::Ptr &config = KSharedConfig::openConfig(MessageCore::DKIMUtil::defaultConfigFileName(), KConfig::NoGlobals);
-    KConfigGroup grp(config, QLatin1StringView(myDKIMManagerAuthenticationServerConfigGroupName));
+    KConfigGroup grp(config, myDKIMManagerAuthenticationServerConfigGroupName);
     grp.writeEntry("ServerList", mServerList);
 }
 

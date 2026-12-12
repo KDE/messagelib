@@ -24,7 +24,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 namespace
 {
-const char myMailSourceWebEngineViewerConfigGroupName[] = "MailSourceWebEngineViewer";
+constexpr auto myMailSourceWebEngineViewerConfigGroupName = "MailSourceWebEngineViewer"_L1;
 }
 MailSourceWebEngineViewer::MailSourceWebEngineViewer(QWidget *parent)
     : QDialog(parent)
@@ -73,7 +73,7 @@ MailSourceWebEngineViewer::~MailSourceWebEngineViewer() = default;
 
 void MailSourceWebEngineViewer::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myMailSourceWebEngineViewerConfigGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myMailSourceWebEngineViewerConfigGroupName, QSize(600, 400));
 }
 
 void MailSourceWebEngineViewer::setRawSource(const QString &source)

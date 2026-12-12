@@ -24,7 +24,7 @@
 #include <QStringListModel>
 using namespace Qt::Literals::StringLiterals;
 
-static const char qLineEditclearButtonActionNameC[] = "_q_qlineeditclearaction";
+static constexpr auto qLineEditclearButtonActionNameC = "_q_qlineeditclearaction"_L1;
 #define MAX_COMPLETION_ITEMS 20
 using namespace MessageList::Core;
 SearchLineStatus::SearchLineStatus(QWidget *parent)
@@ -39,7 +39,7 @@ SearchLineStatus::SearchLineStatus(QWidget *parent)
 
     setClearButtonEnabled(true);
     initializeActions();
-    auto act = findChild<QAction *>(QLatin1StringView(qLineEditclearButtonActionNameC));
+    auto act = findChild<QAction *>(qLineEditclearButtonActionNameC);
     if (act) {
         connect(act, &QAction::triggered, this, &SearchLineStatus::slotClear);
     } else {

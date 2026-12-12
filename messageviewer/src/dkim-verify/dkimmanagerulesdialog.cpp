@@ -24,7 +24,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myDKIMManageRulesDialogGroupName[] = "DKIMManageRulesDialog";
+constexpr auto myDKIMManageRulesDialogGroupName = "DKIMManageRulesDialog"_L1;
 }
 using namespace MessageViewer;
 
@@ -104,14 +104,14 @@ void DKIMManageRulesDialog::slotImport()
 
 void DKIMManageRulesDialog::readConfig()
 {
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMManageRulesDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myDKIMManageRulesDialogGroupName);
     mRulesWidget->restoreHeaders(group.readEntry("Header", QByteArray()));
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myDKIMManageRulesDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myDKIMManageRulesDialogGroupName, QSize(600, 400));
 }
 
 void DKIMManageRulesDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myDKIMManageRulesDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myDKIMManageRulesDialogGroupName);
     group.writeEntry("Header", mRulesWidget->saveHeaders());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

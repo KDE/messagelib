@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 namespace
 {
-const char myMimePartTreeViewConfigGroupName[] = "MimePartTree";
+constexpr auto myMimePartTreeViewConfigGroupName = "MimePartTree"_L1;
 }
 MimePartTreeView::MimePartTreeView(QWidget *parent)
     : QTreeView(parent)
@@ -51,13 +51,13 @@ MimeTreeModel *MimePartTreeView::mimePartModel() const
 
 void MimePartTreeView::restoreMimePartTreeConfig()
 {
-    const KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myMimePartTreeViewConfigGroupName));
+    const KConfigGroup grp(KSharedConfig::openStateConfig(), myMimePartTreeViewConfigGroupName);
     header()->restoreState(grp.readEntry("State", QByteArray()));
 }
 
 void MimePartTreeView::saveMimePartTreeConfig()
 {
-    KConfigGroup grp(KSharedConfig::openStateConfig(), QLatin1StringView(myMimePartTreeViewConfigGroupName));
+    KConfigGroup grp(KSharedConfig::openStateConfig(), myMimePartTreeViewConfigGroupName);
     grp.writeEntry("State", header()->saveState());
 }
 

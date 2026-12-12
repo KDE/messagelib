@@ -14,7 +14,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myDeveloperToolDialogConfigGroupName[] = "DeveloperToolDialog";
+constexpr auto myDeveloperToolDialogConfigGroupName = "DeveloperToolDialog"_L1;
 }
 
 using namespace WebEngineViewer;
@@ -46,7 +46,7 @@ QWebEnginePage *DeveloperToolDialog::enginePage() const
 
 void DeveloperToolDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myDeveloperToolDialogConfigGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myDeveloperToolDialogConfigGroupName, QSize(800, 600));
 }
 
 #include "moc_developertooldialog.cpp"

@@ -33,7 +33,7 @@ using namespace MessageComposer;
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myRecipientsPickerConfigGroupName[] = "RecipientsPicker";
+constexpr auto myRecipientsPickerConfigGroupName = "RecipientsPicker"_L1;
 }
 RecipientsPicker::RecipientsPicker(QWidget *parent)
     : QDialog(parent)
@@ -201,7 +201,7 @@ void RecipientsPicker::keyPressEvent(QKeyEvent *event)
 
 void RecipientsPicker::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myRecipientsPickerConfigGroupName), QSize(300, 200));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myRecipientsPickerConfigGroupName, QSize(300, 200));
 }
 
 void RecipientsPicker::slotSearchLDAP()

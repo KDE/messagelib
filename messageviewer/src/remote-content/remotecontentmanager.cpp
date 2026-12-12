@@ -16,7 +16,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 namespace
 {
-const char myRemoteContentGroupName[] = "RemoteContent";
+constexpr auto myRemoteContentGroupName = "RemoteContent"_L1;
 }
 RemoteContentManager::RemoteContentManager(QObject *parent)
     : QObject(parent)
@@ -86,7 +86,7 @@ void RemoteContentManager::loadSettings()
 {
     mRemoveContentInfo.clear();
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    const KConfigGroup group(config, QLatin1StringView(myRemoteContentGroupName));
+    const KConfigGroup group(config, myRemoteContentGroupName);
     const QStringList blockedUrl = group.readEntry("Blocked", QStringList());
     const QStringList authorizedUrl = group.readEntry("Authorized", QStringList());
     mRemoveContentInfo.reserve(blockedUrl.count() + authorizedUrl.count());
@@ -107,7 +107,7 @@ void RemoteContentManager::loadSettings()
 void RemoteContentManager::writeSettings()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup group(config, QLatin1StringView(myRemoteContentGroupName));
+    KConfigGroup group(config, myRemoteContentGroupName);
     QStringList blockedUrl;
     QStringList authorizedUrl;
     for (const RemoteContentInfo &info : std::as_const(mRemoveContentInfo)) {

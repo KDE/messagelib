@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
 namespace
 {
-const char myOpenUrlWithGroupName[] = "OpenUrlWith";
+constexpr auto myOpenUrlWithGroupName = "OpenUrlWith"_L1;
 }
 OpenUrlWithManager::OpenUrlWithManager(QObject *parent)
     : QObject{parent}
@@ -43,7 +43,7 @@ void OpenUrlWithManager::clear()
 void OpenUrlWithManager::loadUserSettings()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    const KConfigGroup group(config, QLatin1StringView(myOpenUrlWithGroupName));
+    const KConfigGroup group(config, myOpenUrlWithGroupName);
     const QStringList openWithUrls = group.readEntry("Urls", QStringList());
     const QStringList commands = group.readEntry("Commands", QStringList());
     const QStringList commandLines = group.readEntry("CommandLines", QStringList());
@@ -102,7 +102,7 @@ void OpenUrlWithManager::loadSettings()
 void OpenUrlWithManager::saveRules()
 {
     KSharedConfig::Ptr config = KSharedConfig::openConfig();
-    KConfigGroup group(config, QLatin1StringView(myOpenUrlWithGroupName));
+    KConfigGroup group(config, myOpenUrlWithGroupName);
     QStringList openWithUrls;
     QStringList commands;
     QStringList commandLines;
