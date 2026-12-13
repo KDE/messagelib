@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:15+0000\n"
 "PO-Revision-Date: 2026-10-24 12:49+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -1644,43 +1644,43 @@ msgstr ""
 "Podeu ignorar la sol·licitud o deixar que el programa de correu envie una "
 "resposta «denegada» o normal."
 
-#: recipient/distributionlistdialog.cpp:97
+#: recipient/distributionlistdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Distribution List"
 msgstr "Guardeu la llista de distribució"
 
-#: recipient/distributionlistdialog.cpp:108
+#: recipient/distributionlistdialog.cpp:109
 #, kde-format
 msgctxt "@action:button"
 msgid "Save List"
 msgstr "Guarda la llista"
 
-#: recipient/distributionlistdialog.cpp:122
+#: recipient/distributionlistdialog.cpp:123
 #, kde-format
 msgctxt "@label:textbox Name of the distribution list."
 msgid "&Name:"
 msgstr "&Nom:"
 
-#: recipient/distributionlistdialog.cpp:126
+#: recipient/distributionlistdialog.cpp:127
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Name of Distribution List"
 msgstr "Nom de la llista de distribució"
 
-#: recipient/distributionlistdialog.cpp:133
+#: recipient/distributionlistdialog.cpp:134
 #, kde-format
 msgctxt "@title:column Name of the recipient"
 msgid "Name"
 msgstr "Nom"
 
-#: recipient/distributionlistdialog.cpp:134
+#: recipient/distributionlistdialog.cpp:135
 #, kde-format
 msgctxt "@title:column Email of the recipient"
 msgid "Email"
 msgstr "Correu electrònic"
 
-#: recipient/distributionlistdialog.cpp:241
+#: recipient/distributionlistdialog.cpp:242
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1690,19 +1690,19 @@ msgstr ""
 "No hi ha cap destinatari en la llista. Primer seleccioneu alguns "
 "destinataris, després torneu-ho a provar."
 
-#: recipient/distributionlistdialog.cpp:252
+#: recipient/distributionlistdialog.cpp:253
 #, kde-format
 msgctxt "@title:window"
 msgid "New Distribution List"
 msgstr "Llista de distribució nova"
 
-#: recipient/distributionlistdialog.cpp:253
+#: recipient/distributionlistdialog.cpp:254
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Please enter name:"
 msgstr "Introduïu el nom:"
 
-#: recipient/distributionlistdialog.cpp:277
+#: recipient/distributionlistdialog.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1712,20 +1712,20 @@ msgstr ""
 "<para>Ja hi ha una llista de distribució amb el nom <resource>%1</resource>. "
 "Introduïu-ne un de diferent.</para>"
 
-#: recipient/distributionlistdialog.cpp:286
+#: recipient/distributionlistdialog.cpp:287
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
 msgstr "Trieu la llibreta d'adreces"
 
-#: recipient/distributionlistdialog.cpp:287
+#: recipient/distributionlistdialog.cpp:288
 #, kde-format
 msgid "Select the address book folder to store the contact group in:"
 msgstr ""
 "Trieu la carpeta de la llibreta d'adreces on es guardarà el nou grup de "
 "contactes:"
 
-#: recipient/distributionlistdialog.cpp:323
+#: recipient/distributionlistdialog.cpp:324
 #, kde-format
 msgid "Unable to create distribution list: %1"
 msgstr "No s'ha pogut crear la llista de distribució: %1"

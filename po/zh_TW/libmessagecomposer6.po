@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:15+0000\n"
 "PO-Revision-Date: 2026-11-03 20:39+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -1560,43 +1560,43 @@ msgstr ""
 "但是回傳路徑 (return-path) 地址與請求要求傳送通知的目的地地址不同。\n"
 "您可以忽略該請求、讓郵件程式傳送「拒絕」或是傳送普通回應。"
 
-#: recipient/distributionlistdialog.cpp:97
+#: recipient/distributionlistdialog.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Distribution List"
 msgstr "儲存聯絡人群組"
 
-#: recipient/distributionlistdialog.cpp:108
+#: recipient/distributionlistdialog.cpp:109
 #, kde-format
 msgctxt "@action:button"
 msgid "Save List"
 msgstr "儲存清單"
 
-#: recipient/distributionlistdialog.cpp:122
+#: recipient/distributionlistdialog.cpp:123
 #, kde-format
 msgctxt "@label:textbox Name of the distribution list."
 msgid "&Name:"
 msgstr "名稱(&N)："
 
-#: recipient/distributionlistdialog.cpp:126
+#: recipient/distributionlistdialog.cpp:127
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Name of Distribution List"
 msgstr "發佈清單的名稱"
 
-#: recipient/distributionlistdialog.cpp:133
+#: recipient/distributionlistdialog.cpp:134
 #, kde-format
 msgctxt "@title:column Name of the recipient"
 msgid "Name"
 msgstr "名稱"
 
-#: recipient/distributionlistdialog.cpp:134
+#: recipient/distributionlistdialog.cpp:135
 #, kde-format
 msgctxt "@title:column Email of the recipient"
 msgid "Email"
 msgstr "電子郵件"
 
-#: recipient/distributionlistdialog.cpp:241
+#: recipient/distributionlistdialog.cpp:242
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1604,19 +1604,19 @@ msgid ""
 "again."
 msgstr "清單中沒有任何收件人。請先選擇一些收件人，再試一次。"
 
-#: recipient/distributionlistdialog.cpp:252
+#: recipient/distributionlistdialog.cpp:253
 #, kde-format
 msgctxt "@title:window"
 msgid "New Distribution List"
 msgstr "新的聯絡人群組"
 
-#: recipient/distributionlistdialog.cpp:253
+#: recipient/distributionlistdialog.cpp:254
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Please enter name:"
 msgstr "請輸入姓名："
 
-#: recipient/distributionlistdialog.cpp:277
+#: recipient/distributionlistdialog.cpp:278
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1626,18 +1626,18 @@ msgstr ""
 "z<para>聯絡人群組名稱 <resource>%1</resource> 已存在。請指定另一個名字。</"
 "para>"
 
-#: recipient/distributionlistdialog.cpp:286
+#: recipient/distributionlistdialog.cpp:287
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Address Book"
 msgstr "選擇通訊錄"
 
-#: recipient/distributionlistdialog.cpp:287
+#: recipient/distributionlistdialog.cpp:288
 #, kde-format
 msgid "Select the address book folder to store the contact group in:"
 msgstr "選擇聯絡人群組要儲存到哪個通訊錄資料夾："
 
-#: recipient/distributionlistdialog.cpp:323
+#: recipient/distributionlistdialog.cpp:324
 #, kde-format
 msgid "Unable to create distribution list: %1"
 msgstr "無法建立分派清單：%1"

@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2026-09-23 17:21+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -2270,7 +2270,7 @@ msgid "Do not ask again"
 msgstr "لا تسأل مجدّدًا"
 
 # النص يحتوي على محارف واصلة!
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2282,7 +2282,7 @@ msgstr ""
 ">T<br />M<br />L<br /><br /></b></html>"
 
 # النص يحتوي على محارف واصلة!
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2293,7 +2293,7 @@ msgstr ""
 "<br />H<br />T<br />M<br />L<br /></html>"
 
 # النص يحتوي على محارف واصلة!
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2304,7 +2304,7 @@ msgstr ""
 "ر<br />‍ف‍<br />‍ة<br /></html>"
 
 # النص يحتوي على محارف واصلة!
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2314,7 +2314,7 @@ msgstr ""
 "<html dir=\"rtl\"><br />ر<br />س‍<br />‍ا<br />ل‍<br />‍ة<br /> <br />ت‍<br />‍ق‍"
 "<br />‍‍و<br />ي‍<br />‍م<br /></html>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "انقر للتّبديل بين HTML والنّصّ الصّرف والتّقويم."

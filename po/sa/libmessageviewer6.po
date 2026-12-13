@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -2230,7 +2230,7 @@ msgstr "Open &With..."
 msgid "Do not ask again"
 msgstr "पुनः मा पृच्छतु"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2241,7 +2241,7 @@ msgstr ""
 "<qt><b><br />ह<br /> टी<br /> म<br /> ल<br /><br /> म<br /> ङ<br /> स<br /> "
 "स<br /> एकः<br /> छ<br /> ङ</b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2251,7 +2251,7 @@ msgstr ""
 "<qt><br />न॰<br /> o<br /><br /> ह<br /> टी<br /> म<br /> ल<br /><br /> "
 "म<br /> ङ<br /> स<br /> स<br /> एकः<br /> छ<br /> ङ</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2261,7 +2261,7 @@ msgstr ""
 "<qt><br />पु<br /> ल<br /> एकः<br /> अहम्‌<br /> न<br /><br /> म<br /> ङ<br /> "
 "स<br /> स<br /> एकः<br /> छ<br /> ङ<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2271,7 +2271,7 @@ msgstr ""
 "<qt><br />ग<br /> एकः<br /> ल<br /> ङ<br /> न<br /> घ<br /> एकः<br /> र<br /"
 "><br /> म<br /> ङ<br /> स<br /> स<br /> एकः<br /> छ<br /> ङ<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "HTML, साधारणपाठः, पञ्चाङ्गः च मध्ये टॉग्ल् कर्तुं क्लिक् कुर्वन्तु ।"

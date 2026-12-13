@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessageviewer6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2026-09-23 11:11+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -2296,7 +2296,7 @@ msgstr "Öffnen &mit …"
 msgid "Do not ask again"
 msgstr "Diese Nachfrage nicht mehr anzeigen"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2307,7 +2307,7 @@ msgstr ""
 "<qt><b><br />H<br />T<br />M<br />L<br />-<br /> N<br />a<br />c<br />h<br /"
 ">r<br />i<br />c<br />h<br />t</b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2317,7 +2317,7 @@ msgstr ""
 "<qt><br />K<br />e<br />i<br />n<br />e<br /> <br />H<br />T<br />M<br /"
 ">L<br />-<br />N<br />a<br />c<br />h<br />r<br />i<br />c<br />h<br />t</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2327,7 +2327,7 @@ msgstr ""
 "<qt><br />K<br />l<br />a<br />r<br />t<br />e<br />x<br />t<br />-<br /"
 ">N<br />a<br />c<br />h<br />r<br />i<br />c<br />h<br />t<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2337,7 +2337,7 @@ msgstr ""
 "<qt><br />K<br />a<br />l<br />e<br />n<br />d<br />e<br />r<br />-<br /"
 ">N<br />a<br />c<br />h<br />r<br />i<br />c<br />h<br />t<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "Klicken Sie zum Umschalten zwischen HTML, Klartext und Kalender."

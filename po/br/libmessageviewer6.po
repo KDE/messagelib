@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail-1.1\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2005-01-23 05:51+0100\n"
 "Last-Translator: Jañ-Mai Drapier <jan-mai.drapier@mail.dotcom.fr>\n"
 "Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>\n"
@@ -2343,7 +2343,7 @@ msgstr "Digeriñ gant ..."
 msgid "Do not ask again"
 msgstr ""
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><b><br>H<br>T<br>M<br>L<br> <br>M<br>e<br>s<br>s<br>a<br>g<br>e</b></"
@@ -2357,7 +2357,7 @@ msgstr ""
 "<qt><b><br>K<br>e<br>m<br>e<br>n<br>n<br>a<br>d<br> <br>H<br>T<br>M<br>L</"
 "b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><br>N<br>o<br> <br>H<br>T<br>M<br>L<br> "
@@ -2370,7 +2370,7 @@ msgstr ""
 "<qt><br>K<br>e<br>m<br>e<br>n<br>n<br>a<br>d<br><br>H<br>T<br>M<br>L<br> "
 "e<br>b<br>e<br>t</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><b><br>H<br>T<br>M<br>L<br> <br>M<br>e<br>s<br>s<br>a<br>g<br>e</b></"
@@ -2383,7 +2383,7 @@ msgstr ""
 "<qt><b><br>K<br>e<br>m<br>e<br>n<br>n<br>a<br>d<br> <br>H<br>T<br>M<br>L</"
 "b></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt><br>N<br>o<br> <br>H<br>T<br>M<br>L<br> "
@@ -2396,7 +2396,7 @@ msgstr ""
 "<qt><br>K<br>e<br>m<br>e<br>n<br>n<br>a<br>d<br><br>H<br>T<br>M<br>L<br> "
 "e<br>b<br>e<br>t</qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr ""

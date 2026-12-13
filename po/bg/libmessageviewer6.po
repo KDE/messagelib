@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2026-11-29 11:52+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -2278,7 +2278,7 @@ msgstr "Отваряне &с..."
 msgid "Do not ask again"
 msgstr "Изключване на въпроса"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2289,7 +2289,7 @@ msgstr ""
 "<qt><b><br />H<br />T<br />M<br />L<br /><br />С<br />ъ<br />о<br />б<br /"
 ">щ<br />е<br />н<br />и<br />e</b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2299,7 +2299,7 @@ msgstr ""
 "<qt><br />Н<br />я<br />м<br />а<br /><br />H<br />T<br />M<br />L<br /> "
 "<br />С<br />ъ<br />о<br />б<br />щ<br />е<br />н<br />и<br />e</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2309,7 +2309,7 @@ msgstr ""
 "<qt><br />П<br />р<br />о<br />с<br />т<br />о<br />  <br />С<br />ъ<br /"
 ">о<br />б<br />щ<br />е<br />н<br />и<br />e<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2319,7 +2319,7 @@ msgstr ""
 "<qt><br />К<br />а<br />л<br />e<br />н<br />д<br />a<br />р<br /><br /"
 ">С<br />ъ<br />о<br />б<br />щ<br />е<br />н<br />и<br />e<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "Щракнете, за да превключвате между HTML, обикновен текст и календар."

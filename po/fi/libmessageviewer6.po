@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessageviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2026-10-06 15:49+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -2265,7 +2265,7 @@ msgstr "Avaa &ohjelmalla…"
 msgid "Do not ask again"
 msgstr "Älä kysy uudelleen"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2276,7 +2276,7 @@ msgstr ""
 "<qt><b><br />H<br />T<br />M<br />L<br />-<br />v<br />i<br />e<br /> s<br /"
 ">t<br />i</b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2287,7 +2287,7 @@ msgstr ""
 ">i<br />e<br />s<br />t<br />i</qt>"
 
 # ”Raaka viesti” on raaka ilmaus, mutta sopivan lyhyt; ”tekstiviesti” olisi muuten parempi, mutta on vakiintunut (= SMS)
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2297,7 +2297,7 @@ msgstr ""
 "<qt><br />R<br />a<br />a<br />k<br />a<br /> <br />v<br />i<br />e<br /"
 ">s<br />t<br />i<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2307,7 +2307,7 @@ msgstr ""
 "<qt><br />K<br />a<br />l<br />e<br />n<br />t<br />e<br />r<br />i<br /"
 ">v<br />i<br />e<br />s<br />t<br />i<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr ""

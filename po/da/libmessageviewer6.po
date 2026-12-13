@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2020-07-31 19:58+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -2327,7 +2327,7 @@ msgstr "Åbn &med..."
 msgid "Do not ask again"
 msgstr "Spørg ikke igen"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2338,7 +2338,7 @@ msgstr ""
 "<qt><b><br />H<br />T<br />M<br />L<br />-<br />b<br />r<br />e<br />v</b></"
 "qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2348,7 +2348,7 @@ msgstr ""
 "<qt><br />I<br />k <br />k <br />e<br /> <br />H<br />T<br />M<br />L<br />-"
 "<br />b<br />r<br />e<br />v</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2358,7 +2358,7 @@ msgstr ""
 "<qt><b><br />A<br />l<br />m<br />.<br /> <br />b<br />r<br />e<br />v<br /"
 "></b></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2368,7 +2368,7 @@ msgstr ""
 "<qt><br />K<br />a<br />l<br />e<br />n<br />d<br />e<br />r<br />>b<br /"
 ">r<br />e<br />v<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "Klik for at skifte mellem HTML, klartekst og kalender."

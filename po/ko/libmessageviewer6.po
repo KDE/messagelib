@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-13 01:16+0000\n"
 "PO-Revision-Date: 2026-09-29 00:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -2230,7 +2230,7 @@ msgstr "다음으로 열기(&W)..."
 msgid "Do not ask again"
 msgstr "다시 묻지 않기"
 
-#: widgets/htmlstatusbar.cpp:111
+#: widgets/htmlstatusbar.cpp:112
 #, kde-format
 msgctxt ""
 "'HTML Message' with html linebreaks between each letter and in bold text."
@@ -2240,7 +2240,7 @@ msgid ""
 msgstr ""
 "<qt><b><br />H<br />T<br />M<br />L<br /> <br />메<br />시<br />지</b></qt>"
 
-#: widgets/htmlstatusbar.cpp:115
+#: widgets/htmlstatusbar.cpp:116
 #, kde-format
 msgctxt "'No HTML Message' with html linebreaks between each letter."
 msgid ""
@@ -2250,7 +2250,7 @@ msgstr ""
 "<qt><br />H<br />T<br />M<br />L<br /> <br />메<br />시<br />지<br /> <br />"
 "아<br />님</qt>"
 
-#: widgets/htmlstatusbar.cpp:120
+#: widgets/htmlstatusbar.cpp:121
 #, kde-format
 msgctxt "'Plain Message' with html linebreaks between each letter."
 msgid ""
@@ -2258,7 +2258,7 @@ msgid ""
 ">s<br />a<br />g<br />e<br /></qt>"
 msgstr "<qt><br />일<br />반<br /> <br />메<br />시<br />지<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:124
+#: widgets/htmlstatusbar.cpp:125
 #, kde-format
 msgctxt "'Calendar Message' with html linebreaks between each letter."
 msgid ""
@@ -2266,7 +2266,7 @@ msgid ""
 ">M<br />e<br />s<br />s<br />a<br />g<br />e<br /></qt>"
 msgstr "<qt><br />달<br />력<br />메<br />시<br />지<br /></qt>"
 
-#: widgets/htmlstatusbar.cpp:138
+#: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
 msgstr "HTML, 일반 텍스트와 달력을 전환하려면 클릭하십시오."
