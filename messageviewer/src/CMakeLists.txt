@@ -357,10 +357,10 @@ target_link_libraries(
         KPim6::MimeTreeParser
         KF6::Service
         Qt::Widgets
+        Qt::Network
     PRIVATE
         KF6::SyntaxHighlighting
         KF6::ItemViews
-        Qt::Network
         KPim6::WebEngineViewer
         KPim6::GrantleeTheme
         KF6::Mime

@@ -309,6 +309,7 @@ target_link_libraries(
         KPim6::TemplateParser
         KPim6::MessageViewer
         KPim6::AkonadiWidgets
+        KPim6::AkonadiContactWidgets
         KF6::KIOCore
         KF6::I18n
         KF6::KIOFileWidgets # for KEncodingDialog
