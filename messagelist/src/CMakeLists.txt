@@ -179,9 +179,10 @@ target_link_libraries(
     PUBLIC
         KPim6::AkonadiCore
         KPim6::AkonadiMime
-        KF6::Mime
+        KF6::ConfigGui
         Qt::Widgets
     PRIVATE
+        KF6::Mime
         KPim6::MessageCore
         KPim6::PimCommonAkonadi
         KF6::XmlGui

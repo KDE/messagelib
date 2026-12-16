@@ -303,9 +303,11 @@ target_link_libraries(
         KPim6::PimTextEdit
         KPim6::AkonadiMime
         KPim6::Libkleo
+        KPim6::Libkdepim
+        KF6::Service
+        KF6::TextAddonsWidgets
     PRIVATE
         KPim6::MailTransport
-        KPim6::PimTextEdit
         KPim6::TemplateParser
         KPim6::MessageViewer
         KPim6::AkonadiWidgets
@@ -321,7 +323,6 @@ target_link_libraries(
         KF6::Codecs
         ${Inotify_LIBRARIES}
         KF6::TextAutoCorrectionCore
-        KF6::TextAddonsWidgets
 )
 
 target_include_directories(

@@ -33,6 +33,18 @@ find_dependency(
     "@IDENTITYMANAGEMENT_LIB_VERSION@"
 )
 find_dependency(
+    KF6Service
+    "@KF_MIN_VERSION@"
+)
+find_dependency(
+    KPim6Libkdepim
+    "@LIBKDEPIM_LIB_VERSION@"
+)
+find_dependency(
+    KF6TextAddonsWidgets
+    "@KTEXTADDONS_MIN_VERSION@"
+)
+find_dependency(
     KPim6AkonadiMime
     "@AKONADIMIME_LIB_VERSION@"
 )

@@ -9,4 +9,12 @@ find_dependency(
     KPim6PimCommon
     "@PIMCOMMON_LIB_VERSION@"
 )
+find_dependency(
+    KF6TextAddonsWidgets
+    "@KTEXTADDONS_MIN_VERSION@"
+)
+find_dependency(
+    KF6WidgetsAddons
+    "@KF_MIN_VERSION@"
+)
 include("${CMAKE_CURRENT_LIST_DIR}/KPim6WebEngineViewerTargets.cmake")

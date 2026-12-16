@@ -5,7 +5,7 @@ find_dependency(
     "@AKONADI_VERSION@"
 )
 find_dependency(
-    KF6Mime
+    KF6Config
     "@KF_MIN_VERSION@"
 )
 find_dependency(

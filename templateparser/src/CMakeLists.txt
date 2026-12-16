@@ -110,6 +110,7 @@ target_link_libraries(
         Qt::Widgets
         KF6::Mime
         KF6::I18n
+        KF6::ConfigGui
         KF6::TextCustomEditor
     PRIVATE
         KPim6::MimeTreeParser

@@ -352,16 +352,20 @@ target_link_libraries(
         KPim6::PimCommon
         KPim6::AkonadiCore
         KPim6::AkonadiMime
-        KF6::Contacts
-        KPim6::Libkleo
         KPim6::MimeTreeParser
+        KPim6::WebEngineViewer
         KF6::Service
+        KF6::TextTemplate
+        KF6::TextAddonsWidgets
+        KF6::WidgetsAddons
         Qt::Widgets
         Qt::Network
+        Qt::PrintSupport
     PRIVATE
+        KF6::Contacts
+        KPim6::Libkleo
         KF6::SyntaxHighlighting
         KF6::ItemViews
-        KPim6::WebEngineViewer
         KPim6::GrantleeTheme
         KF6::Mime
         KPim6::Mbox
@@ -375,10 +379,7 @@ target_link_libraries(
         KF6::XmlGui
         KF6::Codecs
         KPim6::AkonadiContactWidgets
-        KF6::TextTemplate
         KF6::TextUtils
-        Qt::PrintSupport
-        KF6::TextAddonsWidgets
         KF6::ColorScheme
         QGpgmeQt6
 )

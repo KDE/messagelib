@@ -166,7 +166,6 @@ target_link_libraries(
     PUBLIC
         KF6::Mime
         KPim6::AkonadiCore
-        KPim6::AkonadiMime
         KF6::ConfigCore
         KPim6::MimeTreeParser
         Qt::Gui

@@ -173,12 +173,13 @@ target_link_libraries(
     PUBLIC
         Qt::WebEngineWidgets
         KPim6::PimCommon
+        KF6::TextAddonsWidgets
+        KF6::WidgetsAddons
     PRIVATE
         Qt::PrintSupport
         KF6::CoreAddons
         KF6::XmlGui
         KF6::I18n
-        KF6::WidgetsAddons
         KF6::ConfigCore
         KF6::ColorScheme
 )
