@@ -7,13 +7,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008, 2010.
 # Viesturs Zariņš <viesturs.zarins@algorego.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:07+0000\n"
-"PO-Revision-Date: 2025-11-11 18:54+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -151,7 +152,7 @@ msgstr "Nelasīta"
 #, kde-format
 msgctxt "Status of an item"
 msgid "Has Attachment"
-msgstr "Ir piesaistne"
+msgstr "Ir pielikums"
 
 #: core/item.cpp:263
 #, kde-format
@@ -231,8 +232,9 @@ msgid ""
 "example, in \"Today\" you will find all the messages arrived today and all "
 "the threads that have been active today."
 msgstr ""
-"Šis skats izmanto gudras datumu diapazonu grupas. Piemēram, grupā \"Šodien\" "
-"būs visas vēstules, kas pienākušas šodien un visi šodien aktīvie pavedieni."
+"Šis skats izmanto gudras datumu diapazonu grupas. Vēstules ir pavedienos. "
+"Piemēram, grupā „Šodien“ būs visas šodien pienākušās vēstules un visi šodien "
+"aktīvie pavedieni."
 
 #: core/manager.cpp:222
 #, kde-format
@@ -245,8 +247,8 @@ msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
 "example, in \"Today\" you will simply find all the messages arrived today."
 msgstr ""
-"Šis skats izmanto gudras datumu diapazonu grupas. Piemēram, grupā „Šodien“ "
-"būs visas vēstules, kas pienākušas šodien un visi šodien aktīvie pavedieni."
+"Šis skats izmanto gudras datumu diapazonu grupas. Vēstules nav pavedienos. "
+"Piemēram, grupā „Šodien“ būs vienkārši visas šodien pienākušās vēstules."
 
 #: core/manager.cpp:234
 #, kde-format
@@ -287,7 +289,7 @@ msgstr "Standarta vēstkopa"
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
-msgstr "Vecais labais vēstkopas skats: nav grupu un dziļu pavedienu."
+msgstr "Vecais labais vēstkopas skats: bez grupām, ar dziļiem pavedieniem."
 
 #: core/manager.cpp:269
 #, kde-format
@@ -340,7 +342,7 @@ msgstr "Klasisks"
 #: core/manager.cpp:575
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
-msgstr "Vienkāršs veco laiku saraksts, vienas rindas tēma"
+msgstr "Vienkāršs, ar vecākām versijām saderīgs vienas rindas motīvs"
 
 #: core/manager.cpp:579
 #, kde-format
@@ -386,12 +388,12 @@ msgstr "Izmērs"
 #, kde-format
 msgctxt "Attachment indication"
 msgid "Attachment"
-msgstr "Piesaistne"
+msgstr "Pielikums"
 
 #: core/manager.cpp:643
 #, kde-format
 msgid "Read/Unread"
-msgstr "Jauna/nelasīta"
+msgstr "Lasīta/nelasīta"
 
 #: core/manager.cpp:648
 #, kde-format
@@ -417,7 +419,7 @@ msgstr "Mēstule/nav mēstule"
 #: core/manager.cpp:663
 #, kde-format
 msgid "Watched/Ignored"
-msgstr "Uzraudzīta/ignorēts"
+msgstr "Uzraudzīta/ignorēta"
 
 #: core/manager.cpp:668
 #, kde-format
@@ -457,7 +459,8 @@ msgstr "Gudrs ar klikšķināmu statusu"
 #: core/manager.cpp:764
 #, kde-format
 msgid "A smart multiline and multi item theme with a clickable status column"
-msgstr "Gudrs daudzrindu un daudzelementu motīvs ar klikšķināmu statusa kolonu"
+msgstr ""
+"Gudrs daudzrindu un daudzelementu motīvs ar klikšķināmu statusa kolonnu"
 
 #: core/manager.cpp:768 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
@@ -566,13 +569,13 @@ msgid ""
 "Enable this option to display tooltips when hovering over an item in the "
 "message list."
 msgstr ""
-"Ieslēdziet šo, lai rādītu paskaidres, uzliekot peles rādītāju virs vienības "
-"vēstuļu sarakstā"
+"Ieslēdziet šo, lai rādītu paskaidres, uzliekot peles rādītāju virs vienuma "
+"vēstuļu sarakstā."
 
 #: core/sortorder.cpp:67 core/sortorder.cpp:111
 #, kde-format
 msgid "None (Storage Order)"
-msgstr "Nekā (glabāšanas kārtībā)"
+msgstr "Nav (glabāšanas secībā)"
 
 #: core/sortorder.cpp:68
 #, kde-format
@@ -607,12 +610,12 @@ msgstr "Pēc nelasīšanas statusa"
 #: core/sortorder.cpp:79
 #, kde-format
 msgid "By Important Status"
-msgstr "Pēc importēšanas statusa"
+msgstr "Pēc svarīguma statusa"
 
 #: core/sortorder.cpp:80
 #, kde-format
 msgid "By Attachment Status"
-msgstr "Pēc piesaistnes statusa"
+msgstr "Pēc pielikuma statusa"
 
 #: core/sortorder.cpp:92 core/sortorder.cpp:134
 #, kde-format
@@ -711,7 +714,7 @@ msgstr "Nelasītas/lasītas vēstules ikona"
 #: core/theme.cpp:130
 #, kde-format
 msgid "Attachment Icon"
-msgstr "Piesaistnes ikona"
+msgstr "Pielikuma ikona"
 
 #: core/theme.cpp:133
 #, kde-format
@@ -727,7 +730,7 @@ msgstr ""
 #: core/theme.cpp:139
 #, kde-format
 msgid "Action Item Icon"
-msgstr "„Nepieciešama darbība“ ikona"
+msgstr "„Veicama darbība“ ikona"
 
 #: core/theme.cpp:142
 #, kde-format
@@ -839,12 +842,12 @@ msgstr "Noapaļots apvienots taisnstūris"
 #: core/theme.cpp:1041
 #, kde-format
 msgid "Gradient Rectangles"
-msgstr "Tonēti taisnstūri"
+msgstr "Taisnstūri ar krāsu pāreju"
 
 #: core/theme.cpp:1042
 #, kde-format
 msgid "Gradient Joined Rectangle"
-msgstr "Tonēts apvienots taisnstūris"
+msgstr "Apvienots taisnstūris ar krāsu pāreju"
 
 #: core/theme.cpp:1043
 #, kde-format
@@ -854,7 +857,7 @@ msgstr "Stilizēti taisnstūri"
 #: core/theme.cpp:1044
 #, kde-format
 msgid "Styled Joined Rectangles"
-msgstr "Stilizēts apvienots taisnstūris"
+msgstr "Stilizēti apvienoti taisnstūri"
 
 #: core/view.cpp:894
 #, kde-format
@@ -864,7 +867,7 @@ msgstr "Pielāgot kolonnu izmērus"
 #: core/view.cpp:898
 #, kde-format
 msgid "Show Default Columns"
-msgstr "Rādīt noklusētās kolonnas"
+msgstr "Rādīt noklusējuma kolonnas"
 
 #: core/view.cpp:903
 #, kde-format
@@ -935,7 +938,7 @@ msgstr "%1 sākti pavedieni"
 #: core/view.cpp:2473
 #, kde-format
 msgid "Threads with messages dated %1"
-msgstr "Pavedieni ar jaunām vēstulēm %1"
+msgstr "Pavedieni ar vēstulēm, kas datētas %1"
 
 #: core/view.cpp:2482
 #, kde-format
@@ -970,7 +973,7 @@ msgstr "Pavedieni, kas sākti %1"
 #: core/view.cpp:2503
 #, kde-format
 msgid "Threads containing messages with dates within %1"
-msgstr "Pavedieni, kas satur jaunas vēstules %1"
+msgstr "Pavedieni, kas satur vēstules, kas datētas %1"
 
 #: core/view.cpp:2511
 #, kde-format
@@ -985,17 +988,17 @@ msgstr "Vēstules, kas saņemtas %1"
 #: core/view.cpp:2522
 #, kde-format
 msgid "Threads started by %1"
-msgstr "Pavedieni, kas sākti %1"
+msgstr "Pavedieni, ko sāka %1"
 
 #: core/view.cpp:2525
 #, kde-format
 msgid "Threads with most recent message by %1"
-msgstr "Pavedieni ar jaunāko vēstuli  no %1"
+msgstr "Pavedieni ar jaunāko vēstuli no %1"
 
 #: core/view.cpp:2534 core/view.cpp:2558
 #, kde-format
 msgid "Messages sent to %1"
-msgstr "Vēstules, kas nosūtītas %1"
+msgstr "Vēstules, kas nosūtītas adresātam %1"
 
 #: core/view.cpp:2536
 #, kde-format
@@ -1020,7 +1023,7 @@ msgstr "Pavedieni ar jaunāko vēstuli adresētu %1"
 #: core/view.cpp:2560
 #, kde-format
 msgid "Messages received by %1"
-msgstr "Vēstulies, kas saņemtas no %1"
+msgstr "Vēstules, ko saņēma %1"
 
 #: core/view.cpp:2585
 #, kde-format
@@ -1068,7 +1071,7 @@ msgstr "Apkopojums"
 #: core/widgetbase.cpp:598
 #, kde-format
 msgid "Message Sort Order"
-msgstr "Vēstuļu kārtošanas kārtība"
+msgstr "Vēstuļu kārtošanas secība"
 
 #: core/widgetbase.cpp:620
 #, kde-format
@@ -1078,7 +1081,7 @@ msgstr "Vēstuļu kārtošanas virziens"
 #: core/widgetbase.cpp:637
 #, kde-format
 msgid "Group Sort Order"
-msgstr "Grupu kārtošanas kārtība"
+msgstr "Grupu kārtošanas secība"
 
 #: core/widgetbase.cpp:654
 #, kde-format
@@ -1094,7 +1097,7 @@ msgstr "Mape vienmēr izmanto šo kārtošanu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Filter"
-msgstr "Konfigurēt filtrus"
+msgstr "Konfigurēt filtru"
 
 #: core/widgets/configurefilterswidget.cpp:81
 #, kde-format
@@ -1225,7 +1228,7 @@ msgstr "Vēstulei ir birkas"
 #: core/widgets/searchlinecommand.cpp:178
 #, kde-format
 msgid "Mail has attachment"
-msgstr "Vēstulei ir piesaistnes"
+msgstr "Vēstulei ir pielikumi"
 
 #: core/widgets/searchlinecommand.cpp:180
 #, kde-format
@@ -1300,7 +1303,7 @@ msgstr "Vēstule ir dzēsta"
 #: core/widgets/searchlinecommand.cpp:208
 #, kde-format
 msgid "Mail is action"
-msgstr "Vēstule ir darbība"
+msgstr "Vēstulei ir veicama darbība"
 
 #: core/widgets/searchlinecommand.cpp:218
 #, kde-format
@@ -1347,7 +1350,7 @@ msgstr "Bcc"
 #, kde-format
 msgctxt "@action:button"
 msgid "Has Attachment"
-msgstr "Ir piesaistne"
+msgstr "Ir pielikums"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:58
 #, kde-format
@@ -1437,7 +1440,7 @@ msgstr "Dzēsta"
 #, kde-format
 msgctxt "@action:button"
 msgid "Action"
-msgstr "Darbība"
+msgstr "Veicama darbība"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:73
 #, kde-format
@@ -1499,7 +1502,7 @@ msgctxt "@info:whatsthis"
 msgid "Toggle this button if you want show or hide search command line widget."
 msgstr ""
 "Pārslēdziet šo pogu, ja vēlaties parādīt vai paslēpt meklēšanas komandrindas "
-"logdaļu."
+"logrīku."
 
 #: core/widgets/searchlinestatus.cpp:113
 #, kde-format
@@ -1508,14 +1511,15 @@ msgid ""
 "Toggle this button if you want to keep your quick search locked when moving "
 "to other folders or when narrowing the search by message status."
 msgstr ""
-"Ieslēdzot šo pogu, ja vēlaties, lai ātrās meklēšanas lauciņš nemainītos, kad "
-"pārvietojaties starp mapēm vai ierobežojat meklēšanu pēc vēstules statusa."
+"Ieslēdziet šo pogu, ja vēlaties, lai ātrās meklēšanas lauciņš nemainītos, "
+"kad pārvietojaties starp mapēm vai ierobežojat meklēšanu pēc vēstules "
+"statusa."
 
 #: core/widgets/searchlinestatus.cpp:121
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Saved Filter"
-msgstr "Saglabāt filtru"
+msgstr "Saglabātais filtrs"
 
 #: core/widgets/searchlinestatus.cpp:199
 #, kde-format
@@ -1538,7 +1542,7 @@ msgstr "Pamatteksts"
 #, kde-format
 msgctxt "@action"
 msgid "Subject"
-msgstr "Tēma"
+msgstr "Temats"
 
 #: core/widgets/searchmessagebybuttons.cpp:40
 #, kde-format
@@ -1603,13 +1607,13 @@ msgstr "Ignorēta"
 #, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Has Attachment"
-msgstr "Ir piesaistne"
+msgstr "Ir pielikums"
 
 #: core/widgets/searchstatusbuttons.cpp:69
 #, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Has Invitation"
-msgstr "Paplašinātas iespējas"
+msgstr "Ir uzaicinājums"
 
 #: core/widgets/searchstatusbuttons.cpp:73
 #, kde-format
@@ -1642,7 +1646,7 @@ msgstr "Kārtošana"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
-msgstr "Atvērt jaunā cilnē"
+msgstr "Atvērt jaunu cilni"
 
 #: pane.cpp:130
 #, kde-format
@@ -1799,7 +1803,7 @@ msgstr "Pavedienu izvēršanas politika:"
 #, kde-format
 msgctxt "@title:tab Advanced settings tab for aggregation mode"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: utils/aggregationeditor.cpp:66
 #, kde-format
@@ -1811,7 +1815,7 @@ msgstr "Skata aizpildīšanas stratēģija:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Customize Message Aggregation Modes"
-msgstr "Pielāgot vēstuļu apkopšanas režīmus"
+msgstr "Pielāgot vēstuļu apkopošanas režīmus"
 
 #: utils/configureaggregationsdialog.cpp:124
 #, kde-format
@@ -1954,7 +1958,7 @@ msgstr "Eksportēt motīvu"
 #, kde-format
 msgctxt "@title:tab General options of a view mode"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: utils/optionseteditor.cpp:29
 #, kde-format
@@ -1991,7 +1995,8 @@ msgstr "Klikšķis uz galvenes kārto vēstules:"
 msgctxt "@info:tooltip"
 msgid "The sorting order that clicking on this column header will switch to."
 msgstr ""
-"Kārtošanas kārtība, uz kuru pārslēgties, nospiežot uz šīs kolonnas galvenes."
+"Kārtošanas secība, uz kuru pārslēgsies, uzklikšķinot uz šīs kolonnas "
+"galvenes."
 
 #: utils/themeeditor.cpp:85
 #, kde-format
@@ -2024,7 +2029,7 @@ msgstr ""
 #: utils/themeeditor.cpp:111
 #, kde-format
 msgid "Unnamed Column"
-msgstr "Nenosaukta kolona"
+msgstr "Nenosaukta kolonna"
 
 #: utils/themeeditor.cpp:176
 #, kde-format
@@ -2071,7 +2076,7 @@ msgstr "Izpludināt"
 #, kde-format
 msgctxt "@action:inmenu Font setting"
 msgid "Bold"
-msgstr "Treknrakst"
+msgstr "Treknraksts"
 
 #: utils/themeeditor.cpp:863
 #, kde-format
@@ -2088,7 +2093,7 @@ msgstr "Fonts"
 #, kde-format
 msgctxt "@action:inmenu Foreground color setting"
 msgid "Default"
-msgstr "Noklusētā"
+msgstr "Noklusējuma"
 
 #: utils/themeeditor.cpp:883
 #, kde-format
@@ -2206,7 +2211,7 @@ msgstr "Izskats"
 #: utils/themeeditor.cpp:1294
 #, kde-format
 msgid "Content Items"
-msgstr "Satura vienības"
+msgstr "Satura vienumi"
 
 #: utils/themeeditor.cpp:1421
 #, kde-format
@@ -2215,15 +2220,15 @@ msgid ""
 "and drop them on the columns in order to compose your theme. Right click on "
 "the items inside the view for more options."
 msgstr ""
-"Ar labo klikšķi uz galvenes varat pievienot vai mainīt kolonas. Velciet "
-"satura vienības un nometiet uz kolonnām, lai pievienotu tās motīvam. Labais "
-"klikšķis uz skatā esošās vienības piedāvās vairāk opciju."
+"Ar labo klikšķi uz galvenes varat pievienot vai mainīt kolonnas. Velciet "
+"satura vienumus un nometiet tos uz kolonnām, lai izveidotu savu motīvu. Ar "
+"labo klikšķi uz skatā esošajiem vienumiem būs pieejamas papildu opcijas."
 
 #: utils/themeeditor.cpp:1431
 #, kde-format
 msgctxt "@title:tab Advanced theme settings"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: utils/themeeditor.cpp:1435
 #, kde-format

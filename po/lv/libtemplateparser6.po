@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the messagelib package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-24 00:51+0000\n"
-"PO-Revision-Date: 2025-01-27 17:32+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -67,10 +68,9 @@ msgstr ""
 "varat piešķirt tastatūras kombināciju šai veidnei, lai ar to darbotos ātrāk."
 "</p><p>Vēstuļu veidnes atbalsta aizvietošanas komandas, tās vienkārši "
 "ierakstot vai atlasot no <i>Ievietot komandu</i> izvēlnes.</p><p>Pastāv "
-"četri pielāgotas veidnes tipi, kurus varat izmantot, lai <i>Atbildētu</i>, "
-"<i>Atbildētu visiem</i>, <i>Pārsūtītu</i> un <i>Universāla</i>, kas var tikt "
-"izmantota dažāda veida darbībām. Varat piešķirt tastatūras saīsni "
-"<i>Universālām</i> veidnēm.</p></qt>"
+"četri pielāgoto veidņu tipi: <i>Atbildēt</i>, <i>Atbildēt visiem</i>, "
+"<i>Pārsūtīt</i> un <i>Universāla</i>, ko var izmantot visu veidu darbībām. "
+"<i>Universālām</i> veidnēm tastatūras saīsni piešķirt nevar.</p></qt>"
 
 #: customtemplates.cpp:141
 #, kde-format
@@ -221,7 +221,7 @@ msgstr "Veidnes tips"
 #: settings/templateparser.kcfg:7
 #, kde-format
 msgid "Remove the signature when replying"
-msgstr "Noņemt parakstu atbildot"
+msgstr "Noņemt parakstu, atbildot"
 
 #. i18n: ectx: label, entry (SmartQuote), group (TemplateParser)
 #: settings/templateparser.kcfg:11
@@ -236,8 +236,8 @@ msgid ""
 "Reply or forward using the same visual format as the original message (plain "
 "text or HTML)"
 msgstr ""
-"Atbildēt un pārsūtīt, izmantojot vienu un to pašu vizuālo formātu, kāds ir "
-"sākotnējam ziņojumam (vienkāršs teksts vai HTML)"
+"Atbildēt vai pārsūtīt, izmantojot to pašu vizuālo formātu, kāds ir "
+"sākotnējai vēstulei (vienkāršs teksts vai HTML)"
 
 #. i18n: ectx: label, entry (TemplateNewMessage), group (TemplateParser)
 #: settings/templateparser.kcfg:20
@@ -255,13 +255,13 @@ msgstr "Vēstules veidne atbildei"
 #: settings/templateparser.kcfg:28
 #, kde-format
 msgid "Message template for reply to all"
-msgstr "Vēstules veidne, atbildot visiem"
+msgstr "Vēstules veidne atbildei visiem"
 
 #. i18n: ectx: label, entry (TemplateForward), group (TemplateParser)
 #: settings/templateparser.kcfg:32
 #, kde-format
 msgid "Message template for forward"
-msgstr "Vēstules veidnei pārsūtīšanai"
+msgstr "Vēstules veidne pārsūtīšanai"
 
 #. i18n: ectx: label, entry (QuoteString), group (TemplateParser)
 #: settings/templateparser.kcfg:36
@@ -291,7 +291,7 @@ msgstr "CC:"
 #, kde-format
 msgctxt "@item:intext"
 msgid "Attachment %1"
-msgstr "Piesaistne „%1“"
+msgstr "Pielikums %1"
 
 #: templateparserjob.cpp:1379
 #, kde-kuit-format
@@ -345,7 +345,7 @@ msgstr "„Kam“ adreses lauks"
 
 #: templatescommandmenu.cpp:51 templatescommandmenu.cpp:103
 msgid "To Field Name"
-msgstr "„Kam“ vārda lauks"
+msgstr "„Kam“ pilnā vārda lauks"
 
 #: templatescommandmenu.cpp:53 templatescommandmenu.cpp:105
 msgid "To Field First Name"
@@ -361,7 +361,7 @@ msgstr "CC adreses lauks"
 
 #: templatescommandmenu.cpp:59 templatescommandmenu.cpp:111
 msgid "CC Field Name"
-msgstr "CC vārda lauks"
+msgstr "CC pilnā vārda lauks"
 
 #: templatescommandmenu.cpp:61 templatescommandmenu.cpp:113
 msgid "CC Field First Name"
@@ -377,7 +377,7 @@ msgstr "„No“ adreses lauks"
 
 #: templatescommandmenu.cpp:67
 msgid "From Field Name"
-msgstr "„No“ vārda lauks"
+msgstr "„No“ pilnā vārda lauks"
 
 #: templatescommandmenu.cpp:69 templatescommandmenu.cpp:121
 msgid "From Field First Name"
@@ -402,7 +402,7 @@ msgstr "Citētās galvenes"
 
 #: templatescommandmenu.cpp:79
 msgid "Headers as Is"
-msgstr "Nemainīta galvene"
+msgstr "Galvenes bez izmaiņām"
 
 #: templatescommandmenu.cpp:81 templatescommandmenu.cpp:127
 msgid "Header Content"
@@ -418,7 +418,7 @@ msgstr "Atbilde kā citēts HTML teksts"
 
 #: templatescommandmenu.cpp:119
 msgid "From field Name"
-msgstr "„No“ vārda lauks"
+msgstr "„No“ pilnā vārda lauks"
 
 #: templatescommandmenu.cpp:125
 msgctxt "Template subject command."
@@ -448,7 +448,7 @@ msgstr ""
 
 #: templatescommandmenu.cpp:138
 msgid "Pipe Current Message Body and Replace with Result"
-msgstr "Apstrādāt pašreizējo vēstules pamattekstu un aizvietot ar rezultātu"
+msgstr "Apstrādāt pašreizējo vēstules pamattekstu un aizstāt ar rezultātu"
 
 #: templatescommandmenu.cpp:143
 msgctxt "Inserts user signature, also known as footer, into message"
@@ -464,7 +464,7 @@ msgctxt ""
 "All characters, up to and including the next newline, are discarded without "
 "performing any macro expansion"
 msgid "Discard to Next Line"
-msgstr "Izmest uz nākamo rindiņu"
+msgstr "Atmest līdz nākamajai rindiņai"
 
 #: templatescommandmenu.cpp:152
 msgid "Template Comment"
@@ -553,7 +553,7 @@ msgid ""
 "<p>Templates specified here are folder-specific. They override both global "
 "templates and per-identity templates.</p>"
 msgstr ""
-"<p>Te norādītās veidnes ir specifiskas mapei. Tās pārraksta gan globālās "
+"<p>Te norādītās veidnes ir specifiskas mapei. Tās pārdefinē gan globālās "
 "veidnes, gan identitātei noteiktās veidnes.</p>"
 
 #: templatesconfiguration.cpp:66
@@ -563,8 +563,8 @@ msgid ""
 "templates, but can be overridden by per-folder templates if they are "
 "specified.</p>"
 msgstr ""
-"<p>Te norādītās veidnes ir specifiskas identitātei. Tās pārraksta globālās "
-"veidnes, bet tās savukārt var pārrakstīt mapei specifiskas veidnes.</p>"
+"<p>Te norādītās veidnes ir specifiskas identitātei. Tās pārdefinē globālās "
+"veidnes, bet tās savukārt var pārdefinēt mapei specifiskas veidnes.</p>"
 
 #: templatesconfiguration.cpp:71
 #, kde-format
@@ -572,20 +572,20 @@ msgid ""
 "<p>These are global (default) templates. They can be overridden by per-"
 "identity templates or per-folder templates if they are specified.</p>"
 msgstr ""
-"<p>Šīs ir globālās (noklusējuma) veidnes. Tas var tikt pārrakstītas ar "
-"identitātes veidnēm vai mapju veidnēm.</p>"
+"<p>Šīs ir globālās (noklusējuma) veidnes. Tās var pārrakstīt identitātes vai "
+"mapju veidnes, ja tādas ir norādītas.</p>"
 
 #: templatesconfiguration.cpp:103
 #, kde-format
 msgid "Do you want to reset current template or all templates to default?"
 msgstr ""
-"Vai vēlaties atstatīt pašreizējo veidni vai visas veidnes uz noklusējumu?"
+"Vai vēlaties atiestatīt pašreizējo veidni vai visas veidnes uz noklusējumu?"
 
 #: templatesconfiguration.cpp:104
 #, kde-format
 msgctxt "@title:window"
 msgid "Reset to default"
-msgstr "Atstatīts uz noklusējumu"
+msgstr "Atiestatīt uz noklusējumu"
 
 #: templatesconfiguration.cpp:105
 #, kde-format
@@ -612,7 +612,7 @@ msgstr ""
 "pareiza. Izvēlieties vienu no minētajām komandām ar „Atbildēt ar citētu "
 "vēstuli komandu“ pēc vajadzības\n"
 "(a)Atbildēt tikai ar vienkāršu tekstu citātos\n"
-"(b)Atbildēt ar HTML tekstu citātos, ja HTML teksts eksistē"
+"(b)Atbildēt ar HTML tekstu citātos, ja HTML teksts pastāv"
 
 #: templatesinsertcommandpushbutton.cpp:21
 #, kde-format
@@ -642,7 +642,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter a name for the custom template"
-msgstr "Ierakstot pielāgotās veidnes nosaukumu"
+msgstr "Ierakstiet pielāgotās veidnes nosaukumu"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, mName)
 #: ui/customtemplates_base.ui:89
@@ -677,7 +677,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove the selected custom template"
-msgstr "Noņemiet atlasīto pielāgoto veidni"
+msgstr "Noņemt atlasīto pielāgoto veidni"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, mRemove)
 #: ui/customtemplates_base.ui:109
@@ -709,7 +709,7 @@ msgstr "Spiediet, ja vēlaties dublēt atlasīto veidni"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "List of custom templates available"
-msgstr "Sarakst ar pieejamajām pielāgotajām veidnēm"
+msgstr "Saraksts ar pieejamajām pielāgotajām veidnēm"
 
 #. i18n: ectx: property (whatsThis), widget (QTreeWidget, mList)
 #: ui/customtemplates_base.ui:137
@@ -761,8 +761,8 @@ msgid ""
 "When using this template, the default recipients are those you enter here.  "
 "This is a comma-separated list of mail addresses."
 msgstr ""
-"Izmantojot šo veidni, te ievadītie saņēmēji saņems vēstuli. Šis saraksts "
-"satur ar komatu atdalītas e-pasta adreses."
+"Izmantojot šo veidni, noklusējuma saņēmēji būs tie, kurus ievadīsiet šeit. "
+"Šis ir ar komatiem atdalīts e-pasta adrešu saraksts."
 
 #. i18n: ectx: property (toolTip), widget (TemplateParser::TemplateParserEmailAddressRequesterInterfaceWidget, mCCEdit)
 #: ui/customtemplates_base.ui:235
@@ -829,7 +829,7 @@ msgstr "Pārsūtīt"
 #, kde-format
 msgctxt "@label"
 msgid "Shortc&ut:"
-msgstr "&Saīsne"
+msgstr "&Saīsne:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: ui/customtemplates_base.ui:325
@@ -857,7 +857,7 @@ msgstr "Jauna vēstule"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create the template for new messages"
-msgstr "Izveidojiet veidni jaunajām vēstulēm"
+msgstr "Izveidot veidni jaunām vēstulēm"
 
 #. i18n: ectx: property (whatsThis), widget (TemplateParser::TemplatesTextEdit, textEdit_new)
 #: ui/templatesconfiguration_base.ui:92
@@ -869,7 +869,8 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni jaunām e-pasta vēstulēm. Vairāk informācijas "
-"par veidnes izveidi varat iegūt lodziņā nospiežot „Kā tas darbojas?“ saiti."
+"par veidnes izveidi varat iegūt, šajā lodziņā nospiežot saiti „Kā tas "
+"darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_reply)
 #: ui/templatesconfiguration_base.ui:108
@@ -895,8 +896,8 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni, lai atbildētu uz saņemtajām vēstulēm. "
-"Vairāk informācijas par veidnes izveidi varat iegūt lodziņā nospiežot „Kā "
-"tas darbojas?“ saiti."
+"Vairāk informācijas par veidnes izveidi varat iegūt, šajā lodziņā nospiežot "
+"saiti „Kā tas darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_reply_all)
 #: ui/templatesconfiguration_base.ui:165
@@ -922,22 +923,22 @@ msgid ""
 "press the \"How does this work?\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni, lai atbildētu visiem vai atbildētu "
-"vēstkopai. Vairāk informācijas par veidnes izveidi varat iegūt lodziņā "
-"nospiežot „Kā tas darbojas?“ saiti."
+"vēstkopai. Vairāk informācijas par veidnes izveidi varat iegūt, šajā lodziņā "
+"nospiežot saiti „Kā tas darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_forward)
 #: ui/templatesconfiguration_base.ui:222
 #, kde-format
 msgctxt "@title Message template"
 msgid "Forward Message"
-msgstr "Pārsūtīt ziņojumu"
+msgstr "Pārsūtīt vēstuli"
 
 #. i18n: ectx: property (toolTip), widget (TemplateParser::TemplatesTextEdit, textEdit_forward)
 #: ui/templatesconfiguration_base.ui:260
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Create the template for message forwards"
-msgstr "Izveidot ziņojumu vēstules pārsūtīšanai"
+msgstr "Izveidot veidni vēstuļu pārsūtīšanai"
 
 #. i18n: ectx: property (whatsThis), widget (TemplateParser::TemplatesTextEdit, textEdit_forward)
 #: ui/templatesconfiguration_base.ui:263
@@ -949,7 +950,8 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni vēstuļu pārsūtīšanai. Vairāk informācijas "
-"par veidnes izveidi varat iegūt lodziņā nospiežot „Kā tas darbojas?“ saiti."
+"par veidnes izveidi varat iegūt, šajā lodziņā nospiežot saiti „Kā tas "
+"darbojas?“."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: ui/templatesconfiguration_base.ui:303
@@ -963,7 +965,7 @@ msgstr "&Citēšanas indikators:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Set the Prefix for quoted message lines"
-msgstr "Iestatiet sākuma simbolu vēstulē citētajām rindām"
+msgstr "Iestatīt prefiksu citētajām vēstules rindiņām"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, lineEdit_quote)
 #: ui/templatesconfiguration_base.ui:326
