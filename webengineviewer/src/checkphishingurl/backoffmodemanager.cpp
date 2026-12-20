@@ -156,3 +156,5 @@ void BackOffModeManager::slotTimerFinished()
 {
     d->slotTimerFinished();
 }
+
+#include "moc_backoffmodemanager.cpp"

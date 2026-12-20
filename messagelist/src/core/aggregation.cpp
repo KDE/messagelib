@@ -232,3 +232,5 @@ QList<std::pair<QString, int>> Aggregation::enumerateFillViewStrategyOptions()
 {
     return {{i18n("Favor Interactivity"), FavorInteractivity}, {i18n("Favor Speed"), FavorSpeed}, {i18n("Batch Job (No Interactivity)"), BatchNoInteractivity}};
 }
+
+#include "moc_aggregation.cpp"

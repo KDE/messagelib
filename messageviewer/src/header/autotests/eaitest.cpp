@@ -52,3 +52,5 @@ void EaiTest::testAddressExtractionEncoding()
     QVERIFY(!QString::fromLatin1(addrBytes).contains(u"grå@example.com"));
     QCOMPARE(QString::fromUtf8(addrBytes), u"grå@example.com"_s);
 }
+
+#include "moc_eaitest.cpp"

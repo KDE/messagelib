@@ -247,3 +247,5 @@ QList<Akonadi::Item::Id> MessageModel::threadItemIds(const QModelIndex &index) c
     return ids;
 }
 }
+
+#include "moc_messagemodel.cpp"
