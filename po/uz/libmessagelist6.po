@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:59+0000\n"
 "PO-Revision-Date: 2006-12-17 13:32+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,234 +20,205 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: core/aggregation.cpp:175
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No grouping of messages"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: core/aggregation.cpp:176
 #, kde-format
 msgid "By Exact Date (of Thread Leaders)"
-msgstr ""
+msgstr "Aniq sana böyiça (oqim yetakçilari böyiça)"
 
 #: core/aggregation.cpp:177
 #, kde-format
 msgid "By Smart Date Ranges (of Thread Leaders)"
-msgstr ""
+msgstr "Aqlli sana oraliqlari böyiça (oqim yetakçilari böyiça)"
 
 #: core/aggregation.cpp:178 core/sortorder.cpp:74
-#, fuzzy, kde-format
-#| msgid "Sender/Receiver"
+#, kde-format
 msgid "By Smart Sender/Receiver"
-msgstr "Joʻnatuvchi/Qabul qiluvchi"
+msgstr "Aqlli yuboruvçi/qabul qiluvçi böyiça"
 
 #: core/aggregation.cpp:179 core/sortorder.cpp:72
-#, fuzzy, kde-format
-#| msgid "Sender"
+#, kde-format
 msgid "By Sender"
-msgstr "Joʻnatuvchi"
+msgstr "Yuboruvçi böyiça"
 
 #: core/aggregation.cpp:180 core/sortorder.cpp:73
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgid "By Receiver"
-msgstr "Qabul qiluvchi"
+msgstr "Qabul qiluvçi böyiça"
 
 #: core/aggregation.cpp:189
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Never Expand Groups"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruhlarni heç qaçon yoymaslik"
 
 #: core/aggregation.cpp:191
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Expand Recent Groups"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Yaqinda bölgan guruhlarni yoyiş"
 
 #: core/aggregation.cpp:193
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Always Expand Groups"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruhlarni doim yoyiş"
 
 #: core/aggregation.cpp:199
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "No threading of messages"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: core/aggregation.cpp:200
 #, kde-format
 msgid "Perfect Only"
-msgstr ""
+msgstr "Faqat aniq moslik"
 
 #: core/aggregation.cpp:201
 #, kde-format
 msgid "Perfect and by References"
-msgstr ""
+msgstr "Aniq moslik va havolalar böyiça"
 
 #: core/aggregation.cpp:202
 #, kde-format
 msgid "Perfect, by References and by Subject"
-msgstr ""
+msgstr "Aniq moslik, havolalar va mavzu böyiça"
 
 #: core/aggregation.cpp:211
-#, fuzzy, kde-format
+#, kde-format
 msgid "Topmost Message"
-msgstr "Xatlarni oʻchirish"
+msgstr "Eng yuqori xabar"
 
 #: core/aggregation.cpp:215
-#, fuzzy, kde-format
+#, kde-format
 msgid "Most Recent Message"
-msgstr "Xabarlarni oʻchirish"
+msgstr "Eng sönggi xabar"
 
 #: core/aggregation.cpp:225
 #, kde-format
 msgid "Never Expand Threads"
-msgstr ""
+msgstr "Oqimlarni heç qaçon yoymaslik"
 
 #: core/aggregation.cpp:226
-#, fuzzy, kde-format
-#| msgid "Message List - Unread Messages"
+#, kde-format
 msgid "Expand Threads With Unread Messages"
-msgstr "Xabarlar roʻyxati - Oʻqilmagan xabarlar"
+msgstr "Öqilmagan xabarlari bor oqimlarni yoyiş"
 
 #: core/aggregation.cpp:227
-#, fuzzy, kde-format
-#| msgid "Message List - Unread Messages"
+#, kde-format
 msgid "Expand Threads With Unread or Important Messages"
-msgstr "Xabarlar roʻyxati - Oʻqilmagan xabarlar"
+msgstr "Öqilmagan yoki muhim xabarlari bor oqimlarni yoyiş"
 
 #: core/aggregation.cpp:228
 #, kde-format
 msgid "Always Expand Threads"
-msgstr ""
+msgstr "Oqimlarni doim yoyiş"
 
 #: core/aggregation.cpp:233
 #, kde-format
 msgid "Favor Interactivity"
-msgstr ""
+msgstr "Interaktivlikni afzal köriş"
 
 #: core/aggregation.cpp:233
 #, kde-format
 msgid "Favor Speed"
-msgstr ""
+msgstr "Tezlikni afzal köriş"
 
 #: core/aggregation.cpp:233
 #, kde-format
 msgid "Batch Job (No Interactivity)"
-msgstr ""
+msgstr "Ommaviy vazifa (interaktivliksiz)"
 
 #: core/item.cpp:253 core/messageitem.cpp:490
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Read"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Read"
-msgstr "Oʻqilgan"
+msgstr "Öqilgan"
 
 #: core/item.cpp:255 core/messageitem.cpp:490
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Unread"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan"
 
 #: core/item.cpp:259
-#, fuzzy, kde-format
-#| msgid "Has Attachment"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Has Attachment"
-msgstr "Ilovali"
+msgstr "Biriktirmaga ega"
 
 #: core/item.cpp:263
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Status of an item"
 msgid "Action Item"
-msgstr "Muhim xabar"
+msgstr "Harakat bandi"
 
 #: core/item.cpp:267 core/messageitem.cpp:488
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Replied"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Replied"
 msgstr "Javob berilgan"
 
 #: core/item.cpp:271
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Forwarded"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Forwarded"
-msgstr "Uzatilgan"
+msgstr "Yönaltirilgan"
 
 #: core/item.cpp:275
-#, fuzzy, kde-format
-#| msgid "Sent"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Sent"
-msgstr "Joʻnatilgan"
+msgstr "Yuborilgan"
 
 #: core/item.cpp:279
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Important"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Important"
 msgstr "Muhim"
 
 #: core/item.cpp:283
-#, fuzzy, kde-format
-#| msgid "Spam"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Spam"
-msgstr "Spem"
+msgstr "Spam"
 
 #: core/item.cpp:287
-#, fuzzy, kde-format
-#| msgid "Ham"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Ham"
-msgstr "Xem"
+msgstr "Spam emas"
 
 #: core/item.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Watched"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Watched"
-msgstr "Nazoratda"
+msgstr "Kuzatilayotgan"
 
 #: core/item.cpp:295
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Ignored"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Ignored"
-msgstr "Eʼtibor berilmagan"
+msgstr "Eʼtiborsiz qoldirilgan"
 
 #: core/item.cpp:298
-#, fuzzy, kde-format
-#| msgid "Queued"
+#, kde-format
 msgctxt "Status of an item"
 msgid "Queued"
 msgstr "Navbatda"
 
 #: core/manager.cpp:35 core/model.cpp:335
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Unknown date"
 msgid "Unknown"
-msgstr "&Uzatish"
+msgstr "Nomaʼlum"
 
 #: core/manager.cpp:204
 #, kde-format
 msgid "Current Activity, Threaded"
-msgstr ""
+msgstr "Joriy faollik, oqimli"
 
 #: core/manager.cpp:205
 #, kde-format
@@ -255,11 +227,14 @@ msgid ""
 "example, in \"Today\" you will find all the messages arrived today and all "
 "the threads that have been active today."
 msgstr ""
+"Uşbu köriniş aqlli sana oraliqlari guruhlaridan foydalanadi. Xabarlar "
+"oqimlarga birlaştirilgan. Masalan, «Bugun» bölimida bugun kelgan barça "
+"xabarlarni va bugun faol bölgan barça oqimlarni topasiz."
 
 #: core/manager.cpp:217
 #, kde-format
 msgid "Current Activity, Flat"
-msgstr ""
+msgstr "Joriy faollik, tekis"
 
 #: core/manager.cpp:218
 #, kde-format
@@ -267,11 +242,14 @@ msgid ""
 "This view uses smart date range groups. Messages are not threaded. So for "
 "example, in \"Today\" you will simply find all the messages arrived today."
 msgstr ""
+"Uşbu köriniş aqlli sana oraliqlari guruhlaridan foydalanadi. Xabarlar "
+"oqimlarga birlaştirilmagan. Masalan, «Bugun» bölimida şunçaki bugun kelgan "
+"barça xabarlarni topasiz."
 
 #: core/manager.cpp:229
 #, kde-format
 msgid "Activity by Date, Threaded"
-msgstr ""
+msgstr "Sana böyiça faollik, oqimli"
 
 #: core/manager.cpp:230
 #, kde-format
@@ -280,11 +258,14 @@ msgid ""
 "\"Today\" you will find all the messages arrived today and all the threads "
 "that have been active today."
 msgstr ""
+"Uşbu köriniş kunlik guruhlardan foydalanadi. Xabarlar oqimlarga "
+"birlaştirilgan. Masalan, «Bugun» bölimida bugun kelgan barça xabarlarni va "
+"bugun faol bölgan barça oqimlarni topasiz."
 
 #: core/manager.cpp:242
 #, kde-format
 msgid "Activity by Date, Flat"
-msgstr ""
+msgstr "Sana böyiça faollik, tekis"
 
 #: core/manager.cpp:243
 #, kde-format
@@ -292,22 +273,27 @@ msgid ""
 "This view uses day-by-day groups. Messages are not threaded. So for example, "
 "in \"Today\" you will simply find all the messages arrived today."
 msgstr ""
+"Uşbu köriniş kunlik guruhlardan foydalanadi. Xabarlar oqimlarga "
+"birlaştirilmagan. Masalan, «Bugun» bölimida şunçaki bugun kelgan barça "
+"xabarlarni topasiz."
 
 #: core/manager.cpp:254
 #, kde-format
 msgid "Standard Mailing List"
-msgstr ""
+msgstr "Standart tarqatma röyxati"
 
 #: core/manager.cpp:255
 #, kde-format
 msgid ""
 "This is a plain and old mailing list view: no groups and heavy threading."
 msgstr ""
+"Bu oddiy va anʼanaviy tarqatma röyxati körinişi: guruhlarsiz va çuqur "
+"oqimlar bilan."
 
 #: core/manager.cpp:264
 #, kde-format
 msgid "Flat Date View"
-msgstr ""
+msgstr "Tekis sana körinişi"
 
 #: core/manager.cpp:265
 #, kde-format
@@ -315,12 +301,12 @@ msgid ""
 "This is a plain and old list of messages sorted by date: no groups and no "
 "threading."
 msgstr ""
+"Bu sana böyiça saralangan oddiy xabarlar röyxati: guruhlarsiz va oqimlarsiz."
 
 #: core/manager.cpp:276
-#, fuzzy, kde-format
-#| msgid "Sender/Receiver"
+#, kde-format
 msgid "Senders/Receivers, Flat"
-msgstr "Joʻnatuvchi/Qabul qiluvchi"
+msgstr "Yuboruvçilar/Qabul qiluvçilar, tekis"
 
 #: core/manager.cpp:277
 #, kde-format
@@ -328,12 +314,13 @@ msgid ""
 "This view groups the messages by senders or receivers (depending on the "
 "folder type). Messages are not threaded."
 msgstr ""
+"Uşbu köriniş xabarlarni yuboruvçilar yoki qabul qiluvçilar böyiça (jild "
+"turiga qarab) guruhlaydi. Xabarlar oqimlarga birlaştirilmagan."
 
 #: core/manager.cpp:288
-#, fuzzy, kde-format
-#| msgid "&Trash folder:"
+#, kde-format
 msgid "Thread Starters"
-msgstr "&Chiqindilar qutisi:"
+msgstr "Oqim boşlovçilari"
 
 #: core/manager.cpp:289
 #, kde-format
@@ -341,97 +328,86 @@ msgid ""
 "This view groups the messages in threads and then groups the threads by the "
 "starting user."
 msgstr ""
+"Uşbu köriniş xabarlarni oqimlarga birlaştiradi va söng oqimlarni boşlagan "
+"foydalanuvçi böyiça guruhlaydi."
 
 #: core/manager.cpp:566
 #, kde-format
 msgctxt "Default theme name"
 msgid "Classic"
-msgstr ""
+msgstr "Klassik"
 
 #: core/manager.cpp:566
 #, kde-format
 msgid "A simple, backward compatible, single row theme"
-msgstr ""
+msgstr "Oddiy, orqaga mos, bir qatorli mavzu"
 
 #: core/manager.cpp:570
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@title:column Subject of messages"
 msgid "Subject"
 msgstr "Mavzu"
 
 #: core/manager.cpp:603 core/theme.cpp:115
-#, fuzzy, kde-format
-#| msgid "Sender/Receiver"
+#, kde-format
 msgid "Sender/Receiver"
-msgstr "Joʻnatuvchi/Qabul qiluvchi"
+msgstr "Yuboruvçi/Qabul qiluvçi"
 
 #: core/manager.cpp:610
-#, fuzzy, kde-format
-#| msgid "Sender"
+#, kde-format
 msgctxt "Sender of a message"
 msgid "Sender"
-msgstr "Joʻnatuvchi"
+msgstr "Yuboruvçi"
 
 #: core/manager.cpp:612
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgctxt "Receiver of a message"
 msgid "Receiver"
-msgstr "Qabul qiluvchi"
+msgstr "Qabul qiluvçi"
 
 #: core/manager.cpp:618
-#, fuzzy, kde-format
-#| msgid "Date"
+#, kde-format
 msgctxt "Date of a message"
 msgid "Date"
 msgstr "Sana"
 
 #: core/manager.cpp:620
-#, fuzzy, kde-format
+#, kde-format
 msgid "Most Recent Date"
-msgstr "Xabarlarni oʻchirish"
+msgstr "Eng sönggi sana"
 
 #: core/manager.cpp:626
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "Size of a message"
 msgid "Size"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: core/manager.cpp:628
-#, fuzzy, kde-format
-#| msgid "Attachment"
+#, kde-format
 msgctxt "Attachment indication"
 msgid "Attachment"
 msgstr "Ilova"
 
 #: core/manager.cpp:634
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "Read/Unread"
-msgstr "Oʻqilmagan"
+msgstr "Öqilgan/Öqilmagan"
 
 #: core/manager.cpp:639
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Replied"
+#, kde-format
 msgid "Replied"
 msgstr "Javob berilgan"
 
 #: core/manager.cpp:641
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Important"
+#, kde-format
 msgctxt "Message importance indication"
 msgid "Important"
 msgstr "Muhim"
 
 #: core/manager.cpp:647
-#, fuzzy, kde-format
+#, kde-format
 msgid "Action Item"
-msgstr "Muhim xabar"
+msgstr "Harakat bandi"
 
 #: core/manager.cpp:652
 #, kde-format
@@ -446,7 +422,7 @@ msgstr "Nazoratda/Eʼtibor berilmagan"
 #: core/manager.cpp:659
 #, kde-format
 msgid "Encryption"
-msgstr "Kodlash"
+msgstr "Kodlaş"
 
 #: core/manager.cpp:660
 #, kde-format
@@ -454,38 +430,35 @@ msgid "Signature"
 msgstr "Imzo"
 
 #: core/manager.cpp:661
-#, fuzzy, kde-format
-#| msgid "Save List"
+#, kde-format
 msgid "Tag List"
-msgstr "Roʻyxatni saqlash"
+msgstr "Teglar röyxati"
 
 #: core/manager.cpp:669
-#, fuzzy, kde-format
-#| msgctxt "View->attachments->"
-#| msgid "&Smart"
+#, kde-format
 msgid "Smart"
-msgstr "&Ixcham"
+msgstr "Ixçam"
 
 #: core/manager.cpp:669
 #, kde-format
 msgid "A smart multiline and multi item theme"
-msgstr ""
+msgstr "Aqlli köp qatorli va köp elementli mavzu"
 
 #: core/manager.cpp:673
-#, fuzzy, kde-format
-#| msgid "&Message"
+#, kde-format
 msgid "Message"
-msgstr "&Xabar"
+msgstr "Xabar"
 
 #: core/manager.cpp:754
 #, kde-format
 msgid "Smart with Clickable Status"
-msgstr ""
+msgstr "Bosiladigan holatga ega aqlli mavzu"
 
 #: core/manager.cpp:755
 #, kde-format
 msgid "A smart multiline and multi item theme with a clickable status column"
 msgstr ""
+"Bosiladigan holat ustuniga ega aqlli köp qatorli va köp elementli mavzu"
 
 #: core/manager.cpp:759 core/view.cpp:2398 core/view.cpp:2402
 #, kde-format
@@ -493,98 +466,95 @@ msgid "Status"
 msgstr "Holati"
 
 #: core/model.cpp:333
-#, fuzzy, kde-format
-#| msgid "Todo"
+#, kde-format
 msgid "Today"
-msgstr "Vazifa"
+msgstr "Bugun"
 
 #: core/model.cpp:334
 #, kde-format
 msgid "Yesterday"
-msgstr ""
+msgstr "Keça"
 
 #: core/model.cpp:336
-#, fuzzy, kde-format
-#| msgid "Last Search"
+#, kde-format
 msgid "Last Week"
-msgstr "Oxirgi qidiruv"
+msgstr "Ötgan hafta"
 
 #: core/model.cpp:337
 #, kde-format
 msgid "Two Weeks Ago"
-msgstr ""
+msgstr "Ikki hafta avval"
 
 #: core/model.cpp:338
 #, kde-format
 msgid "Three Weeks Ago"
-msgstr ""
+msgstr "Uç hafta avval"
 
 #: core/model.cpp:339
 #, kde-format
 msgid "Four Weeks Ago"
-msgstr ""
+msgstr "Tört hafta oldin"
 
 #: core/model.cpp:340
 #, kde-format
 msgid "Five Weeks Ago"
-msgstr ""
+msgstr "Beş hafta oldin"
 
 #: core/model.cpp:557 utils/themeeditor.cpp:188
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgid "Receiver"
-msgstr "Qabul qiluvchi"
+msgstr "Qabul qiluvçi"
 
 #: core/model.cpp:559 utils/themeeditor.cpp:187
 #, kde-format
 msgid "Sender"
-msgstr "Joʻnatuvchi"
+msgstr "Jönatuvçi"
 
 #: core/model.cpp:1380
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgctxt "Message Aggregation Group Header: Month name and Year number"
 msgid "%1 %2"
-msgstr "Xat"
+msgstr "%1 %2"
 
 #: core/model.cpp:3798
-#, fuzzy, kde-format
+#, kde-format
 msgid "Processed 1 Message of %2"
 msgid_plural "Processed %1 Messages of %2"
-msgstr[0] "Xabarning asl nusxasi:"
+msgstr[0] "%2 dan 1 ta xabar qayta işlandi"
+msgstr[1] "%2 dan %1 ta xabar qayta işlandi"
 
 #: core/model.cpp:3804 core/model.cpp:3810
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threaded 1 Message of %2"
 msgid_plural "Threaded %1 Messages of %2"
-msgstr[0] "Xabarning asl nusxasi:"
+msgstr[0] "%2 dan 1 ta xabar zanjirga birlaştirildi"
+msgstr[1] "%2 dan %1 ta xabar zanjirga birlaştirildi"
 
 #: core/model.cpp:3816
-#, fuzzy, kde-format
-#| msgid "&Reading"
+#, kde-format
 msgid "Grouped 1 Thread of %2"
 msgid_plural "Grouped %1 Threads of %2"
-msgstr[0] "Oʻq&ish"
+msgstr[0] "%2 dan 1 ta zanjir guruhlandi"
+msgstr[1] "%2 dan %1 ta zanjir guruhlandi"
 
 #: core/model.cpp:3822
-#, fuzzy, kde-format
-#| msgid "&Reading"
+#, kde-format
 msgid "Updated 1 Group of %2"
 msgid_plural "Updated %1 Groups of %2"
-msgstr[0] "Oʻq&ish"
+msgstr[0] "%2 dan 1 ta guruh yangilandi"
+msgstr[1] "%2 dan %1 ta guruh yangilandi"
 
 #: core/model.cpp:3914
-#, fuzzy, kde-format
-#| msgid "Ready."
+#, kde-format
 msgctxt "@info:status Finished view fill"
 msgid "Ready"
-msgstr "Tayyor."
+msgstr "Tayyor"
 
 #. i18n: ectx: label, entry (MessageToolTipEnabled), group (MessageListView)
 #: core/settings.kcfg:7
 #, kde-format
 msgid "Display tooltips for messages and group headers"
-msgstr ""
+msgstr "Xabarlar va guruh sarlavhalari uçun maslahatlarni körsatiş"
 
 #. i18n: ectx: whatsthis, entry (MessageToolTipEnabled), group (MessageListView)
 #: core/settings.kcfg:8
@@ -593,358 +563,319 @@ msgid ""
 "Enable this option to display tooltips when hovering over an item in the "
 "message list."
 msgstr ""
+"Xabarlar röyxatidagi element ustiga keltirilganda maslahatlarni körsatiş "
+"uçun uşbu parametrni yoqing."
 
 #: core/sortorder.cpp:67 core/sortorder.cpp:111
-#, fuzzy, kde-format
+#, kde-format
 msgid "None (Storage Order)"
-msgstr "Kodlashni oʻzgartirish"
+msgstr "Yöq (saqlaş tartibi)"
 
 #: core/sortorder.cpp:68
 #, kde-format
 msgid "By Date/Time"
-msgstr ""
+msgstr "Sana/vaqt böyiça"
 
 #: core/sortorder.cpp:70
 #, kde-format
 msgid "By Date/Time of Most Recent in Subtree"
-msgstr ""
+msgstr "Quyi daraxtdagi eng sönggi sana/vaqt böyiça"
 
 #: core/sortorder.cpp:75
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgid "By Subject"
-msgstr "Mavzu"
+msgstr "Mavzu böyiça"
 
 #: core/sortorder.cpp:76
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgid "By Size"
-msgstr "Hajmi"
+msgstr "Ölçam böyiça"
 
 #: core/sortorder.cpp:77
-#, fuzzy, kde-format
+#, kde-format
 msgid "By Action Item Status"
-msgstr "Muhim xabar"
+msgstr "Harakat bandi holati böyiça"
 
 #: core/sortorder.cpp:78
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "By Unread Status"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan holati böyiça"
 
 #: core/sortorder.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "By Important Status"
-msgstr "Oʻqilmagan"
+msgstr "Muhimlik holati böyiça"
 
 #: core/sortorder.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "By Attachment Status"
-msgstr "Oʻqilmagan"
+msgstr "Ilova holati böyiça"
 
 #: core/sortorder.cpp:92 core/sortorder.cpp:134
-#, fuzzy, kde-format
-#| msgid "Select Recipient"
+#, kde-format
 msgid "Least Recent on Top"
-msgstr "Qabul qiluvchini tanlash"
+msgstr "Eng eskisi yuqorida"
 
 #: core/sortorder.cpp:93 core/sortorder.cpp:135
-#, fuzzy, kde-format
+#, kde-format
 msgid "Most Recent on Top"
-msgstr "Xabarlarni oʻchirish"
+msgstr "Eng yangisi yuqorida"
 
 #: core/sortorder.cpp:97
-#, fuzzy, kde-format
-#| msgid "&Sending"
+#, kde-format
 msgctxt "Sort order for messages"
 msgid "Ascending"
-msgstr "&Joʻnatish"
+msgstr "Ösiş tartibida"
 
 #: core/sortorder.cpp:98
-#, fuzzy, kde-format
-#| msgid "&Sending"
+#, kde-format
 msgctxt "Sort order for messages"
 msgid "Descending"
-msgstr "&Joʻnatish"
+msgstr "Kamayiş tartibida"
 
 #: core/sortorder.cpp:109
 #, kde-format
 msgid "by Date/Time"
-msgstr ""
+msgstr "sana/vaqt böyiça"
 
 #: core/sortorder.cpp:112
-#, fuzzy, kde-format
+#, kde-format
 msgid "by Date/Time of Most Recent Message in Group"
-msgstr "Xabarlarni oʻchirish"
+msgstr "guruhdagi eng sönggi xabar sana/vaqti böyiça"
 
 #: core/sortorder.cpp:116
-#, fuzzy, kde-format
-#| msgid "Sender/Receiver"
+#, kde-format
 msgid "by Sender/Receiver"
-msgstr "Joʻnatuvchi/Qabul qiluvchi"
+msgstr "yuboruvçi/qabul qiluvçi böyiça"
 
 #: core/sortorder.cpp:118
-#, fuzzy, kde-format
-#| msgid "Sender"
+#, kde-format
 msgid "by Sender"
-msgstr "Joʻnatuvchi"
+msgstr "yuboruvçi böyiça"
 
 #: core/sortorder.cpp:120
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgid "by Receiver"
-msgstr "Qabul qiluvchi"
+msgstr "qabul qiluvçi böyiça"
 
 #: core/sortorder.cpp:138
-#, fuzzy, kde-format
-#| msgid "&Sending"
+#, kde-format
 msgctxt "Sort order for mail groups"
 msgid "Ascending"
-msgstr "&Joʻnatish"
+msgstr "Ösiş tartibida"
 
 #: core/sortorder.cpp:139
-#, fuzzy, kde-format
-#| msgid "&Sending"
+#, kde-format
 msgctxt "Sort order for mail groups"
 msgid "Descending"
-msgstr "&Joʻnatish"
+msgstr "Kamayiş tartibida"
 
 #: core/theme.cpp:109
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "Description of Type Subject"
 msgid "Subject"
 msgstr "Mavzu"
 
 #: core/theme.cpp:112
-#, fuzzy, kde-format
-#| msgid "Date"
+#, kde-format
 msgctxt "Description of Type Date"
 msgid "Date"
 msgstr "Sana"
 
 #: core/theme.cpp:118
-#, fuzzy, kde-format
-#| msgid "Sender"
+#, kde-format
 msgctxt "Description of Type Sender"
 msgid "Sender"
-msgstr "Joʻnatuvchi"
+msgstr "Yuboruvçi"
 
 #: core/theme.cpp:121
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgctxt "Description of Type Receiver"
 msgid "Receiver"
-msgstr "Qabul qiluvchi"
+msgstr "Qabul qiluvçi"
 
 #: core/theme.cpp:124
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "Description of Type Size"
 msgid "Size"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: core/theme.cpp:127
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "Unread/Read Icon"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan/Öqilgan nişonçasi"
 
 #: core/theme.cpp:130
-#, fuzzy, kde-format
-#| msgid "Attachment"
+#, kde-format
 msgid "Attachment Icon"
-msgstr "Ilova"
+msgstr "Ilova nişonçasi"
 
 #: core/theme.cpp:133
 #, kde-format
 msgid "Replied/Forwarded Icon"
-msgstr ""
+msgstr "Javob berilgan/Yönaltirilgan nişonçasi"
 
 #: core/theme.cpp:136
 #, kde-format
 msgid "Combined New/Unread/Read/Replied/Forwarded Icon"
 msgstr ""
+"Birlaştirilgan Yangi/Öqilmagan/Öqilgan/Javob berilgan/Yönaltirilgan nişonçasi"
 
 #: core/theme.cpp:139
-#, fuzzy, kde-format
+#, kde-format
 msgid "Action Item Icon"
-msgstr "Muhim xabar"
+msgstr "Harakat bandi nişonçasi"
 
 #: core/theme.cpp:142
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Important"
+#, kde-format
 msgid "Important Icon"
-msgstr "Muhim"
+msgstr "Muhim nişonçasi"
 
 #: core/theme.cpp:145
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Group Header Label"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruh sarlavhasi yorliği"
 
 #: core/theme.cpp:148
-#, fuzzy, kde-format
-#| msgid "Spam/Ham"
+#, kde-format
 msgid "Spam/Ham Icon"
-msgstr "Spem/Xem"
+msgstr "Spam/Spam emas nişonçasi"
 
 #: core/theme.cpp:151
-#, fuzzy, kde-format
-#| msgid "Watched/Ignored"
+#, kde-format
 msgid "Watched/Ignored Icon"
-msgstr "Nazoratda/Eʼtibor berilmagan"
+msgstr "Kuzatilayotgan/Eʼtiborsiz nişonçasi"
 
 #: core/theme.cpp:154
 #, kde-format
 msgid "Group Header Expand/Collapse Icon"
-msgstr ""
+msgstr "Guruh sarlavhasini yoyiş/yiğiş nişonçasi"
 
 #: core/theme.cpp:157
-#, fuzzy, kde-format
-#| msgid "Encryption"
+#, kde-format
 msgid "Encryption State Icon"
-msgstr "Kodlash"
+msgstr "Şifrlanganlik holati nişonçasi"
 
 #: core/theme.cpp:160
-#, fuzzy, kde-format
-#| msgid "Signature"
+#, kde-format
 msgid "Signature State Icon"
-msgstr "Imzo"
+msgstr "Imzo holati nişonçasi"
 
 #: core/theme.cpp:163
 #, kde-format
 msgid "Vertical Separation Line"
-msgstr ""
+msgstr "Vertikal ajratiş çiziği"
 
 #: core/theme.cpp:166
 #, kde-format
 msgid "Horizontal Spacer"
-msgstr ""
+msgstr "Gorizontal böşliq"
 
 #: core/theme.cpp:169
-#, fuzzy, kde-format
-#| msgid "Date"
+#, kde-format
 msgid "Max Date"
-msgstr "Sana"
+msgstr "Maksimal sana"
 
 #: core/theme.cpp:172
-#, fuzzy, kde-format
-#| msgid "&Message"
+#, kde-format
 msgid "Message Tags"
-msgstr "&Xabar"
+msgstr "Xabar teglari"
 
 #: core/theme.cpp:175
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgid "Invitation Icon"
-msgstr "Qoʻshimcha parametrlar"
+msgstr "Taklifnoma nişonçasi"
 
 #: core/theme.cpp:177
-#, fuzzy, kde-format
-#| msgid "Folder"
+#, kde-format
 msgctxt "Description of Type Folder"
 msgid "Folder"
 msgstr "Jild"
 
 #: core/theme.cpp:179
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Description for an Unknown Type"
 msgid "Unknown"
-msgstr "&Uzatish"
+msgstr "Nomaʼlum"
 
 #: core/theme.cpp:838
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgid "Unread"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan"
 
 #: core/theme.cpp:1032
-#, fuzzy, kde-format
-#| msgid "Receiver"
+#, kde-format
 msgid "Never Show"
-msgstr "Qabul qiluvchi"
+msgstr "Heç qaçon körsatmaslik"
 
 #: core/theme.cpp:1032
-#, fuzzy, kde-format
-#| msgid "Always"
+#, kde-format
 msgid "Always Show"
-msgstr "Hamisha"
+msgstr "Doim körsatiş"
 
 #: core/theme.cpp:1037
 #, kde-format
 msgid "Plain Rectangles"
-msgstr ""
+msgstr "Oddiy törtburçaklar"
 
 #: core/theme.cpp:1038
 #, kde-format
 msgid "Plain Joined Rectangle"
-msgstr ""
+msgstr "Oddiy birlaştirilgan törtburçak"
 
 #: core/theme.cpp:1039
 #, kde-format
 msgid "Rounded Rectangles"
-msgstr ""
+msgstr "Yumaloqlangan törtburçaklar"
 
 #: core/theme.cpp:1040
 #, kde-format
 msgid "Rounded Joined Rectangle"
-msgstr ""
+msgstr "Yumaloqlangan birlaştirilgan törtburçak"
 
 #: core/theme.cpp:1041
 #, kde-format
 msgid "Gradient Rectangles"
-msgstr ""
+msgstr "Gradiyentli törtburçaklar"
 
 #: core/theme.cpp:1042
 #, kde-format
 msgid "Gradient Joined Rectangle"
-msgstr ""
+msgstr "Gradiyentli birlaştirilgan törtburçak"
 
 #: core/theme.cpp:1043
 #, kde-format
 msgid "Styled Rectangles"
-msgstr ""
+msgstr "Uslubli törtburçaklar"
 
 #: core/theme.cpp:1044
 #, kde-format
 msgid "Styled Joined Rectangles"
-msgstr ""
+msgstr "Uslubli birlaştirilgan törtburçaklar"
 
 #: core/view.cpp:894
 #, kde-format
 msgid "Adjust Column Sizes"
-msgstr ""
+msgstr "Ustun ölçamlarini moslaş"
 
 #: core/view.cpp:898
-#, fuzzy, kde-format
-#| msgid "Show alway&s"
+#, kde-format
 msgid "Show Default Columns"
-msgstr "Har &doim koʻrsatish"
+msgstr "Standart ustunlarni körsatiş"
 
 #: core/view.cpp:903
-#, fuzzy, kde-format
+#, kde-format
 msgid "Display Tooltips"
-msgstr "K&imga"
+msgstr "Maslahatlarni körsatiş"
 
 #: core/view.cpp:2379 core/view.cpp:2383
 #: core/widgets/searchmessagebybuttons.cpp:74
-#, fuzzy, kde-format
-#| msgid "&From"
+#, kde-format
 msgid "From"
-msgstr "&Kimdan"
+msgstr "Kimdan"
 
 #: core/view.cpp:2380 core/view.cpp:2384
-#, fuzzy, kde-format
-#| msgid "To"
+#, kde-format
 msgctxt "Receiver of the email"
 msgid "To"
 msgstr "Kimga"
@@ -965,281 +896,260 @@ msgid "Folder"
 msgstr "Jild"
 
 #: core/view.cpp:2410 core/view.cpp:2412
-#, fuzzy, kde-format
+#, kde-format
 msgid "Preview"
-msgstr "&Oldingi xabar"
+msgstr "Oldindan köriş"
 
 #: core/view.cpp:2429
-#, fuzzy, kde-format
-#| msgid "<b>Bad</b> signature"
+#, kde-format
 msgid "<b>%1</b> reply"
 msgid_plural "<b>%1</b> replies"
-msgstr[0] "<b>Xato</b> imzo"
+msgstr[0] "<b>%1</b> ta javob"
+msgstr[1] "<b>%1</b> ta javob"
 
 #: core/view.cpp:2432
 #, kde-format
 msgid "<b>%1</b> message in subtree (<b>%2</b> unread)"
 msgid_plural "<b>%1</b> messages in subtree (<b>%2</b> unread)"
-msgstr[0] ""
+msgstr[0] "Quyi daraxtda <b>%1</b> ta xabar (<b>%2</b> ta öqilmagan)"
+msgstr[1] "Quyi daraxtda <b>%1</b> ta xabar (<b>%2</b> ta öqilmagan)"
 
 #: core/view.cpp:2467
-#, fuzzy, kde-format
+#, kde-format
 msgctxt ""
 "@info:tooltip Formats to something like 'Threads started on 2008-12-21'"
 msgid "Threads started on %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "%1 da boşlangan oqimlar"
 
 #: core/view.cpp:2469
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip Formats to something like 'Threads started Yesterday'"
 msgid "Threads started %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "%1 boşlangan oqimlar"
 
 #: core/view.cpp:2473
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threads with messages dated %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "%1 sanali xabarlari bor oqimlar"
 
 #: core/view.cpp:2482
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgctxt "@info:tooltip Formats to something like 'Messages sent on 2008-12-21'"
 msgid "Messages sent on %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 da yuborilgan xabarlar"
 
 #: core/view.cpp:2485
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgctxt ""
 "@info:tooltip Formats to something like 'Messages received on 2008-12-21'"
 msgid "Messages received on %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 da qabul qilingan xabarlar"
 
 #: core/view.cpp:2489
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip Formats to something like 'Messages sent Yesterday'"
 msgid "Messages sent %1"
-msgstr "Xabarlar roʻyxati"
+msgstr "%1 yuborilgan xabarlar"
 
 #: core/view.cpp:2491
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgctxt "@info:tooltip Formats to something like 'Messages received Yesterday'"
 msgid "Messages received %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 qabul qilingan xabarlar"
 
 #: core/view.cpp:2500
-#, fuzzy, kde-format
-#| msgid "Message was signed with key %1."
+#, kde-format
 msgid "Threads started within %1"
-msgstr "Xabar %1 kaliti bilan imzolangan."
+msgstr "%1 içida boşlangan oqimlar"
 
 #: core/view.cpp:2503
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threads containing messages with dates within %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "%1 içidagi sanalarga ega xabarlari bor oqimlar"
 
 #: core/view.cpp:2511
-#, fuzzy, kde-format
-#| msgid "Message was signed with key %1."
+#, kde-format
 msgid "Messages sent within %1"
-msgstr "Xabar %1 kaliti bilan imzolangan."
+msgstr "%1 içida yuborilgan xabarlar"
 
 #: core/view.cpp:2513
-#, fuzzy, kde-format
-#| msgid "Message was signed with key %1."
+#, kde-format
 msgid "Messages received within %1"
-msgstr "Xabar %1 kaliti bilan imzolangan."
+msgstr "%1 içida qabul qilingan xabarlar"
 
 #: core/view.cpp:2522
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threads started by %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "%1 tomonidan boşlangan oqimlar"
 
 #: core/view.cpp:2525
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threads with most recent message by %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "Eng sönggi xabari %1 dan bölgan oqimlar"
 
 #: core/view.cpp:2534 core/view.cpp:2558
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgid "Messages sent to %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 ga yuborilgan xabarlar"
 
 #: core/view.cpp:2536
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgid "Messages sent by %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 tomonidan yuborilgan xabarlar"
 
 #: core/view.cpp:2539
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgid "Messages received from %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 dan qabul qilingan xabarlar"
 
 #: core/view.cpp:2547
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgid "Threads directed to %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 ga yönaltirilgan oqimlar"
 
 #: core/view.cpp:2550
-#, fuzzy, kde-format
+#, kde-format
 msgid "Threads with most recent message directed to %1"
-msgstr "Xabarning asl nusxasi:"
+msgstr "Eng sönggi xabari %1 ga yönaltirilgan oqimlar"
 
 #: core/view.cpp:2560
-#, fuzzy, kde-format
-#| msgid "Message was signed by %1."
+#, kde-format
 msgid "Messages received by %1"
-msgstr "Xabar %1 tomonidan imzolangan."
+msgstr "%1 tomonidan qabul qilingan xabarlar"
 
 #: core/view.cpp:2585
-#, fuzzy, kde-format
-#| msgid "<b>Bad</b> signature"
+#, kde-format
 msgid "<b>%1</b> thread"
 msgid_plural "<b>%1</b> threads"
-msgstr[0] "<b>Xato</b> imzo"
+msgstr[0] "<b>%1</b> ta zanjir"
+msgstr[1] "<b>%1</b> ta zanjir"
 
 #: core/view.cpp:2590
 #, kde-format
 msgid "<b>%1</b> message (<b>%2</b> unread)"
 msgid_plural "<b>%1</b> messages (<b>%2</b> unread)"
-msgstr[0] ""
+msgstr[0] "<b>%1</b> ta xabar (<b>%2</b> ta öqilmagan)"
+msgstr[1] "<b>%1</b> ta xabar (<b>%2</b> ta öqilmagan)"
 
 #: core/widgetbase.cpp:200
 #, kde-format
 msgid "No filter defined."
-msgstr ""
+msgstr "Filtr belgilanmagan."
 
 #: core/widgetbase.cpp:200
-#, fuzzy, kde-format
-#| msgid "&Create Filter"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create Filter"
-msgstr "F&ilter yaratish"
+msgstr "Filtr yaratiş"
 
 #: core/widgetbase.cpp:425 messagelistutil.cpp:115
 #, kde-format
 msgid "Theme"
-msgstr ""
+msgstr "Mavzu"
 
 #: core/widgetbase.cpp:446 core/widgetbase.cpp:536
 #: core/widgets/configurefilterswidget.cpp:77
-#, fuzzy, kde-format
+#, kde-format
 msgid "Configure..."
-msgstr "KMail moslama&si"
+msgstr "Sozlaş..."
 
 #: core/widgetbase.cpp:515 messagelistutil.cpp:110
-#, fuzzy, kde-format
-#| msgid "Suggestions"
+#, kde-format
 msgid "Aggregation"
-msgstr "Takliflar"
+msgstr "Guruhlaş"
 
 #: core/widgetbase.cpp:598
-#, fuzzy, kde-format
-#| msgid "Message Body"
+#, kde-format
 msgid "Message Sort Order"
-msgstr "Xabar tarkibi"
+msgstr "Xabarlarni saralaş tartibi"
 
 #: core/widgetbase.cpp:620
-#, fuzzy, kde-format
+#, kde-format
 msgid "Message Sort Direction"
-msgstr "Xabarlar roʻyxati"
+msgstr "Xabarlarni saralaş yönalişi"
 
 #: core/widgetbase.cpp:637
-#, fuzzy, kde-format
-#| msgid "Delete Folder"
+#, kde-format
 msgid "Group Sort Order"
-msgstr "Jildni oʻchirish"
+msgstr "Guruhlarni saralaş tartibi"
 
 #: core/widgetbase.cpp:654
-#, fuzzy, kde-format
+#, kde-format
 msgid "Group Sort Direction"
-msgstr "Xabarlar roʻyxati"
+msgstr "Guruhlarni saralaş yönalişi"
 
 #: core/widgetbase.cpp:669
 #, kde-format
 msgid "Folder Always Uses This Sort Order"
-msgstr ""
+msgstr "Jild doim uşbu saralaş tartibidan foydalanadi"
 
 #: core/widgets/configurefiltersdialog.cpp:26
-#, fuzzy, kde-format
-#| msgid "Configure &Filters..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Filter"
-msgstr "&Filterlarni moslash"
+msgstr "Filtrni sozlaş"
 
 #: core/widgets/configurefilterswidget.cpp:81
-#, fuzzy, kde-format
+#, kde-format
 msgid "Remove"
-msgstr "&Olib tashlash"
+msgstr "Olib taşlaş"
 
 #: core/widgets/configurefilterswidget.cpp:84
-#, fuzzy, kde-format
-#| msgid "Are you sure you want to empty the trash folder?"
+#, kde-format
 msgid "Do you want to delete this filter?"
-msgstr "Chiqindilar qutisini boʻshatishga ishonchingiz komilmi?"
+msgstr "Uşbu filtrni öçirişni istaysizmi?"
 
 #: core/widgets/configurefilterswidget.cpp:85
-#, fuzzy, kde-format
-#| msgid "Rename Filter"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove Filter"
-msgstr "Filter nomini oʻzgartirish"
+msgstr "Filtrni olib taşlaş"
 
 #: core/widgets/configurefilterswidget.cpp:154
-#, fuzzy, kde-format
-#| msgid "No signature found"
+#, kde-format
 msgid "No result found"
-msgstr "Imzo topilmadi"
+msgstr "Natija topilmadi"
 
 #: core/widgets/filternamedialog.cpp:21
-#, fuzzy, kde-format
-#| msgid "Edit &File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Filter"
-msgstr "&Faylni tahrirlash"
+msgstr "Filtrni tahrirlaş"
 
 #: core/widgets/filternamewidget.cpp:34
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nomi:"
 
 #: core/widgets/filtersavedmenu.cpp:18
-#, fuzzy, kde-format
-#| msgid "Save List..."
+#, kde-format
 msgctxt "@action"
 msgid "Save Filter..."
-msgstr "Roʻyxatni saqlash"
+msgstr "Filtrni saqlaş..."
 
 #: core/widgets/filtersavedmenu.cpp:19
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action"
 msgid "Configure..."
-msgstr "KMail moslama&si"
+msgstr "Sozlaş..."
 
 #: core/widgets/quicksearchline.cpp:59
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "Search for messages."
 msgid "Search"
-msgstr "&Qidirish"
+msgstr "Qidiriş"
 
 #: core/widgets/quicksearchwarning.cpp:23
 #, kde-format
 msgid "The words less than 3 letters are ignored."
-msgstr ""
+msgstr "3 harfdan kam sözlar eʼtiborsiz qoldiriladi."
 
 #: core/widgets/quicksearchwarning.cpp:24
-#, fuzzy, kde-format
-#| msgid "Do not show attachments in the message viewer"
+#, kde-format
 msgctxt "@action"
 msgid "Do not show again"
-msgstr "Ilovalarni xabar koʻruvchida bekitish"
+msgstr "Boşqa körsatilmasin"
 
 #: core/widgets/searchcollectionindexingwarning.cpp:39
 #, kde-format
@@ -1247,177 +1157,152 @@ msgid ""
 "Some of the search folders in this query are still being indexed or are "
 "excluded from indexing completely. The results below may be incomplete."
 msgstr ""
+"Uşbu sörovdagi qidiruv jildlarining baʼzilari hali ham indekslanmoqda yoki "
+"indekslanişdan butunlay çiqarib taşlangan. Quyidagi natijalar töliq "
+"bölmasligi mumkin."
 
 #: core/widgets/searchlinecommand.cpp:156
-#, fuzzy, kde-format
-#| msgid "&Filtering"
+#, kde-format
 msgid "Literal string"
-msgstr "&Filterlash"
+msgstr "Aniq satr"
 
 #: core/widgets/searchlinecommand.cpp:158
-#, fuzzy, kde-format
-#| msgid "is greater than"
+#, kde-format
 msgid "Size is smaller than"
-msgstr "dan katta"
+msgstr "Ölçami quyidagidan kiçik"
 
 #: core/widgets/searchlinecommand.cpp:160
-#, fuzzy, kde-format
-#| msgid "is greater than"
+#, kde-format
 msgid "Size is larger than"
-msgstr "dan katta"
+msgstr "Ölçami quyidagidan katta"
 
 #: core/widgets/searchlinecommand.cpp:162
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgid "Size is"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: core/widgets/searchlinecommand.cpp:164
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "To contains"
-msgstr "bor"
+msgstr "«Kimga» qismida bor"
 
 #: core/widgets/searchlinecommand.cpp:166
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "BCC contains"
-msgstr "bor"
+msgstr "«BCC» qismida bor"
 
 #: core/widgets/searchlinecommand.cpp:168
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "CC contains"
-msgstr "bor"
+msgstr "«CC» qismida bor"
 
 #: core/widgets/searchlinecommand.cpp:170
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "From contains"
-msgstr "bor"
+msgstr "«Kimdan» qismida bor"
 
 #: core/widgets/searchlinecommand.cpp:172
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "Subject contains"
-msgstr "bor"
+msgstr "Mavzuda bor"
 
 #: core/widgets/searchlinecommand.cpp:174
-#, fuzzy, kde-format
-#| msgid "contains"
+#, kde-format
 msgid "Body contains"
-msgstr "bor"
+msgstr "Matnda bor"
 
 #: core/widgets/searchlinecommand.cpp:176
-#, fuzzy, kde-format
-#| msgid "has an attachment"
+#, kde-format
 msgid "Mail has tag"
-msgstr "ilovali"
+msgstr "Xatda teg bor"
 
 #: core/widgets/searchlinecommand.cpp:178
-#, fuzzy, kde-format
-#| msgid "has an attachment"
+#, kde-format
 msgid "Mail has attachment"
-msgstr "ilovali"
+msgstr "Xatda ilova bor"
 
 #: core/widgets/searchlinecommand.cpp:180
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgid "Mail has invitation"
-msgstr "Qoʻshimcha parametrlar"
+msgstr "Xatda taklifnoma bor"
 
 #: core/widgets/searchlinecommand.cpp:182
-#, fuzzy, kde-format
-#| msgid "Mark Thread as &Important"
+#, kde-format
 msgid "Mail is important"
-msgstr "&Muhim"
+msgstr "Xat muhim"
 
 #: core/widgets/searchlinecommand.cpp:184
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is read"
-msgstr "Xat"
+msgstr "Xat öqilgan"
 
 #: core/widgets/searchlinecommand.cpp:186
-#, fuzzy, kde-format
-#| msgid "Mark Thread as &Unread"
+#, kde-format
 msgid "Mail is Unread"
-msgstr "&Oʻqilmagan"
+msgstr "Xat öqilmagan"
 
 #: core/widgets/searchlinecommand.cpp:188
-#, fuzzy, kde-format
-#| msgid "Mark Thread as &Unread"
+#, kde-format
 msgid "Mail is Ignored"
-msgstr "&Oʻqilmagan"
+msgstr "Xat eʼtiborsiz qoldirilgan"
 
 #: core/widgets/searchlinecommand.cpp:190
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is Ham"
-msgstr "Xat"
+msgstr "Xat spam emas"
 
 #: core/widgets/searchlinecommand.cpp:192
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is Spam"
-msgstr "Xat"
+msgstr "Xat spam"
 
 #: core/widgets/searchlinecommand.cpp:194
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is watched"
-msgstr "Xat"
+msgstr "Xat kuzatilmoqda"
 
 #: core/widgets/searchlinecommand.cpp:196
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is replied"
-msgstr "Xat"
+msgstr "Xatga javob berilgan"
 
 #: core/widgets/searchlinecommand.cpp:198
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is forwarded"
-msgstr "Xat"
+msgstr "Xat yönaltirilgan"
 
 #: core/widgets/searchlinecommand.cpp:200
-#, fuzzy, kde-format
-#| msgid "Mark Thread as &Unread"
+#, kde-format
 msgid "Mail is encrypted"
-msgstr "&Oʻqilmagan"
+msgstr "Xat şifrlangan"
 
 #: core/widgets/searchlinecommand.cpp:202
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is queued"
-msgstr "Xat"
+msgstr "Xat navbatda"
 
 #: core/widgets/searchlinecommand.cpp:204
-#, fuzzy, kde-format
-#| msgid "Mark Thread as &Unread"
+#, kde-format
 msgid "Mail is sent"
-msgstr "&Oʻqilmagan"
+msgstr "Xat yuborilgan"
 
 #: core/widgets/searchlinecommand.cpp:206
-#, fuzzy, kde-format
-#| msgid "Mail"
+#, kde-format
 msgid "Mail is deleted"
-msgstr "Xat"
+msgstr "Xat öçirilgan"
 
 #: core/widgets/searchlinecommand.cpp:208
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgid "Mail is action"
-msgstr "Qoʻshimcha parametrlar"
+msgstr "Xat harakat bandi"
 
 #: core/widgets/searchlinecommand.cpp:218
 #, kde-format
 msgid "AND"
-msgstr ""
+msgstr "AND"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:51
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@action:button"
 msgid "Subject"
 msgstr "Mavzu"
@@ -1426,18 +1311,16 @@ msgstr "Mavzu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Body"
-msgstr ""
+msgstr "Asosiy qism"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:53
-#, fuzzy, kde-format
-#| msgid "&From"
+#, kde-format
 msgctxt "@action:button"
 msgid "From"
-msgstr "&Kimdan"
+msgstr "Kimdan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:54
-#, fuzzy, kde-format
-#| msgid "To"
+#, kde-format
 msgctxt "@action:button"
 msgid "To"
 msgstr "Kimga"
@@ -1446,196 +1329,172 @@ msgstr "Kimga"
 #, kde-format
 msgctxt "@action:button"
 msgid "Cc"
-msgstr ""
+msgstr "Nusxa"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Bcc"
-msgstr ""
+msgstr "Bcc"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:57
-#, fuzzy, kde-format
-#| msgid "Has Attachment"
+#, kde-format
 msgctxt "@action:button"
 msgid "Has Attachment"
-msgstr "Ilovali"
+msgstr "Biriktirmaga ega"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:58
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgctxt "@action:button"
 msgid "Has Invitation"
-msgstr "Qoʻshimcha parametrlar"
+msgstr "Taklifnomasi bor"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:59
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Read"
+#, kde-format
 msgctxt "@action:button"
 msgid "Read"
-msgstr "Oʻqilgan"
+msgstr "Öqilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:60
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgctxt "@action:button"
 msgid "Unread"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:61
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Important"
+#, kde-format
 msgctxt "@action:button"
 msgid "Important"
 msgstr "Muhim"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Ignored"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignored"
-msgstr "Eʼtibor berilmagan"
+msgstr "Eʼtiborsiz qoldirilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:63
-#, fuzzy, kde-format
-#| msgid "Ham"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ham"
-msgstr "Xem"
+msgstr "Spam emas"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:64
-#, fuzzy, kde-format
-#| msgid "Spam"
+#, kde-format
 msgctxt "@action:button"
 msgid "Spam"
-msgstr "Spem"
+msgstr "Spam"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:65
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Watched"
+#, kde-format
 msgctxt "@action:button"
 msgid "Watched"
-msgstr "Nazoratda"
+msgstr "Kuzatilayotgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:66
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Replied"
+#, kde-format
 msgctxt "@action:button"
 msgid "Replied"
 msgstr "Javob berilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:67
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Forwarded"
+#, kde-format
 msgctxt "@action:button"
 msgid "Forwarded"
-msgstr "Uzatilgan"
+msgstr "Yönaltirilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:68
-#, fuzzy, kde-format
-#| msgid "Encryption"
+#, kde-format
 msgctxt "@action:button"
 msgid "Encrypted"
-msgstr "Kodlash"
+msgstr "Şifrlangan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:69
-#, fuzzy, kde-format
-#| msgid "Queued"
+#, kde-format
 msgctxt "@action:button"
 msgid "Queued"
 msgstr "Navbatda"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:70
-#, fuzzy, kde-format
-#| msgid "Sent"
+#, kde-format
 msgctxt "@action:button"
 msgid "Sent"
-msgstr "Joʻnatilgan"
+msgstr "Yuborilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:71
-#, fuzzy, kde-format
-#| msgctxt "MDN type"
-#| msgid "Deleted"
+#, kde-format
 msgctxt "@action:button"
 msgid "Deleted"
-msgstr "Oʻchirilgan"
+msgstr "Öçirilgan"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:72
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Action"
-msgstr "Muhim xabar"
+msgstr "Amal"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:73
-#, fuzzy, kde-format
-#| msgid "is in category"
+#, kde-format
 msgctxt "@action:button"
 msgid "Category"
-msgstr "turkumda mavjud"
+msgstr "Turkum"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:75
 #, kde-format
 msgctxt "@action:button"
 msgid "Smaller"
-msgstr ""
+msgstr "Kiçikroq"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:76
 #, kde-format
 msgctxt "@action:button"
 msgid "Larger"
-msgstr ""
+msgstr "Kattaroq"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:77
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@action:button"
 msgid "Size"
-msgstr "Hajmi"
+msgstr "Ölçami"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:78
-#, fuzzy, kde-format
-#| msgid "Folder"
+#, kde-format
 msgctxt "@action:button"
 msgid "Older"
-msgstr "Jild"
+msgstr "Eskiroq"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:79
 #, kde-format
 msgctxt "@action:button"
 msgid "Newer"
-msgstr ""
+msgstr "Yangiroq"
 
 #: core/widgets/searchlinestatus.cpp:86
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Prevent the quick search field from being cleared when changing folders"
 msgstr ""
+"Jildlarni özgartirganda tezkor qidiruv maydoni tozalanmasligini taʼminlaş"
 
 #: core/widgets/searchlinestatus.cpp:89
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Clear the quick search field when changing folders"
-msgstr ""
+msgstr "Jildlarni özgartirganda tezkor qidiruv maydonini tozalaş"
 
 #: core/widgets/searchlinestatus.cpp:108
-#, fuzzy, kde-format
-#| msgid "Show Quick Search"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show or Hide search command line"
-msgstr "Qidirish panelini koʻrsatish"
+msgstr "Qidiruv buyruq satrini körsatiş yoki yaşiriş"
 
 #: core/widgets/searchlinestatus.cpp:109
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Toggle this button if you want show or hide search command line widget."
 msgstr ""
+"Qidiruv buyruq satri vidjetini körsatiş yoki yaşiriş uçun uşbu tugmani "
+"bosing."
 
 #: core/widgets/searchlinestatus.cpp:113
 #, kde-format
@@ -1644,529 +1503,468 @@ msgid ""
 "Toggle this button if you want to keep your quick search locked when moving "
 "to other folders or when narrowing the search by message status."
 msgstr ""
+"Boşqa jildlarga ötganda yoki qidiruvni xabar holati böyiça toraytirganda "
+"tezkor qidiruvni qulflangan holda saqlaş uçun uşbu tugmani bosing."
 
 #: core/widgets/searchlinestatus.cpp:121
-#, fuzzy, kde-format
-#| msgid "Save List..."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Saved Filter"
-msgstr "Roʻyxatni saqlash"
+msgstr "Saqlangan filtr"
 
 #: core/widgets/searchlinestatus.cpp:199
-#, fuzzy, kde-format
-#| msgid "&Create Filter"
+#, kde-format
 msgid "Clear History"
-msgstr "F&ilter yaratish"
+msgstr "Tarixni tozalaş"
 
 #: core/widgets/searchmessagebybuttons.cpp:35
-#, fuzzy, kde-format
-#| msgid "&Full message"
+#, kde-format
 msgctxt "@action"
 msgid "Full Message"
-msgstr "&Butun xabar"
+msgstr "Töliq xabar"
 
 #: core/widgets/searchmessagebybuttons.cpp:37
 #, kde-format
 msgctxt "@action"
 msgid "Body"
-msgstr ""
+msgstr "Asosiy qism"
 
 #: core/widgets/searchmessagebybuttons.cpp:38
-#, fuzzy, kde-format
-#| msgid "Subject"
+#, kde-format
 msgctxt "@action"
 msgid "Subject"
 msgstr "Mavzu"
 
 #: core/widgets/searchmessagebybuttons.cpp:40
-#, fuzzy, kde-format
-#| msgid "BCC"
+#, kde-format
 msgctxt "@action"
 msgid "BCC"
 msgstr "BCC"
 
 #: core/widgets/searchmessagebybuttons.cpp:41
-#, fuzzy, kde-format
-#| msgid "CC"
+#, kde-format
 msgctxt "@action"
 msgid "CC"
-msgstr "Nusxa"
+msgstr "CC"
 
 #: core/widgets/searchmessagebybuttons.cpp:72
-#, fuzzy, kde-format
-#| msgid "To"
+#, kde-format
 msgid "To"
 msgstr "Kimga"
 
 #: core/widgets/searchstatusbuttons.cpp:37
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Unread"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Unread"
-msgstr "Oʻqilmagan"
+msgstr "Öqilmagan"
 
 #: core/widgets/searchstatusbuttons.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Replied"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Replied"
 msgstr "Javob berilgan"
 
 #: core/widgets/searchstatusbuttons.cpp:45
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Forwarded"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Forwarded"
-msgstr "Uzatilgan"
+msgstr "Yönaltirilgan"
 
 #: core/widgets/searchstatusbuttons.cpp:49
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Important"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Important"
 msgstr "Muhim"
 
 #: core/widgets/searchstatusbuttons.cpp:53
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Action Item"
-msgstr "Muhim xabar"
+msgstr "Harakat bandi"
 
 #: core/widgets/searchstatusbuttons.cpp:57
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Watched"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Watched"
-msgstr "Nazoratda"
+msgstr "Kuzatilayotgan"
 
 #: core/widgets/searchstatusbuttons.cpp:61
-#, fuzzy, kde-format
-#| msgctxt "msg status"
-#| msgid "Ignored"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Ignored"
-msgstr "Eʼtibor berilmagan"
+msgstr "Eʼtiborsiz qoldirilgan"
 
 #: core/widgets/searchstatusbuttons.cpp:65
-#, fuzzy, kde-format
-#| msgid "Has Attachment"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Has Attachment"
-msgstr "Ilovali"
+msgstr "Biriktirmaga ega"
 
 #: core/widgets/searchstatusbuttons.cpp:69
-#, fuzzy, kde-format
-#| msgid "Advanced Options"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Has Invitation"
-msgstr "Qoʻshimcha parametrlar"
+msgstr "Taklifnomasi bor"
 
 #: core/widgets/searchstatusbuttons.cpp:73
-#, fuzzy, kde-format
-#| msgid "Spam"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Spam"
-msgstr "Spem"
+msgstr "Spam"
 
 #: core/widgets/searchstatusbuttons.cpp:77
-#, fuzzy, kde-format
-#| msgid "Ham"
+#, kde-format
 msgctxt "@action:inmenu Status of a message"
 msgid "Ham"
-msgstr "Xem"
+msgstr "Spam emas"
 
 #: core/widgets/tablockedwarning.cpp:19
 #, kde-format
 msgid "Current Tab is locked."
-msgstr ""
+msgstr "Joriy varaq qulflangan."
 
 #: core/widgets/tablockedwarning.cpp:19
-#, fuzzy, kde-format
-#| msgid "Last Search"
+#, kde-format
 msgid "(Unlock it)"
-msgstr "Oxirgi qidiruv"
+msgstr "(Qulfdan çiqariş)"
 
 #: messagelistutil.cpp:105
-#, fuzzy, kde-format
-#| msgid "Nothin&g"
+#, kde-format
 msgid "Sorting"
-msgstr "Hech &narsa"
+msgstr "Saralaş"
 
 #: pane.cpp:127
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Open a new tab"
-msgstr ""
+msgstr "Yangi tab oçiş"
 
 #: pane.cpp:129
-#, fuzzy, kde-format
-#| msgid "New Value"
+#, kde-format
 msgid "New tab"
-msgstr "Yangi qiymat"
+msgstr "Yangi varaq"
 
 #: pane.cpp:139
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Close the current tab"
-msgstr ""
+msgstr "Joriy varaqni yopiş"
 
 #: pane.cpp:141
 #, kde-format
 msgid "Close tab"
-msgstr ""
+msgstr "Varaqni yopiş"
 
 #: pane.cpp:187
 #, kde-format
 msgctxt "@action"
 msgid "Activate Tab %1"
-msgstr ""
+msgstr "%1-varaqni faollaştiriş"
 
 #: pane.cpp:207
-#, fuzzy, kde-format
-#| msgid "Show Quick Search"
+#, kde-format
 msgid "Show Quick Search Bar"
-msgstr "Qidirish panelini koʻrsatish"
+msgstr "Tezkor qidiruv panelini körsatiş"
 
 #: pane.cpp:228
 #, kde-format
 msgid "Message List"
-msgstr "Xabarlar roʻyxati"
+msgstr "Xabarlar röyxati"
 
 #: pane.cpp:234
-#, fuzzy, kde-format
-#| msgid "&Sender identity:"
+#, kde-format
 msgctxt "@action"
 msgid "Create New Tab"
-msgstr "&Joʻnatuvchi shaxsiyati:"
+msgstr "Yangi varaq yaratiş"
 
 #: pane.cpp:265
-#, fuzzy, kde-format
-#| msgid "&Sender identity:"
+#, kde-format
 msgctxt "@action"
 msgid "Activate Next Tab"
-msgstr "&Joʻnatuvchi shaxsiyati:"
+msgstr "Keyingi varaqni faollaştiriş"
 
 #: pane.cpp:275
 #, kde-format
 msgctxt "@action"
 msgid "Activate Previous Tab"
-msgstr ""
+msgstr "Oldingi varaqni faollaştiriş"
 
 #: pane.cpp:287
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Left"
-msgstr ""
+msgstr "Varaqni çapga siljitiş"
 
 #: pane.cpp:295
 #, kde-format
 msgctxt "@action"
 msgid "Move Tab Right"
-msgstr ""
+msgstr "Varaqni öngga siljitiş"
 
 #: pane.cpp:305
-#, fuzzy, kde-format
-#| msgid "Last Search"
+#, kde-format
 msgctxt "@action"
 msgid "Close Tab"
-msgstr "Oxirgi qidiruv"
+msgstr "Tabni yopiş"
 
 #: pane.cpp:528 pane.cpp:830
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "@title:tab Empty messagelist"
 msgid "Empty"
-msgstr "Boʻsh"
+msgstr "Böş"
 
 #: pane.cpp:719
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Tab"
-msgstr ""
+msgstr "Tabni yopiş"
 
 #: pane.cpp:723
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All Other Tabs"
-msgstr ""
+msgstr "Boşqa barça varaqlarni yopiş"
 
 #: pane.cpp:728
-#, fuzzy, kde-format
-#| msgid "Last Search"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Unlock Tab"
-msgstr "Oxirgi qidiruv"
+msgstr "Varaqni qulfdan çiqariş"
 
 #: pane.cpp:728
-#, fuzzy, kde-format
-#| msgid "Last Search"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Lock Tab"
-msgstr "Oxirgi qidiruv"
+msgstr "Varaqni qulflaş"
 
 #: storagemodel.cpp:233
-#, fuzzy, kde-format
-#| msgid "No Subject"
+#, kde-format
 msgctxt "displayed as subject when the subject of a mail is empty"
 msgid "No Subject"
 msgstr "Mavzusiz"
 
 #: storagemodel.cpp:234
-#, fuzzy, kde-format
-#| msgid "Unknown"
+#, kde-format
 msgctxt "displayed when a mail has unknown sender, receiver or date"
 msgid "Unknown"
 msgstr "Nomaʼlum"
 
 #: utils/aggregationconfigbutton.cpp:32 utils/themeconfigbutton.cpp:46
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure..."
-msgstr "KMail moslama&si"
+msgstr "Sozlaş..."
 
 #: utils/aggregationeditor.cpp:29
-#, fuzzy, kde-format
-#| msgid "&Reading"
+#, kde-format
 msgid "Groups && Threading"
-msgstr "Oʻq&ish"
+msgstr "Guruhlar && Oqimlar"
 
 #: utils/aggregationeditor.cpp:33
-#, fuzzy, kde-format
-#| msgid "Add Account"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Grouping:"
-msgstr "Hisobni qoʻshish"
+msgstr "Guruhlaş:"
 
 #: utils/aggregationeditor.cpp:39
-#, fuzzy, kde-format
-#| msgid "Send policy:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Group expand policy:"
-msgstr "Joʻnatish qoidasi:"
+msgstr "Guruhlarni yoyiş qoidasi:"
 
 #: utils/aggregationeditor.cpp:43
-#, fuzzy, kde-format
-#| msgid "&Reading"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Threading:"
-msgstr "Oʻq&ish"
+msgstr "Oqimlarga birlaştiriş:"
 
 #: utils/aggregationeditor.cpp:49
-#, fuzzy, kde-format
-#| msgid "&Trash folder:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Thread leader:"
-msgstr "&Chiqindilar qutisi:"
+msgstr "Oqim yetakçisi:"
 
 #: utils/aggregationeditor.cpp:53
-#, fuzzy, kde-format
-#| msgid "Send policy:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Thread expand policy:"
-msgstr "Joʻnatish qoidasi:"
+msgstr "Oqimlarni yoyiş qoidasi:"
 
 #: utils/aggregationeditor.cpp:62
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:tab Advanced settings tab for aggregation mode"
 msgid "Advanced"
-msgstr "Qoʻshimcha"
+msgstr "Qöşimça"
 
 #: utils/aggregationeditor.cpp:66
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Fill view strategy:"
-msgstr ""
+msgstr "Körinişni töldiriş strategiyasi:"
 
 #: utils/configureaggregationsdialog.cpp:103
 #, kde-format
 msgctxt "@title:window"
 msgid "Customize Message Aggregation Modes"
-msgstr ""
+msgstr "Xabarlarni guruhlaş rejimlarini moslaş"
 
 #: utils/configureaggregationsdialog.cpp:124
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "New Aggregation"
-msgstr "Takliflar"
+msgstr "Yangi guruhlaş"
 
 #: utils/configureaggregationsdialog.cpp:132
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone Aggregation"
-msgstr "Takliflar"
+msgstr "Guruhlaşni klonlaş"
 
 #: utils/configureaggregationsdialog.cpp:145
-#, fuzzy, kde-format
-#| msgid "Suggestions"
+#, kde-format
 msgctxt "@action:button"
 msgid "Export Aggregation..."
-msgstr "Takliflar"
+msgstr "Guruhlaşni eksport qiliş..."
 
 #: utils/configureaggregationsdialog.cpp:152
-#, fuzzy, kde-format
-#| msgid "Suggestions"
+#, kde-format
 msgctxt "@action:button"
 msgid "Import Aggregation..."
-msgstr "Takliflar"
+msgstr "Guruhlaşni import qiliş..."
 
 #: utils/configureaggregationsdialog.cpp:163
-#, fuzzy, kde-format
-#| msgid "Delete T&hread"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Aggregation"
-msgstr "Ketma-ketlikni oʻch&irish"
+msgstr "Guruhlaşni öçiriş"
 
 #: utils/configureaggregationsdialog.cpp:346
-#, fuzzy, kde-format
+#, kde-format
 msgid "Unnamed Aggregation"
-msgstr "Takliflar"
+msgstr "Nomsiz guruhlaş"
 
 #: utils/configureaggregationsdialog.cpp:363
-#, fuzzy, kde-format
+#, kde-format
 msgid "New Aggregation"
-msgstr "Takliflar"
+msgstr "Yangi guruhlaş"
 
 #: utils/configureaggregationsdialog.cpp:416
-#, fuzzy, kde-format
-#| msgid "Suggestions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Aggregation"
-msgstr "Takliflar"
+msgstr "Guruhlaşni import qiliş"
 
 #: utils/configureaggregationsdialog.cpp:447
-#, fuzzy, kde-format
-#| msgid "Suggestions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Aggregation"
-msgstr "Takliflar"
+msgstr "Guruhlaşni eksport qiliş"
 
 #: utils/configureaggregationsdialog.cpp:447
 #: utils/configurethemesdialog.cpp:470
-#, fuzzy, kde-format
-#| msgid "&All Fields"
+#, kde-format
 msgid "All Files (*)"
-msgstr "Hamma &maydonlar"
+msgstr "Barça fayllar (*)"
 
 #: utils/configurethemesdialog.cpp:98
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Customize Themes"
-msgstr "&Almashtirish"
+msgstr "Mavzularni moslaş"
 
 #: utils/configurethemesdialog.cpp:119
-#, fuzzy, kde-format
-#| msgid "New Message"
+#, kde-format
 msgctxt "@action:button"
 msgid "New Theme"
-msgstr "Yangi xabar"
+msgstr "Yangi mavzu"
 
 #: utils/configurethemesdialog.cpp:127
-#, fuzzy, kde-format
-#| msgid "New Message"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clone Theme"
-msgstr "Yangi xabar"
+msgstr "Mavzuni klonlaş"
 
 #: utils/configurethemesdialog.cpp:140
-#, fuzzy, kde-format
-#| msgid "&Import"
+#, kde-format
 msgctxt "@action:button"
 msgid "Export Theme..."
-msgstr "&Import qilish"
+msgstr "Mavzuni eksport qiliş..."
 
 #: utils/configurethemesdialog.cpp:147
-#, fuzzy, kde-format
-#| msgid "&Import"
+#, kde-format
 msgctxt "@action:button"
 msgid "Import Theme..."
-msgstr "&Import qilish"
+msgstr "Mavzuni import qiliş..."
 
 #: utils/configurethemesdialog.cpp:158
-#, fuzzy, kde-format
-#| msgid "Delete T&hread"
+#, kde-format
 msgctxt "@action:button"
 msgid "Delete Theme"
-msgstr "Ketma-ketlikni oʻch&irish"
+msgstr "Mavzuni öçiriş"
 
 #: utils/configurethemesdialog.cpp:337
-#, fuzzy, kde-format
-#| msgid "Unnamed"
+#, kde-format
 msgid "Unnamed Theme"
-msgstr "Nomsiz"
+msgstr "Nomsiz mavzu"
 
 #: utils/configurethemesdialog.cpp:355
-#, fuzzy, kde-format
-#| msgid "New Message"
+#, kde-format
 msgid "New Theme"
-msgstr "Yangi xabar"
+msgstr "Yangi mavzu"
 
 #: utils/configurethemesdialog.cpp:357 utils/themeeditor.cpp:1218
-#, fuzzy, kde-format
-#| msgid "View Columns"
+#, kde-format
 msgid "New Column"
-msgstr "Koʻrinadigan ustunlar"
+msgstr "Yangi ustun"
 
 #: utils/configurethemesdialog.cpp:410
 #, kde-format
 msgid "Do you want to delete selected themes?"
-msgstr ""
+msgstr "Tanlangan mavzularni öçirişni istaysizmi?"
 
 #: utils/configurethemesdialog.cpp:410
 #, kde-format
 msgid "Do you want to delete \"%1\"?"
-msgstr ""
+msgstr "\"%1\" ni öçirişni istaysizmi?"
 
 #: utils/configurethemesdialog.cpp:412
-#, fuzzy, kde-format
-#| msgid "Delete T&hread"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Theme"
-msgstr "Ketma-ketlikni oʻch&irish"
+msgstr "Mavzuni öçiriş"
 
 #: utils/configurethemesdialog.cpp:438
-#, fuzzy, kde-format
-#| msgid "&Import Messages..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Theme"
-msgstr "Xabarlarni &import qilish"
+msgstr "Mavzuni import qiliş"
 
 #: utils/configurethemesdialog.cpp:470
-#, fuzzy, kde-format
-#| msgid "&Create Filter"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Theme"
-msgstr "F&ilter yaratish"
+msgstr "Mavzuni eksport qiliş"
 
 #: utils/optionseteditor.cpp:25
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgctxt "@title:tab General options of a view mode"
 msgid "General"
 msgstr "Umumiy"
 
 #: utils/optionseteditor.cpp:29
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox Name of the option"
 msgid "Name:"
 msgstr "Nomi:"
 
 #: utils/optionseteditor.cpp:38
-#, fuzzy, kde-format
-#| msgid "&Description:"
+#, kde-format
 msgctxt "@label:textbox Description of the option"
 msgid "Description:"
-msgstr "&Taʼrifi:"
+msgstr "Tavsifi:"
 
 #: utils/themeeditor.cpp:71
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox Property name"
 msgid "Name:"
 msgstr "Nomi:"
@@ -2175,39 +1973,37 @@ msgstr "Nomi:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The label that will be displayed in the column header."
-msgstr ""
+msgstr "Ustun sarlavhasida körsatiladigan yorliq."
 
 #: utils/themeeditor.cpp:78
-#, fuzzy, kde-format
-#| msgid "Remove Duplicate Messages"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Header click sorts messages:"
-msgstr "Bir hil xabarlarni oʻchirish"
+msgstr "Sarlavhani bosiş xabarlarni saralaydi:"
 
 #: utils/themeeditor.cpp:82
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The sorting order that clicking on this column header will switch to."
-msgstr ""
+msgstr "Uşbu ustun sarlavhasini bosganda ötiladigan saralaş tartibi."
 
 #: utils/themeeditor.cpp:85
-#, fuzzy, kde-format
-#| msgid "Set as Default"
+#, kde-format
 msgctxt "@option:check"
 msgid "Visible by default"
-msgstr "Andoza deb belgilash"
+msgstr "Sukut böyiça körinadigan"
 
 #: utils/themeeditor.cpp:86
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Check this if this column should be visible when the theme is selected."
-msgstr ""
+msgstr "Mavzu tanlanganda uşbu ustun körinişi kerak bölsa, buni belgilang."
 
 #: utils/themeeditor.cpp:89
 #, kde-format
 msgctxt "@option:check"
 msgid "Contains \"Sender or Receiver\" field"
-msgstr ""
+msgstr "«Yuboruvçi yoki qabul qiluvçi» maydonini öz içiga oladi"
 
 #: utils/themeeditor.cpp:91
 #, kde-format
@@ -2216,18 +2012,18 @@ msgid ""
 "Check this if this column label should be updated depending on the folder "
 "\"inbound\"/\"outbound\" type."
 msgstr ""
+"Jildning «kiruvçi»/«çiquvçi» turiga qarab uşbu ustun yorliği yangilanişi "
+"kerak bölsa, buni belgilang."
 
 #: utils/themeeditor.cpp:111
-#, fuzzy, kde-format
-#| msgid "Unread Column"
+#, kde-format
 msgid "Unnamed Column"
-msgstr "Oʻqilmagan ustuni"
+msgstr "Nomsiz ustun"
 
 #: utils/themeeditor.cpp:176
-#, fuzzy, kde-format
-#| msgid "Message Body"
+#, kde-format
 msgid "Message Group"
-msgstr "Xabar tarkibi"
+msgstr "Xabarlar guruhi"
 
 #: utils/themeeditor.cpp:180 utils/themeeditor.cpp:189
 #, kde-format
@@ -2235,81 +2031,77 @@ msgid ""
 "Very long subject very long subject very long subject very long subject very "
 "long subject very long"
 msgstr ""
+"Juda uzun mavzu juda uzun mavzu juda uzun mavzu juda uzun mavzu juda uzun "
+"mavzu juda uzun"
 
 #: utils/themeeditor.cpp:195
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sample Tag 1"
-msgstr "Xabarlar roʻyxati"
+msgstr "Namuna teg 1"
 
 #: utils/themeeditor.cpp:196
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sample Tag 2"
-msgstr "Xabarlar roʻyxati"
+msgstr "Namuna teg 2"
 
 #: utils/themeeditor.cpp:197
-#, fuzzy, kde-format
+#, kde-format
 msgid "Sample Tag 3"
-msgstr "Xabarlar roʻyxati"
+msgstr "Namuna teg 3"
 
 #: utils/themeeditor.cpp:412
 #, kde-format
 msgctxt "Indicates whether or not a header label is visible"
 msgid "Visible"
-msgstr ""
+msgstr "Körinadigan"
 
 #: utils/themeeditor.cpp:852
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu soften the text color"
 msgid "Soften"
-msgstr "&Joʻnatish"
+msgstr "Yumşatiş"
 
 #: utils/themeeditor.cpp:859
-#, fuzzy, kde-format
-#| msgid "&Bold"
+#, kde-format
 msgctxt "@action:inmenu Font setting"
 msgid "Bold"
-msgstr "Qal&in"
+msgstr "Qalin (Bold)"
 
 #: utils/themeeditor.cpp:863
-#, fuzzy, kde-format
-#| msgid "&Italic"
+#, kde-format
 msgctxt "@action:inmenu Font setting"
 msgid "Italic"
-msgstr "&Qiya"
+msgstr "Kursiv (Italic)"
 
 #: utils/themeeditor.cpp:870
-#, fuzzy, kde-format
-#| msgid "Contacts"
+#, kde-format
 msgid "Font"
-msgstr "Aloqalar"
+msgstr "Şrift"
 
 #: utils/themeeditor.cpp:878
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu Foreground color setting"
 msgid "Default"
-msgstr "Andoza deb belgilash"
+msgstr "Standart"
 
 #: utils/themeeditor.cpp:883
 #, kde-format
 msgctxt "@action:inmenu Foreground color setting"
 msgid "Custom..."
-msgstr ""
+msgstr "Maxsus..."
 
 #: utils/themeeditor.cpp:891
-#, fuzzy, kde-format
-#| msgid "Alternative Background Color"
+#, kde-format
 msgid "Foreground Color"
-msgstr "Qoʻshimcha orqa fon rangi"
+msgstr "Old plan rangi"
 
 #: utils/themeeditor.cpp:900
-#, fuzzy, kde-format
-#| msgctxt "View->attachments->"
-#| msgid "&Hide"
+#, kde-format
 msgctxt ""
 "Hide a mark if the mail does not have the attribute, e.g. Important mark on "
 "a non important mail"
 msgid "Hide"
-msgstr "&Bekitish"
+msgstr "Yaşiriş"
 
 #: utils/themeeditor.cpp:907
 #, kde-format
@@ -2317,7 +2109,7 @@ msgctxt ""
 "Keep a empty space in the list if the mail does not have the attribute, e.g. "
 "Important mark on a non important mail"
 msgid "Keep Empty Space"
-msgstr ""
+msgstr "Böş joy qoldiriş"
 
 #: utils/themeeditor.cpp:914
 #, kde-format
@@ -2325,101 +2117,90 @@ msgctxt ""
 "Show the icon softened in the list if the mail does not have the attribute, "
 "e.g. Important mark on a non important mail"
 msgid "Keep Softened Icon"
-msgstr ""
+msgstr "Xira nişonçani qoldiriş"
 
 #: utils/themeeditor.cpp:922
 #, kde-format
 msgid "When Disabled"
-msgstr ""
+msgstr "Öçirilganda"
 
 #: utils/themeeditor.cpp:928
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Group Header"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruh sarlavhasi"
 
 #: utils/themeeditor.cpp:935
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@action:inmenu Group header background color setting"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: utils/themeeditor.cpp:940
-#, fuzzy, kde-format
-#| msgid "Never Automatically"
+#, kde-format
 msgctxt "@action:inmenu Group header background color setting"
 msgid "Automatic"
-msgstr "Hech qachon avtomatik emas"
+msgstr "Avtomatik"
 
 #: utils/themeeditor.cpp:945
 #, kde-format
 msgctxt "@action:inmenu Group header background color setting"
 msgid "Custom..."
-msgstr ""
+msgstr "Maxsus..."
 
 #: utils/themeeditor.cpp:953
-#, fuzzy, kde-format
-#| msgid "Alternative Background Color"
+#, kde-format
 msgid "Background Color"
-msgstr "Qoʻshimcha orqa fon rangi"
+msgstr "Orqa fon rangi"
 
 #: utils/themeeditor.cpp:973
-#, fuzzy, kde-format
-#| msgid "Alternative Background Color"
+#, kde-format
 msgid "Background Style"
-msgstr "Qoʻshimcha orqa fon rangi"
+msgstr "Orqa fon uslubi"
 
 #: utils/themeeditor.cpp:1159
-#, fuzzy, kde-format
-#| msgid "Folder Properties"
+#, kde-format
 msgid "Column Properties..."
-msgstr "Jildning xossalari"
+msgstr "Ustun xossalari..."
 
 #: utils/themeeditor.cpp:1162
-#, fuzzy, kde-format
-#| msgid "Add Entry..."
+#, kde-format
 msgid "Add Column..."
-msgstr "Qoʻshish..."
+msgstr "Ustun qöşiş..."
 
 #: utils/themeeditor.cpp:1165
-#, fuzzy, kde-format
-#| msgid "Delete Folder"
+#, kde-format
 msgid "Delete Column"
-msgstr "Jildni oʻchirish"
+msgstr "Ustunni öçiriş"
 
 #: utils/themeeditor.cpp:1171
 #, kde-format
 msgid "Move Column to Left"
-msgstr ""
+msgstr "Ustunni çapga siljitiş"
 
 #: utils/themeeditor.cpp:1175
 #, kde-format
 msgid "Move Column to Right"
-msgstr ""
+msgstr "Ustunni öngga siljitiş"
 
 #: utils/themeeditor.cpp:1224
-#, fuzzy, kde-format
-#| msgid "View Columns"
+#, kde-format
 msgid "Add New Column"
-msgstr "Koʻrinadigan ustunlar"
+msgstr "Yangi ustun qöşiş"
 
 #: utils/themeeditor.cpp:1248
-#, fuzzy, kde-format
-#| msgid "Folder Properties"
+#, kde-format
 msgid "Column Properties"
-msgstr "Jildning xossalari"
+msgstr "Ustun xossalari"
 
 #: utils/themeeditor.cpp:1290
 #, kde-format
 msgid "Appearance"
-msgstr ""
+msgstr "Taşqi köriniş"
 
 #: utils/themeeditor.cpp:1294
-#, fuzzy, kde-format
-#| msgid "Contacts"
+#, kde-format
 msgid "Content Items"
-msgstr "Aloqalar"
+msgstr "Kontent elementlari"
 
 #: utils/themeeditor.cpp:1421
 #, kde-format
@@ -2428,88 +2209,87 @@ msgid ""
 "and drop them on the columns in order to compose your theme. Right click on "
 "the items inside the view for more options."
 msgstr ""
+"Ustunlarni qöşiş yoki özgartiriş uçun sarlavha ustiga siçqonçaning öng "
+"tugmasi bilan bosing. Mavzuni tuziş uçun kontent elementlarini sudrab "
+"ustunlarga taşlang. Qöşimça parametrlar uçun köriniş içidagi elementlar "
+"ustiga siçqonçaning öng tugmasi bilan bosing."
 
 #: utils/themeeditor.cpp:1431
-#, fuzzy, kde-format
-#| msgid "Advanced"
+#, kde-format
 msgctxt "@title:tab Advanced theme settings"
 msgid "Advanced"
-msgstr "Qoʻshimcha"
+msgstr "Qöşimça"
 
 #: utils/themeeditor.cpp:1435
-#, fuzzy, kde-format
-#| msgid "H&eaders"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Header:"
-msgstr "&Sarlavhalar"
+msgstr "Sarlavha:"
 
 #: utils/themeeditor.cpp:1441
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Icon size:"
-msgstr "Hajmi"
+msgstr "Belgi hajmi:"
 
 #: utils/themeeditor.cpp:1447
 #, kde-format
 msgctxt "suffix in a spinbox"
 msgid "%v pixel"
 msgid_plural "%v pixels"
-msgstr[0] ""
+msgstr[0] "%v piksel"
+msgstr[1] "%v piksel"
 
 #: widget.cpp:211
-#, fuzzy, kde-format
-#| msgid "All"
+#, kde-format
 msgctxt "Item in list of Akonadi tags, to show all e-mails"
 msgid "All"
 msgstr "Hammasi"
 
 #: widget.cpp:348
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Collapse Group"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruhni yiğiş"
 
 #: widget.cpp:351
-#, fuzzy, kde-format
-#| msgid "Remove Header"
+#, kde-format
 msgid "Expand Group"
-msgstr "Sarlavhani olib tashlash"
+msgstr "Guruhni yoyiş"
 
 #: widget.cpp:357
 #, kde-format
 msgid "Expand All Groups"
-msgstr ""
+msgstr "Barça guruhlarni yoyiş"
 
 #: widget.cpp:360
 #, kde-format
 msgid "Collapse All Groups"
-msgstr ""
+msgstr "Barça guruhlarni yiğiş"
 
 #: widget.cpp:364
 #, kde-format
 msgid "Expand All Threads"
-msgstr ""
+msgstr "Barça oqimlarni yoyiş"
 
 #: widget.cpp:366
 #, kde-format
 msgid "Collapse All Threads"
-msgstr ""
+msgstr "Barça oqimlarni yiğiş"
 
 #: widget.cpp:425
 #, kde-format
 msgid "&Move Here"
-msgstr "Shu yerga &koʻchirish"
+msgstr "Şu yerga &köçiriş"
 
 #: widget.cpp:426
 #, kde-format
 msgid "&Copy Here"
-msgstr "Shu yerga &nusxa olish"
+msgstr "Şu yerga &nusxa oliş"
 
 #: widget.cpp:428
 #, kde-format
 msgid "C&ancel"
-msgstr "&Bekor qilish"
+msgstr "&Bekor qiliş"
 
 #, fuzzy
 #~| msgid "Filter Rules"

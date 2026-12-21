@@ -3,14 +3,15 @@
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:59+0000\n"
 "PO-Revision-Date: 2006-12-17 13:32+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,8 +20,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: src/messagepart.cpp:437
-#, fuzzy, kde-format
-#| msgid "Unnamed"
+#, kde-format
 msgctxt "display name for an unnamed attachment"
 msgid "Unnamed"
 msgstr "Nomsiz"
@@ -28,41 +28,42 @@ msgstr "Nomsiz"
 #: src/messagepart.cpp:704 src/messagepart.cpp:749 src/messagepart.cpp:988
 #, kde-format
 msgid "Wrong Crypto Plug-In."
-msgstr ""
+msgstr "Notöğri kripto plagini."
 
 #: src/messagepart.cpp:815 src/messagepart.cpp:1203
 #, kde-format
 msgid "No appropriate crypto plug-in was found."
-msgstr ""
+msgstr "Mos keladigan kripto plagini topilmadi."
 
 #: src/messagepart.cpp:817
 #, kde-format
 msgctxt "%1 is either 'OpenPGP' or 'S/MIME'"
 msgid "No %1 plug-in was found."
-msgstr ""
+msgstr "%1 plagini topilmadi."
 
 #: src/messagepart.cpp:820
-#, fuzzy, kde-format
+#, kde-format
 msgid "Crypto plug-in \"%1\" cannot verify signatures."
-msgstr "Tanlangan xabarlarni oʻqilmagan deb belgilash"
+msgstr "\"%1\" kripto plagini imzolarni tekşira olmaydi."
 
 #: src/messagepart.cpp:823
-#, fuzzy, kde-format
-#| msgid "The validity of the signature cannot be verified."
+#, kde-format
 msgid ""
 "The message is signed, but the validity of the signature cannot be verified."
 "<br />Reason: %1"
-msgstr "Imzoning haqiqiyligini tekshirib boʻlmadi."
+msgstr ""
+"Xabar imzolangan, ammo imzoning haqiqiyligini tekşirib bölmadi.<br />Sabab: "
+"%1"
 
 #: src/messagepart.cpp:1205
-#, fuzzy, kde-format
+#, kde-format
 msgid "Crypto plug-in \"%1\" cannot decrypt messages."
-msgstr "Tanlangan xabarlarni oʻqilmagan deb belgilash"
+msgstr "\"%1\" kripto plagini xabarlarni şifrdan çiqara olmaydi."
 
 #: src/messagepart.cpp:1208
-#, fuzzy, kde-format
+#, kde-format
 msgid "Crypto plug-in \"%1\" could not decrypt the data."
-msgstr "Tanlangan xabarlarni oʻqilmagan deb belgilash"
+msgstr "«%1» kripto plagini maʼlumotlarni şifrdan çiqara olmadi."
 
 #: src/messagepart.cpp:1208
 #, kde-format
