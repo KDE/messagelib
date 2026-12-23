@@ -2846,7 +2846,10 @@ ModelPrivate::ViewItemJobResult ModelPrivate::viewItemJobStepInternalForJobPass1
             }
 
             // Perfect/References threading cache
-            mThreadingCacheMessageIdMD5ToMessageItem.insert(mi->messageIdMD5(), mi);
+            // An empty id is never looked up, and all the messages without Message-Id would share it
+            if (!mi->messageIdMD5().isEmpty()) {
+                mThreadingCacheMessageIdMD5ToMessageItem.insert(mi->messageIdMD5(), mi);
+            }
 
             // Register the current item into the threading cache
             mThreadingCache.addItemToCache(mi);
@@ -3137,7 +3140,7 @@ ModelPrivate::ViewItemJobResult ModelPrivate::viewItemJobStepInternalForJobPass1
             // Threading is requested: remove the message from threading caches.
 
             // Remove from the cache of potential parent items
-            mThreadingCacheMessageIdMD5ToMessageItem.remove(dyingMessage->messageIdMD5());
+            mThreadingCacheMessageIdMD5ToMessageItem.remove(dyingMessage->messageIdMD5(), dyingMessage);
 
             // If we also have a cache for subject/reference-based threading then remove the message from there too
             if (mAggregation->threading() == Aggregation::PerfectReferencesAndSubject) {
