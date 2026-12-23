@@ -4,13 +4,14 @@
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2010.
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:04+0000\n"
-"PO-Revision-Date: 2025-01-27 17:20+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -33,12 +34,12 @@ msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 #: attachment/attachmentcompressjob.cpp:51
 #, kde-format
 msgid "Could not initiate attachment compression."
-msgstr "Neizdevās uzsākt piesaistnes saspiešanu."
+msgstr "Neizdevās uzsākt pielikuma saspiešanu."
 
 #: attachment/attachmentcompressjob.cpp:61
 #, kde-format
 msgid "Could not compress the attachment."
-msgstr "Neizdevās saspiest piesaistni."
+msgstr "Neizdevās saspiest pielikumu."
 
 #: attachment/attachmentfromfolderjob.cpp:52
 #, kde-format
@@ -51,8 +52,7 @@ msgid ""
 "The resulting attachment would be larger than the maximum allowed size, "
 "aborting."
 msgstr ""
-"Rezultātā piesaistne pārsniegtu maksimālo atļauto izmēru. Darbība tiek "
-"atcelta."
+"Iegūtais pielikums pārsniegtu maksimālo atļauto izmēru. Darbība tiek atcelta."
 
 #: attachment/attachmentfromfolderjob.cpp:100
 #: attachment/attachmentfromfolderjob.cpp:119
@@ -66,12 +66,10 @@ msgid "Could not open %1 for reading."
 msgstr "Nevarēja atvērt %1 lasīšanai."
 
 #: attachment/attachmentfromurljob.cpp:69
-#, fuzzy, kde-format
-#| msgctxt "a file called 'unknown.ext'"
-#| msgid "unknown%1"
+#, kde-format
 msgctxt "a file called 'unknown.ext'"
 msgid "unknown.%1"
-msgstr "nezināms%1"
+msgstr "nezināms.%1"
 
 #: attachment/attachmentfromurljob.cpp:71
 #, kde-format
@@ -88,8 +86,8 @@ msgstr "„%1“ nav atrasts. Norādiet pilnu ceļu."
 #, kde-format
 msgid "You may not attach files bigger than %1. Share it with storage service."
 msgstr ""
-"Nevarat pievienot datni, kuras lielums pārsniedz %1. Nosūtiet to caur datņu "
-"glabāšanas pakalpojumu sniedzēju."
+"Nevar pievienot datnes, kas lielākas par %1. Kopīgojiet to, izmantojot "
+"glabāšanas pakalpojumu."
 
 #: attachment/attachmentpropertiesdialog.cpp:136
 #, kde-format
@@ -99,9 +97,9 @@ msgid ""
 "but, sometimes, %1 may not detect the type correctly -- here is where you "
 "can fix that.</p>"
 msgstr ""
-"<p>Datnes <em>MIME tips</em>:</p><p>parasti jums nebūtu jāmaina šis "
-"iestatījums, jo tas tiek noteikts automātiski. Bet dažreiz, „%1“ nespēj "
-"korekti noteikt tipu — tad jūs to šeit varat izlabot.</p>"
+"<p>Datnes <em>MIME tips</em>:</p><p>Parasti šis iestatījums nav jāmaina, jo "
+"datnes tips tiek noteikts automātiski; taču dažreiz „%1“ var nepareizi "
+"noteikt tipu — tad to šeit varat izlabot.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:144
 #, kde-format
@@ -110,9 +108,9 @@ msgid ""
 "message, a binary file encoded with base64 will take up four thirds the "
 "actual size of the file.</p>"
 msgstr ""
-"<p>Aptuvens piesaistnes izmērs:</p><p>ņemiet vērā ka e-pastā binārie dati "
-"tiek kodēti ar „base64“ un aizņems līdz pat četrām trešdaļām no datnes "
-"sākotnējā izmēra.</p>"
+"<p>Aptuvenais pielikuma izmērs:</p><p>Ņemiet vērā, ka e-pasta vēstulē ar "
+"base64 kodēta binārā datne aizņem četras trešdaļas no datnes faktiskā izmēra."
+"</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:149
 #, kde-format
@@ -122,10 +120,9 @@ msgid ""
 "suggests a file name to be used by the recipient's mail agent when saving "
 "the part to disk.</p>"
 msgstr ""
-"<p>Daļas datnes nosaukums:</p><p>lai gan šis parasti pēc noklusējuma ir "
-"pievienotās datnes nosaukums, tas nekādi nav saistīts ar pašu datni, bet gan "
-"iesaka, kādu datnes nosaukumu izmantot saņēmēja e-pasta programmai, "
-"saglabājot datnes daļu diskā.</p>"
+"<p>Daļas datnes nosaukums:</p><p>Lai gan pēc noklusējuma tas ir pievienotās "
+"datnes nosaukums, tas nenosaka pievienojamo datni; drīzāk tas iesaka datnes "
+"nosaukumu, ko saņēmēja pasta programmai izmantot, saglabājot daļu diskā.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:156
 #, kde-format
@@ -135,9 +132,9 @@ msgid ""
 "most mail agents will show this information in their message previews "
 "alongside the attachment's icon.</p>"
 msgstr ""
-"<p>Daļas apraksts:</p><p>šis ir vienkārši informatīvs apraksts līdzīgi kā "
-"temats vēstulei. Vairums e-pasta aģentu šo informāciju parādīs vēstuļu "
-"priekšskatījumā pie piesaistnes ikonas.</p>"
+"<p>Daļas apraksts:</p><p>Tas ir tikai informatīvs daļas apraksts, līdzīgi kā "
+"temats visai vēstulei; vairums pasta programmu šo informāciju rāda vēstuļu "
+"priekšskatījumā blakus pielikuma ikonai.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:163
 #, kde-format
@@ -150,11 +147,12 @@ msgid ""
 "over the default \"base64\" will save up to 25% in resulting message size.</"
 "p>"
 msgstr ""
-"<p>Šīs daļas pārsūtīšanas kodējums:</p><p>parasti šo mainīt nav "
-"nepieciešams, jo „%1“ izmanto MIME tipam piemērotu kodējumu. Tomēr reizēm "
-"varat krietni samazināt vēstules izmēru, piemēram, ja „PostScript“ datne "
-"satur tikai tekstu, bez bināriem datiem, to var sūtīt kā „Quoted printable“, "
-"nevis noklusēto „Base64“, kas samazinās tā izmēru par līdz 25%.</p>"
+"<p>Šīs daļas pārsūtīšanas kodējums:</p><p>Parasti tas nav jāmaina, jo „%1“ "
+"atkarībā no MIME tipa izmanto piemērotu noklusējuma kodējumu; tomēr reizēm "
+"varat būtiski samazināt iegūtās vēstules izmēru, piemēram, ja PostScript "
+"datne nesatur bināros datus, bet tikai tīru tekstu — šādā gadījumā, "
+"izvēloties „quoted-printable“ noklusējuma „base64“ vietā, vēstules izmērs "
+"samazināsies līdz pat 25%.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:174
 #, kde-format
@@ -165,10 +163,11 @@ msgid ""
 "<em>Content-Disposition</em> header field to \"inline\" instead of the "
 "default \"attachment\".</p>"
 msgstr ""
-"<p>Atzīmējiet šo, ja vēlaties saņēmējam ieteikt automātisku (iekļautu) šīs "
-"daļas parādīšanu vēstulē, bet ne noklusēto ikonas skatu.</p><p>Tehniski šis "
-"tiek realizēts, uzstādot piesaistnes <em>Content-Disposition</em> galveni uz "
-"„iekļauts“ („inline“) noklusētās „piesaistne“ („attachment“) vietā.</p>"
+"<p>Atzīmējiet šo opciju, ja vēlaties saņēmējam ieteikt šīs daļas automātisku "
+"(iekļautu) parādīšanu vēstules priekšskatījumā noklusējuma ikonas skata "
+"vietā;</p><p>Tehniski to panāk, šīs daļas galvenes laukam <em>Content-"
+"Disposition</em> iestatot vērtību „inline“ noklusējuma „attachment“ vietā.</"
+"p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:182
 #, kde-format
@@ -177,8 +176,9 @@ msgid ""
 "signature will be made with the key that you associated with the currently-"
 "selected identity.</p>"
 msgstr ""
-"<p>Atzīmējiet šo, ja vēlaties parakstīt šo vēstules daļu.</p><p>Parakstu "
-"programma izveidos ar aktīvajai identitātei piesaistīto atslēgu.</p>"
+"<p>Atzīmējiet šo opciju, ja vēlaties parakstīt šo vēstules daļu.</"
+"p><p>Paraksts tiks izveidots ar atslēgu, kas piesaistīta pašlaik atlasītajai "
+"identitātei.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:188
 #, kde-format
@@ -194,7 +194,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Attachment Properties"
-msgstr "Piesaistnes īpašības"
+msgstr "Pielikuma īpašības"
 
 #: attachment/attachmentupdatejob.cpp:40
 #, kde-format
@@ -252,38 +252,38 @@ msgstr "Ieteikt automātisku parādīšanu"
 #: attachment/ui/attachmentpropertiesdialog.ui:194
 #, kde-format
 msgid "Encrypt this attachment"
-msgstr "Šifrēt šo piesaistni"
+msgstr "Šifrēt šo pielikumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, sign)
 #: attachment/ui/attachmentpropertiesdialog.ui:201
 #, kde-format
 msgid "Sign this attachment"
-msgstr "Parakstīt šo piesaistne"
+msgstr "Parakstīt šo pielikumu"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:84
 #, kde-format
 msgid "DKIM Key"
-msgstr ""
+msgstr "DKIM atslēga"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:86
 #, kde-format
 msgid "Selector"
-msgstr ""
+msgstr "Selektors"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:88
 #, kde-format
 msgid "SDID"
-msgstr ""
+msgstr "SDID"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:90
 #, kde-format
 msgid "Inserted"
-msgstr ""
+msgstr "Ievietota"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:92
 #, kde-format
 msgid "Last Used"
-msgstr ""
+msgstr "Pēdējoreiz izmantota"
 
 #. i18n: ectx: whatsthis, entry (OverrideCharacterEncoding), group (Reader)
 #: settings/messagecore.kcfg:25
@@ -292,8 +292,8 @@ msgid ""
 "Changing this from its default 'Auto' will force the use of the specified "
 "encoding for all emails, regardless of what they specify themselves."
 msgstr ""
-"Mainot šo no noklusējuma „Automātiski“, programma izmantos e-pastam noteikto "
-"kodējumu, neskatoties uz to, ko tie paši norāda."
+"Mainot šo no noklusējuma vērtības „Automātiski“, visām e-pasta vēstulēm tiks "
+"izmantots norādītais kodējums neatkarīgi no tā, ko tās pašas norāda."
 
 #. i18n: ectx: label, entry (QuotedText3), group (Reader)
 #: settings/messagecore.kcfg:28
@@ -317,7 +317,7 @@ msgstr "Šī ir krāsa, kas tiek izmantota pirmā līmeņa citētam tekstam"
 #: settings/messagecore.kcfg:41
 #, kde-format
 msgid "Display Own Identity"
-msgstr "Parādīt paša identitāti"
+msgstr "Rādīt savu identitāti"
 
 #. i18n: ectx: label, entry (ReplaceReplyPrefix), group (Composer)
 #: settings/messagecore.kcfg:49
@@ -338,8 +338,7 @@ msgid ""
 "The maximum size in bits that email attachments are allowed to have (-1 for "
 "no limit)"
 msgstr ""
-"Maksimālais izmērs bitos, kas ir atļauti e-pasta piesaistnei (-1 nozīmē "
-"neierobežotu)"
+"E-pasta pielikumu maksimālais atļautais izmērs bitos (-1 — bez ierobežojuma)"
 
 #: utils/dateformatter.cpp:167
 #, kde-format

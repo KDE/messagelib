@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@algorego.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:16+0000\n"
-"PO-Revision-Date: 2025-06-21 13:08+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -93,7 +94,7 @@ msgstr "Iekapsulēta vēstule"
 
 #: messagepartthemes/default/templates/encapsulatedrfc822messagepart.html:19
 msgid "End of encapsulated message"
-msgstr "Iekapsulētās daļas beigas"
+msgstr "Iekapsulētās vēstules beigas"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:3
 msgid "This message is encrypted."
@@ -105,15 +106,15 @@ msgstr "Atšifrēt vēstuli"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:14
 msgid "Please wait while the message is being decrypted..."
-msgstr "Uzgaidiet, šifrē vēstuli..."
+msgstr "Uzgaidiet, kamēr vēstule tiek atšifrēta..."
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:18
 msgid "The message is encrypted for the following keys:"
-msgstr "Vēstule ir šifrēta sekojošām atslēgām:"
+msgstr "Vēstule ir šifrēta šīm atslēgām:"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:20
 msgid "Hide Details"
-msgstr "Slēpt informāciju"
+msgstr "Slēpt sīkāku informāciju"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:27
 #: messagepartthemes/default/templates/encryptedmessagepart.html:69
@@ -124,7 +125,7 @@ msgstr "nezināma atslēga"
 #, kde-format
 msgctxt "Compliance: status/type of compliance"
 msgid "Compliance: %1"
-msgstr "Saderība: %1"
+msgstr "Atbilstība: %1"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:38
 #, kde-format
@@ -138,7 +139,7 @@ msgstr "Šifrēta vēstule"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:43
 msgid "Show Details"
-msgstr "Rādīt informāciju"
+msgstr "Rādīt sīkāku informāciju"
 
 #: messagepartthemes/default/templates/encryptedmessagepart.html:48
 msgid "Encrypted message (decryption not possible)"
@@ -172,8 +173,9 @@ msgid ""
 "clicking here</a>."
 msgstr ""
 "<b>Piezīme:</b> šī ir HTML vēstule. Drošības apsvērumu dēļ tiek rādīts tikai "
-"neapstrādāts HTML pirmkods. Ja uzticaties vēstules sūtītājam, varat pārslēgt "
-"uz formatētu HTML skatu, <a href=\"kmail:loadExternal\">nospiežot šeit</a>."
+"neapstrādāts HTML kods. Ja uzticaties šīs vēstules sūtītājam, varat ieslēgt "
+"formatētu HTML attēlošanu šai vēstulei, <a href='kmail:"
+"showHTML'>noklikšķinot šeit</a>."
 
 #: messagepartthemes/default/templates/htmlmessagepart.html:12
 msgid ""
@@ -182,14 +184,14 @@ msgid ""
 "trust the sender of this message then you can load the external references "
 "for this message <a href='kmail:loadExternal'>by clicking here</a>."
 msgstr ""
-"<b>Piezīme:</b> šī HTML vēstule var saturēt ārējas norādes uz attēliem un "
-"citām lietām. Drošības un privātuma apsvērumu dēļ tās netika ielādētas. Ja "
-"uzticaties vēstules sūtītājam, varat ielādēt vēstules ārējās norādes, <a "
-"href=\"kmail:loadExternal\">nospiežot šeit</a>."
+"<b>Piezīme:</b> šī HTML vēstule var saturēt ārējas atsauces uz attēliem u. "
+"c. Drošības un privātuma apsvērumu dēļ ārējās atsauces netiek ielādētas. Ja "
+"uzticaties šīs vēstules sūtītājam, varat ielādēt šīs vēstules ārējās "
+"atsauces, <a href='kmail:loadExternal'>noklikšķinot šeit</a>."
 
 #: messagepartthemes/default/templates/signedmessagepart.html:5
 msgid "Please wait while the signature is being verified..."
-msgstr "Uzgaidiet, pārbauda parakstu..."
+msgstr "Uzgaidiet, kamēr paraksts tiek pārbaudīts..."
 
 #: messagepartthemes/default/templates/signedmessagepart.html:17
 msgid "End of signed message"
@@ -228,12 +230,12 @@ msgstr[2] "Dzēst atslēgu"
 #: dkim-verify/dkimmanageruleswidget.cpp:225
 #, kde-format
 msgid "Delete All"
-msgstr "Dzēstu visu"
+msgstr "Dzēst visu"
 
 #: dkim-verify/dkimmanagerkeytreeview.cpp:96
 #, kde-format
 msgid "Do you want to delete all keys?"
-msgstr "Vai tiešām vēlaties dzēst visas atslēgas?"
+msgstr "Vai vēlaties dzēst visas atslēgas?"
 
 #: dkim-verify/dkimmanagerkeytreeview.cpp:97
 #, kde-format
@@ -260,7 +262,7 @@ msgstr "Var parakstīt"
 #: dkim-verify/dkimmanagerulescombobox.cpp:22
 #, kde-format
 msgid "Ignore if not signed"
-msgstr "Ignorēt, ja nav parakstīta"
+msgstr "Ignorēt, ja nav parakstīts"
 
 #: dkim-verify/dkimmanagerulesdialog.cpp:34
 #, kde-format
@@ -324,7 +326,7 @@ msgstr "Aktīvs"
 #: dkim-verify/dkimmanageruleswidget.cpp:75
 #, kde-format
 msgid "List-ID"
-msgstr "Parādīt ID"
+msgstr "List-ID"
 
 #: dkim-verify/dkimmanageruleswidget.cpp:75
 #, kde-format
@@ -356,7 +358,7 @@ msgstr "Pievienot..."
 #: remote-content/remotecontentconfigurewidget.cpp:86
 #, kde-format
 msgid "Modify..."
-msgstr "Rediģēt..."
+msgstr "Mainīt..."
 
 #: dkim-verify/dkimmanageruleswidget.cpp:207
 #, kde-format
@@ -372,7 +374,7 @@ msgstr "Noņemt noteikumu"
 #: dkim-verify/dkimmanageruleswidget.cpp:213
 #, kde-format
 msgid "Do you want to delete this rule?"
-msgstr "Vai tiešām vēlaties noņemt šo noteikumu?"
+msgstr "Vai vēlaties dzēst šo noteikumu?"
 
 #: dkim-verify/dkimmanageruleswidget.cpp:214
 #: remote-content/remotecontentconfigurewidget.cpp:93
@@ -384,7 +386,7 @@ msgstr "Dzēst noteikumu"
 #: dkim-verify/dkimmanageruleswidget.cpp:227
 #, kde-format
 msgid "Do you want to delete all the rules?"
-msgstr "Vai tiešām vēlaties dzēst visus noteikumus?"
+msgstr "Vai vēlaties dzēst visus noteikumus?"
 
 #: dkim-verify/dkimmanageruleswidget.cpp:228
 #, kde-format
@@ -402,7 +404,7 @@ msgstr "Pievienot noteikumu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Modify Rule"
-msgstr "Rediģēt noteikumu"
+msgstr "Mainīt noteikumu"
 
 #: dkim-verify/dkimrulewidget.cpp:21
 #, kde-format
@@ -418,7 +420,7 @@ msgstr "Domēns:"
 #: dkim-verify/dkimrulewidget.cpp:44 header/grantleeheaderformatter.cpp:191
 #, kde-format
 msgid "List-Id:"
-msgstr "Parādīts ID:"
+msgstr "List-Id:"
 
 #: dkim-verify/dkimrulewidget.cpp:48 header/grantleeheaderformatter.cpp:278
 #, kde-format
@@ -489,22 +491,22 @@ msgstr "DKIM: nav parakstīts"
 #: dkim-verify/dkimwidgetinfo.cpp:119
 #, kde-format
 msgid "DKIM: Should Be Signed by %1"
-msgstr "DKIM: jāparaksta „%1“"
+msgstr "DKIM: jābūt parakstītam ar %1"
 
 #: dkim-verify/dkimwidgetinfo.cpp:135
 #, kde-format
 msgid "Body Hash was corrupted."
-msgstr "Pamatteksta jaucējkods ir bojāts."
+msgstr "Pamatteksta jaucējvērtība ir bojāta."
 
 #: dkim-verify/dkimwidgetinfo.cpp:138
 #, kde-format
 msgid "The domain doesn't exist."
-msgstr "Domēns neeksistē."
+msgstr "Domēns nepastāv."
 
 #: dkim-verify/dkimwidgetinfo.cpp:141
 #, kde-format
 msgid "Missing header From."
-msgstr "Trūkst galvenes „No“."
+msgstr "Trūkst galvenes „From“."
 
 #: dkim-verify/dkimwidgetinfo.cpp:144
 #, kde-format
@@ -519,7 +521,7 @@ msgstr "Nederīga vaicājuma metode."
 #: dkim-verify/dkimwidgetinfo.cpp:150
 #, kde-format
 msgid "Invalid header canonicalization."
-msgstr "Nederīga galvenas kanoniskošana."
+msgstr "Nederīga galvenes kanoniskošana."
 
 #: dkim-verify/dkimwidgetinfo.cpp:153
 #, kde-format
@@ -529,7 +531,7 @@ msgstr "Nederīga pamatteksta kanoniskošana."
 #: dkim-verify/dkimwidgetinfo.cpp:156
 #, kde-format
 msgid "Unknown Body Hash Algorithm."
-msgstr "Nezināms pamatteksta jaucējkoda algoritms"
+msgstr "Nezināms pamatteksta jaucējvērtības algoritms."
 
 #: dkim-verify/dkimwidgetinfo.cpp:159
 #, kde-format
@@ -549,12 +551,12 @@ msgstr "Paraksts ir pārāk liels."
 #: dkim-verify/dkimwidgetinfo.cpp:168
 #, kde-format
 msgid "Hash Algorithm is unsupported."
-msgstr "Jaucējkoda algoritms nav atbalstīts"
+msgstr "Jaucējvērtības algoritms nav atbalstīts."
 
 #: dkim-verify/dkimwidgetinfo.cpp:171
 #, kde-format
 msgid "Public key is too small."
-msgstr "Publiskā atslēga ir pārāk maza"
+msgstr "Publiskā atslēga ir pārāk maza."
 
 #: dkim-verify/dkimwidgetinfo.cpp:174
 #, kde-format
@@ -565,8 +567,8 @@ msgstr "Nav iespējams pārbaudīt parakstu."
 #, kde-format
 msgid "AUID must be in the same domain as SDID (s-flag set in key record)."
 msgstr ""
-"AUID jābūt tajā pašā domēnā, kur SDID („s“ karodziņš ir iestatīts atslēgas "
-"ierakstā)"
+"AUID jābūt tajā pašā domēnā, kur SDID (atslēgas ierakstā iestatīts karogs "
+"„s“)."
 
 #: dkim-verify/dkimwidgetinfo.cpp:180
 #, kde-format
@@ -581,12 +583,12 @@ msgstr "Nav iespējams lejupielādēt atslēgu."
 #: dkim-verify/dkimwidgetinfo.cpp:186 dkim-verify/dkimwidgetinfo.cpp:210
 #, kde-format
 msgid "Hash Algorithm unsafe (sha1)"
-msgstr "Jaucējkoda algoritms nav drošs (sha1)"
+msgstr "Jaucējvērtības algoritms nav drošs (sha1)"
 
 #: dkim-verify/dkimwidgetinfo.cpp:189
 #, kde-format
 msgid "AUID is not in a subdomain of SDID"
-msgstr "AUID nav SDID apakšdomēns"
+msgstr "AUID nav SDID apakšdomēnā"
 
 #: dkim-verify/dkimwidgetinfo.cpp:192
 #, kde-format
@@ -682,12 +684,12 @@ msgstr "Sūtītājs:"
 #: header/grantleeheaderformatter.cpp:282
 #, kde-format
 msgid "resent from:"
-msgstr "atkārtoti sūtīt no:"
+msgstr "atkārtoti nosūtīts no:"
 
 #: header/grantleeheaderformatter.cpp:284
 #, kde-format
 msgid "resent to:"
-msgstr "atkārtoti sūtīt uz:"
+msgstr "atkārtoti nosūtīts uz:"
 
 #: header/grantleeheaderformatter.cpp:400
 #, kde-format
@@ -718,7 +720,7 @@ msgstr "[vcard]"
 #: header/grantleeheaderformatter.cpp:554
 #, kde-format
 msgid "Attachments:"
-msgstr "Piesaistnes:"
+msgstr "Pielikumi:"
 
 #: header/grantleeheaderformatter.cpp:580
 #, kde-format
@@ -740,11 +742,11 @@ msgid ""
 "Probability=%2\n"
 "Confidence=%4"
 msgstr ""
-"%1% mēstules varbūtība, pārliecība ir %3%.\n"
+"%1% varbūtība, ka tā ir mēstule, ar ticamību %3%.\n"
 "\n"
 "Pilna atskaite:\n"
 "Varbūtība=%2\n"
-"Pārliecība=%4"
+"Ticamība=%4"
 
 #: header/headerstyle_util.cpp:157
 #, kde-format
@@ -754,7 +756,7 @@ msgid ""
 "Full report:\n"
 "Probability=%2"
 msgstr ""
-"%1% varbūtība, ka mēstule.\n"
+"%1% varbūtība, ka tā ir mēstule.\n"
 "\n"
 "Pilna atskaite:\n"
 "Varbūtība=%2"
@@ -787,7 +789,7 @@ msgstr "Slieksni neizdevās izgūt no vēstules galvenes"
 #: header/headerstyle_util.cpp:181
 #, kde-format
 msgid "Error evaluating spam score"
-msgstr "Kļūda aprēķinot mēstules punktus"
+msgstr "Kļūda, novērtējot mēstules punktus"
 
 #: header/headerstyle_util.cpp:186
 #, kde-format
@@ -865,13 +867,13 @@ msgstr "Sūtīt"
 #, kde-format
 msgctxt "@action"
 msgid "Send Deny"
-msgstr "Sūtīšana noraidīta"
+msgstr "Sūtīt atteikumu"
 
 #: remote-content/remotecontentconfiguredialog.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Remote Content"
-msgstr "Konfigurēt tiešsaistes saturu"
+msgstr "Konfigurēt attālo saturu"
 
 #: remote-content/remotecontentconfigurewidget.cpp:55
 #, kde-format
@@ -887,18 +889,18 @@ msgstr "Vai tiešām vēlaties dzēst noteikumu „%1“?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Remote Content"
-msgstr "Rediģēt tiešsaistes saturu"
+msgstr "Rediģēt attālo saturu"
 
 #: remote-content/remotecontentconfigurewidget.cpp:126
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Remote Content"
-msgstr "Pievienot tiešsaistes saturu"
+msgstr "Pievienot attālo saturu"
 
 #: remote-content/remotecontentconfigurewidget.cpp:135
 #, kde-format
 msgid "An entry already defines this url. Please modify it."
-msgstr "Pievienotais ierakst jau nosaka šo URL. Rediģējiet to."
+msgstr "Šis URL jau ir definēts citā ierakstā. Rediģējiet to."
 
 #: remote-content/remotecontentconfigurewidget.cpp:135
 #, kde-format
@@ -914,7 +916,7 @@ msgstr "Konfigurēt"
 #: remote-content/remotecontentmenu.cpp:21
 #, kde-format
 msgid "Remote Content"
-msgstr "Tiešsaistes saturs"
+msgstr "Attālais saturs"
 
 #: remote-content/remotecontentmenu.cpp:52
 #, kde-format
@@ -924,7 +926,7 @@ msgstr "Autorizēt %1"
 #: remote-content/remotecontentmenu.cpp:60
 #, kde-format
 msgid "Authorize all Urls"
-msgstr "Autorizēt visas URL"
+msgstr "Autorizēt visus URL"
 
 #: remote-content/remotecontentstatustypecombobox.cpp:12
 #, kde-format
@@ -946,14 +948,14 @@ msgstr "Domēns:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: scamdetection/scamdetectionwarningwidget.cpp:36
 #, kde-format
 msgid "This message may be a scam. <a href=\"scamdetails\">(Details...)</a>"
 msgstr ""
-"Šis vēstule izskatās krāpnieciska. <a href=\"scamdetails\">(Informācija...)</"
-"a>"
+"Šī vēstule var būt krāpnieciska. <a href=\"scamdetails\">(Sīkāka "
+"informācija...)</a>"
 
 #: scamdetection/scamdetectionwarningwidget.cpp:41
 #, kde-format
@@ -965,7 +967,7 @@ msgstr "Pārvietot uz atkritni"
 #, kde-format
 msgctxt "@action"
 msgid "I confirm it's not a scam"
-msgstr "Apstiprinu, ka tā nav krāpnieciska"
+msgstr "Apstiprinu, ka tā nav krāpšana"
 
 #: scamdetection/scamdetectionwarningwidget.cpp:50
 #, kde-format
@@ -987,9 +989,8 @@ msgid ""
 "points to '%2'. This is often the case in scam emails to mislead the "
 "recipient"
 msgstr ""
-"Šī vēstule satur saiti, kura tekstā ir norādīta kā „%1“, bet faktiski aizved "
-"uz „%2“. Šādi krāpnieki bieži dara krāpnieciskās vēstulēs, lai maldinātu "
-"saņēmēju."
+"Šī vēstule satur saiti, kas tekstā izskatās kā „%1“, bet faktiski norāda uz "
+"„%2“. Tā bieži notiek krāpnieciskās vēstulēs, lai maldinātu saņēmēju"
 
 #: scamdetection/scamdetectionwebengine.cpp:156
 #, kde-format
@@ -998,9 +999,9 @@ msgid ""
 "instead of a typical textual website address. This is often the case in scam "
 "emails."
 msgstr ""
-"Šī vēstule satur saiti, kas norāda uz skaitliski izteiktu IP adresi (%1), "
-"bet ne tipiski norādītu teksta veida tīmekļa vietnes adresi. Šādi krāpnieki "
-"bieži dara krāpnieciskās vēstulēs."
+"Šī vēstule satur saiti, kas norāda uz skaitlisku IP adresi (%1), nevis uz "
+"parastu teksta veida tīmekļa vietnes adresi. Tā bieži notiek krāpnieciskās "
+"vēstulēs."
 
 #: scamdetection/scamdetectionwebengine.cpp:163
 #, kde-format
@@ -1009,8 +1010,8 @@ msgid ""
 "instead of a typical textual website address. This is often the case in scam "
 "emails."
 msgstr ""
-"Šī vēstule satur saiti, kas norāda uz heksadecimālu IP adresi (%1), bet ne "
-"tipisku teksta veida vietnes adresi. Šādi krāpnieki bieži dara krāpnieciskās "
+"Šī vēstule satur saiti, kas norāda uz heksadecimālu IP adresi (%1), nevis uz "
+"parastu teksta veida tīmekļa vietnes adresi. Tā bieži notiek krāpnieciskās "
 "vēstulēs."
 
 #: scamdetection/scamdetectionwebengine.cpp:169
@@ -1024,14 +1025,13 @@ msgid ""
 "This email contains a link (%1) which contains multiple http://. This is "
 "often the case in scam emails."
 msgstr ""
-"Šī vēstule satur saiti (%1) ar vairākiem „http://“. Tā tas bieži ir "
-"krāpnieciskos e-pastos."
+"Šī vēstule satur saiti (%1), kurā ir vairāki „http://“. Tā bieži notiek "
+"krāpnieciskās vēstulēs."
 
 #: scamdetection/scamdetectionwebengine.cpp:185
 #, kde-format
 msgid "This email contains a shorturl (%1). It can redirect to another server."
-msgstr ""
-"Šī vēstule satur saiti (%1). Tā var apmeklētāju pāradresēt uz citu serveri."
+msgstr "Šī vēstule satur īsinātu URL (%1). Tas var pāradresēt uz citu serveri."
 
 #: scamdetection/scamdetectionwebengine.cpp:258
 #, kde-format
@@ -1040,31 +1040,35 @@ msgid ""
 "but make it look different from the address it really points to. This is "
 "often the case in scam emails."
 msgstr ""
+"Šīs saites tekstā ir neredzamas rakstzīmes, kas netiek attēlotas, bet liek "
+"tai izskatīties citādi nekā adrese, uz kuru tā patiesībā norāda. Tā bieži "
+"notiek krāpnieciskās vēstulēs."
 
 #: scamdetection/scamdetectionwebengine.cpp:264
 #, kde-format
 msgid "Message contains form element. This is often the case in scam emails."
-msgstr "Vēstule satur formas elementu. Tā bieži notiek krāpnieciskos e-pastos."
+msgstr ""
+"Vēstule satur veidlapas elementu. Tā bieži notiek krāpnieciskās vēstulēs."
 
 #: scamdetection/scamdetectionwebengine.cpp:268
 #, kde-format
 msgid "Details:"
-msgstr "Informācija:"
+msgstr "Sīkāka informācija:"
 
 #: scamdetection/scamexpandurljob.cpp:52
 #, kde-format
 msgid "No network connection detected, we cannot expand url."
-msgstr "Nav atrasts tīkla savienojums, tāpēc adresi nevar paplašināt."
+msgstr "Nav konstatēts tīkla savienojums, tāpēc URL nevar izvērst."
 
 #: scamdetection/scamexpandurljob.cpp:86 scamdetection/scamexpandurljob.cpp:92
 #, kde-format
 msgid "Impossible to expand '%1'."
-msgstr "Nav iespējams paplašināt „%1“."
+msgstr "Nav iespējams izvērst „%1“."
 
 #: scamdetection/scamexpandurljob.cpp:90
 #, kde-format
 msgid "Short url '%1' redirects to '%2'."
-msgstr "Īsā saita „%1“ pāradresē uz „%2“."
+msgstr "Īsais URL „%1“ pāradresē uz „%2“."
 
 #. i18n: ectx: label, entry (PrintSelectedText), group (Print)
 #: settings/messageviewer.kcfg:7
@@ -1079,8 +1083,7 @@ msgid ""
 "Respect expand/collapse quote mark which is defined in settings during "
 "printing."
 msgstr ""
-"Drukājot respektēt izvēršanas/sakļaušanas citēšanas zīmi, kas ir noteikta "
-"iestatījumos."
+"Drukājot ievērot iestatījumos definētās citātu izvēršanas/sakļaušanas zīmes."
 
 #. i18n: ectx: label, entry (PrintBackgroundColorImages), group (Print)
 #: settings/messageviewer.kcfg:15
@@ -1120,19 +1123,19 @@ msgstr "Nosaka drukāšanai izmantoto fontu"
 #: settings/messageviewer.kcfg:42
 #, kde-format
 msgid "Check if url can be a phishing"
-msgstr "Pārbauda, vai URL varētu būt saistīta ar pikšķerēšanu"
+msgstr "Pārbaudīt, vai URL var būt pikšķerēšana"
 
 #. i18n: ectx: label, entry (CloseAfterReplyOrForward), group (Reader)
 #: settings/messageviewer.kcfg:48
 #, kde-format
 msgid "Close message window after replying or forwarding"
-msgstr "Aizver vēstules logu pēc atbildēšanas vai pārsūtīšanas"
+msgstr "Aizvērt vēstules logu pēc atbildēšanas vai pārsūtīšanas"
 
 #. i18n: ectx: label, entry (ShowExpandQuotesMark), group (Reader)
 #: settings/messageviewer.kcfg:62
 #, kde-format
 msgid "Show expand/collapse quote marks"
-msgstr "Rādīt citātu izvēršanas/savēršanas zīmes"
+msgstr "Rādīt citātu izvēršanas/sakļaušanas zīmes"
 
 #. i18n: ectx: whatsthis, entry (ShowExpandQuotesMark), group (Reader)
 #: settings/messageviewer.kcfg:63
@@ -1141,8 +1144,8 @@ msgid ""
 "Enable this option to show different levels of quoted text. Disable to hide "
 "the levels of quoted text."
 msgstr ""
-"Ieslēdziet šo, lai parādītu citātus vairākos līmeņos. Atslēdziet, lai slēptu "
-"citēšanas līmeņus."
+"Ieslēdziet šo opciju, lai rādītu dažādus citētā teksta līmeņus. Izslēdziet, "
+"lai slēptu citētā teksta līmeņus."
 
 #. i18n: ectx: label, entry (CollapseQuoteLevelSpin), group (Reader)
 #: settings/messageviewer.kcfg:66
@@ -1154,7 +1157,7 @@ msgstr "Automātiskās sakļaušanas līmenis:"
 #: settings/messageviewer.kcfg:73
 #, kde-format
 msgid "Reduce font size for quoted text"
-msgstr "Samaināt citētā teksta fonta izmēru"
+msgstr "Samazināt citētā teksta fonta izmēru"
 
 #. i18n: ectx: whatsthis, entry (ShrinkQuotes), group (Reader)
 #: settings/messageviewer.kcfg:74
@@ -1203,19 +1206,19 @@ msgstr "Cik daudz no galvenes ir parādāms"
 #: settings/messageviewer.kcfg:111
 #, kde-format
 msgid "Prefer HTML to plain text"
-msgstr "Dot priekšroku HTML"
+msgstr "Dot priekšroku HTML, nevis vienkāršam tekstam"
 
 #. i18n: ectx: label, entry (htmlLoadExternal), group (Reader)
 #: settings/messageviewer.kcfg:115
 #, kde-format
 msgid "Allow messages to load external references from the Internet"
-msgstr "Atļaut vēstulēm ielādēt ārējas saites no Interneta"
+msgstr "Atļaut vēstulēm ielādēt ārējas atsauces no interneta"
 
 #. i18n: ectx: label, entry (attachmentStrategy), group (Reader)
 #: settings/messageviewer.kcfg:119
 #, kde-format
 msgid "How attachments are shown"
-msgstr "Kā parādāmas piesaistnes"
+msgstr "Kā rādīt pielikumus"
 
 #. i18n: ectx: label, entry (RecycleQuoteColors), group (Reader)
 #: settings/messageviewer.kcfg:123
@@ -1227,7 +1230,7 @@ msgstr "Nosaka, vai citēšanas krāsu atkal izmantot aiz trešā līmeņa"
 #: settings/messageviewer.kcfg:127
 #, kde-format
 msgid "Activate Access Key"
-msgstr "Aktivēt piekļuves atslēgu"
+msgstr "Aktivizēt piekļuves taustiņu"
 
 #. i18n: ectx: label, entry (ScamDetectionEnabled), group (Reader)
 #: settings/messageviewer.kcfg:131
@@ -1236,14 +1239,14 @@ msgid ""
 "KMail can analyze messages for suspected email scams by looking for common "
 "techniques used to deceive you"
 msgstr ""
-"„KMail“ var analizēt vēstules, meklējot aizdomīgas vēstules pēc tām "
-"raksturīgām krāpnieciskām metodēm"
+"„KMail“ var analizēt vēstules, meklējot iespējamu e-pasta krāpšanu pēc bieži "
+"izmantotiem maldināšanas paņēmieniem"
 
 #. i18n: ectx: label, entry (ScamDetectionWhiteList), group (Reader)
 #: settings/messageviewer.kcfg:135
 #, kde-format
 msgid "List of emails in scam white list"
-msgstr "Atļauto e-pasta adrešu saraksts"
+msgstr "Krāpšanas pārbaudes atļauto e-pasta adrešu saraksts"
 
 #. i18n: ectx: label, entry (MailTrackingUrlEnabled), group (Reader)
 #: settings/messageviewer.kcfg:139
@@ -1255,13 +1258,13 @@ msgstr "Meklēt e-pastu vēstulēs izsekošanas URL"
 #: settings/messageviewer.kcfg:145
 #, kde-format
 msgid "Do not send MDNs in response to encrypted messages"
-msgstr "Nesūtīt saņemšanas paziņojumus par saņemtām šifrētām vēstulēm"
+msgstr "Nesūtīt MDN kā atbildi uz šifrētām vēstulēm"
 
 #. i18n: ectx: label, entry (LegacyMangleFromToHeaders), group (Invitations)
 #: settings/messageviewer.kcfg:165
 #, kde-format
 msgid "Mangle From:/To: headers in replies to replies"
-msgstr "Apmainīt No:/Kam: galvenes, atbildot uz atbildēm"
+msgstr "Mainīt No:/Kam: galvenes atbildēs uz atbildēm"
 
 #. i18n: ectx: whatsthis, entry (LegacyMangleFromToHeaders), group (Invitations)
 #: settings/messageviewer.kcfg:166
@@ -1272,15 +1275,15 @@ msgid ""
 "problems with Outlook users not being able to get your replies, try setting "
 "this option."
 msgstr ""
-"Microsoft Outlook ir daudz trūkumu iCalendar standarta realizācijā, šī "
-"iespēja apiet vienu no tiem. Ja jums ir problēmas sarakstoties ar Outlook "
-"lietotājiem, kas nesaņem jūsu atbildes, mēģiniet ieslēgt šo iespēju."
+"„Microsoft Outlook“ iCalendar standarta realizācijā ir vairāki trūkumi; šī "
+"opcija apiet vienu no tiem. Ja „Outlook“ lietotāji nesaņem jūsu atbildes, "
+"mēģiniet ieslēgt šo opciju."
 
 #. i18n: ectx: label, entry (LegacyBodyInvites), group (Invitations)
 #: settings/messageviewer.kcfg:170
 #, kde-format
 msgid "Send groupware invitations in the mail body"
-msgstr "Sūtīt grupdarba ielūgumus pasta tekstā"
+msgstr "Sūtīt grupprogrammatūras ielūgumus vēstules tekstā"
 
 #. i18n: ectx: whatsthis, entry (LegacyBodyInvites), group (Invitations)
 #: settings/messageviewer.kcfg:171
@@ -1291,15 +1294,15 @@ msgid ""
 "problems with Outlook users not being able to get your invitations, try "
 "setting this option."
 msgstr ""
-"Microsoft Outlook ir daudz trūkumu iCalendar standarta realizācijā, šī "
-"iespēja apiet vienu no tiem. Ja jums ir problēmas ka Outlook lietotāji "
-"nesaņem jūsu ielūgumus, mēģiniet ieslēgt šo iespēju."
+"„Microsoft Outlook“ iCalendar standarta realizācijā ir vairāki trūkumi; šī "
+"opcija apiet vienu no tiem. Ja „Outlook“ lietotāji nesaņem jūsu ielūgumus, "
+"mēģiniet ieslēgt šo opciju."
 
 #. i18n: ectx: label, entry (ExchangeCompatibleInvitations), group (Invitations)
 #: settings/messageviewer.kcfg:175
 #, kde-format
 msgid "Exchange-compatible invitation naming"
-msgstr "Ar Exchange savietojami ielūgumu nosaukumi"
+msgstr "Ar Exchange saderīgi ielūgumu nosaukumi"
 
 #. i18n: ectx: whatsthis, entry (ExchangeCompatibleInvitations), group (Invitations)
 #: settings/messageviewer.kcfg:176
@@ -1310,15 +1313,16 @@ msgid ""
 "Turn this option on to send groupware invitations in a way that Microsoft "
 "Exchange understands."
 msgstr ""
-"Microsoft Outlook, strādājot kopā ar Microsoft Exchange server, ir problēmas "
-"saprast standartiem atbilstošu grupdarba e-pastu. Ieslēdziet šo iespēju, lai "
-"sūtītu grupdarba ielūgumus tā, ka Microsoft Exchange tos saprot."
+"„Microsoft Outlook“, ja to izmanto kopā ar „Microsoft Exchange“ serveri, "
+"slikti saprot standartiem atbilstošu grupprogrammatūras e-pastu. Ieslēdziet "
+"šo opciju, lai sūtītu grupprogrammatūras ielūgumus tā, lai „Microsoft "
+"Exchange“ tos saprastu."
 
 #. i18n: ectx: label, entry (AutomaticSending), group (Invitations)
 #: settings/messageviewer.kcfg:180
 #, kde-format
 msgid "Automatic invitation sending"
-msgstr "Automātiska ielūgumu izstūtīšana"
+msgstr "Automātiska ielūgumu izsūtīšana"
 
 #. i18n: ectx: whatsthis, entry (AutomaticSending), group (Invitations)
 #: settings/messageviewer.kcfg:181
@@ -1330,10 +1334,11 @@ msgid ""
 "text in the composer window is in iCalendar syntax, and you should not try "
 "modifying it by hand."
 msgstr ""
-"Ja šis ir ieslēgts, jūs neredzēsiet vēstules rakstīšanas logu. Tā vietā visi "
-"ielūgumu tiks nosūtīti automātiski. Ja jūs vēlaties redzēt vēstules saturu "
-"pirms tās nosūtīšanas, varat atslēgt šo. Bet, ņemiet vērā, ka vēstules "
-"teksts ir iCalendar sintaksē un jums nevajadzētu to labot ar roku."
+"Ja tas ir atzīmēts, jūs neredzēsiet vēstules rakstīšanas logu. Tā vietā "
+"visas ielūgumu vēstules tiks nosūtītas automātiski. Ja vēlaties redzēt "
+"vēstuli pirms tās nosūtīšanas, varat noņemt šo atzīmi. Taču ņemiet vērā, ka "
+"teksts rakstīšanas logā ir iCalendar sintaksē, un jums nevajadzētu mēģināt "
+"to mainīt ar roku."
 
 #. i18n: ectx: label, entry (DeleteInvitationEmailsAfterSendingReply), group (Invitations)
 #. i18n: ectx: property (text), widget (QCheckBox, mDeleteInvitations)
@@ -1349,8 +1354,8 @@ msgid ""
 "When this is checked, received invitation emails that have been replied to "
 "will be moved to the Trash folder, once the reply has been successfully sent."
 msgstr ""
-"Ja šis ir ieslēgts, saņemtie ielūgumi pēc atbildes nosūtīšanas tiks "
-"pārvietoti uz miskasti."
+"Ja tas ir atzīmēts, saņemtās ielūgumu vēstules, uz kurām ir atbildēts, pēc "
+"veiksmīgas atbildes nosūtīšanas tiks pārvietotas uz atkritni."
 
 #. i18n: ectx: label, entry (UseFixedFont), group (Composer)
 #: settings/messageviewer.kcfg:206 viewer/viewer_p.cpp:1528
@@ -1362,25 +1367,25 @@ msgstr "Lietot &fiksētu fontu"
 #: settings/messageviewer.kcfg:212
 #, kde-format
 msgid "The most recent selected folder used for Todo."
-msgstr "Uzdevumiem izmantota pēdējā atlasītā mape."
+msgstr "Pēdējā atlasītā mape, kas izmantota darāmajiem darbiem."
 
 #. i18n: ectx: whatsthis, entry (LastEventSelectedFolder), group (Event)
 #: settings/messageviewer.kcfg:218
 #, kde-format
 msgid "The most recent selected folder used for Event."
-msgstr "Notikumam izmantota pēdējā atlasītā mape."
+msgstr "Pēdējā atlasītā mape, kas izmantota notikumiem."
 
 #. i18n: ectx: whatsthis, entry (LastNoteSelectedFolder), group (Note)
 #: settings/messageviewer.kcfg:224
 #, kde-format
 msgid "The most recent selected folder used for Notes."
-msgstr "Piezīmēm izmantota pēdējā atlasītā mape."
+msgstr "Pēdējā atlasītā mape, kas izmantota piezīmēm."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: ui/invitationsettings.ui:17
 #, kde-format
 msgid "Groupware Compatibility && Legacy Options"
-msgstr "Grupprogrammatūras savietojamības un vecu versiju iespējas"
+msgstr "Grupprogrammatūras saderības un mantotās opcijas"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mLegacyMangleFromTo)
 #: ui/invitationsettings.ui:23
@@ -1389,14 +1394,14 @@ msgid ""
 "Turn this option on in order to make Outlook(tm) understand your answers to "
 "invitation replies"
 msgstr ""
-"Ieslēdziet šo iespēju, lai „Outlook“(tm) spētu saprast jūsu atbildes uz "
-"ielūgumu atbildēm"
+"Ieslēdziet šo opciju, lai „Outlook“(tm) saprastu jūsu atbildes uz ielūgumu "
+"atbildēm"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mLegacyMangleFromTo)
 #: ui/invitationsettings.ui:26
 #, kde-format
 msgid "&Mangle From:/To: headers in replies to invitations"
-msgstr "Ap&mainīt No:/Kam: galvenes, atbildot uz ielūgumiem"
+msgstr "&Mainīt No:/Kam: galvenes atbildēs uz ielūgumiem"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mLegacyBodyInvites)
 #: ui/invitationsettings.ui:33
@@ -1424,16 +1429,16 @@ msgid ""
 "Turn this option on to send groupware invitations in a way that Microsoft "
 "Exchange understands."
 msgstr ""
-"„Microsoft Outlook“, strādājot kopā ar „Microsoft Exchange“ serveri,\n"
-" ir problēmas saprast standartiem atbilstošu grupprogrammatūras e-pastu. \n"
-"Ieslēdziet šo iespēju, lai sūtītu grupprogrammatūras ielūgumus tā, ka "
-"„Microsoft Exchange“ tos saprot."
+"„Microsoft Outlook“, ja to izmanto kopā ar „Microsoft Exchange“ serveri,\n"
+"slikti saprot standartiem atbilstošu grupprogrammatūras e-pastu.\n"
+"Ieslēdziet šo opciju, lai sūtītu grupprogrammatūras ielūgumus tā, lai "
+"„Microsoft Exchange“ tos saprastu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExchangeCompatibleInvitations)
 #: ui/invitationsettings.ui:48
 #, kde-format
 msgid "Exchange-compatible invitation &naming"
-msgstr "Ar „Exchange“ savietojami ielūgumu &nosaukumi"
+msgstr "Ar „Exchange“ saderīgi ielūgumu &nosaukumi"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mAutomaticSending)
 #: ui/invitationsettings.ui:55
@@ -1442,8 +1447,8 @@ msgid ""
 "When this is on, the user will not see the mail composer window. Invitation "
 "mails are sent automatically."
 msgstr ""
-"Ja šis ir ieslēgts, netiks atvērts vēstules rakstīšanas logs. Ielūgums tiks "
-"nosūtīts automātiski."
+"Ja tas ir ieslēgts, lietotājs neredzēs vēstules rakstīšanas logu. Ielūgumu "
+"vēstules tiek nosūtītas automātiski."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mAutomaticSending)
 #: ui/invitationsettings.ui:58
@@ -1491,13 +1496,13 @@ msgstr "Skatītāja iestatījumi"
 #: ui/settings.ui:47
 #, kde-format
 msgid "O&verride character encoding:"
-msgstr "&Pārrakstīt rakstzīmju kodējumu:"
+msgstr "&Pārdefinēt rakstzīmju kodējumu:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AccessKeyEnabled)
 #: ui/settings.ui:79
 #, kde-format
 msgid "Enable access key"
-msgstr "Ieslēgt piekļuves atslēgu"
+msgstr "Ieslēgt piekļuves taustiņu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShrinkQuotes)
 #: ui/settings.ui:86
@@ -1527,7 +1532,7 @@ msgstr "&Minimālais fonta izmērs:"
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
-msgstr "Datne ar nosaukumu „%1“ jau pastāv. Vai vēlaties to pārrakstīt?"
+msgstr "Datne ar nosaukumu „%1“ jau pastāv. Vai tiešām vēlaties to pārrakstīt?"
 
 #: utils/messageviewerutil.cpp:123
 #, kde-format
@@ -1538,25 +1543,25 @@ msgstr "Vai pārrakstīt datni?"
 #: utils/messageviewerutil.cpp:156
 #, kde-format
 msgid "Save Attachments To"
-msgstr "Saglabāt piesaistnes uz"
+msgstr "Saglabāt pielikumus"
 
 #: utils/messageviewerutil.cpp:173
 #, kde-format
 msgctxt "filename for an unnamed attachment"
 msgid "attachment.1"
-msgstr "piesaistne.1"
+msgstr "pielikums.1"
 
 #: utils/messageviewerutil.cpp:179
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
-msgstr "Saglabāt piesaistni"
+msgstr "Saglabāt pielikumu"
 
 #: utils/messageviewerutil.cpp:203
 #, kde-format
 msgctxt "filename for the %1-th unnamed attachment"
 msgid "attachment.%1"
-msgstr "piesaistne.%1"
+msgstr "pielikums.%1"
 
 #: utils/messageviewerutil.cpp:302
 #, kde-format
@@ -1611,23 +1616,23 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving attachment"
-msgstr "Kļūda, saglabājot piesaistni"
+msgstr "Kļūda, saglabājot pielikumu"
 
 #: utils/messageviewerutil.cpp:401 utils/messageviewerutil.cpp:511
 #, kde-format, kde-kuit-format
 msgctxt "1 = error string"
 msgid "Could not create temporary file: <message>%1</message>"
-msgstr ""
+msgstr "Nevarēja izveidot pagaidu datni: <message>%1</message>"
 
 #: utils/messageviewerutil.cpp:416 utils/messageviewerutil.cpp:434
 #, kde-format
 msgid "Error saving attachment"
-msgstr "Kļūda, saglabājot piesaistni"
+msgstr "Kļūda, saglabājot pielikumu"
 
 #: utils/messageviewerutil.cpp:447
 #, kde-format
 msgid "Found no attachments to save."
-msgstr "Nav piesaistņu, ko saglabāt."
+msgstr "Nav atrasts neviens saglabājams pielikums."
 
 #: utils/messageviewerutil.cpp:463
 #, kde-format
@@ -1671,10 +1676,9 @@ msgid "File %1 could not be created."
 msgstr "Datni „%1“ neizdevās izveidot."
 
 #: utils/messageviewerutil.cpp:530
-#, fuzzy, kde-format
-#| msgid "We cannot save message."
+#, kde-format
 msgid "We cannot append message to mbox."
-msgstr "Nevaram saglabāt vēstuli."
+msgstr "Nevaram pievienot vēstuli mbox datnei."
 
 #: utils/messageviewerutil.cpp:530 utils/messageviewerutil.cpp:537
 #, kde-format
@@ -1698,8 +1702,7 @@ msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
 "the attachment were:"
 msgstr ""
-"Jūs izdzēsāt šīs vēstules piesaistni. Sākotnējās piesaistnes MIME galvenes "
-"bija:"
+"Jūs izdzēsāt šīs vēstules pielikumu. Pielikuma sākotnējās MIME galvenes bija:"
 
 #: viewer/mimeparttree/mimetreemodel.cpp:62
 #, kde-format
@@ -1740,7 +1743,7 @@ msgstr "Šai vēstulei ieslēgt HTML renderēšanu."
 #: viewer/urlhandlermanager.cpp:411 viewer/viewer_p.cpp:1597
 #, kde-format
 msgid "Load external references from the Internet for this message."
-msgstr "Ielādēt no interneta vēstules ārējās norādes."
+msgstr "Ielādēt šīs vēstules ārējās atsauces no interneta."
 
 #: viewer/urlhandlermanager.cpp:413
 #, kde-format
@@ -1750,7 +1753,7 @@ msgstr "Strādāt tiešsaistē."
 #: viewer/urlhandlermanager.cpp:415
 #, kde-format
 msgid "Make account online."
-msgstr "Kontam ieslēgt tiešsaisti"
+msgstr "Pārslēgt kontu tiešsaistē."
 
 #: viewer/urlhandlermanager.cpp:417
 #, kde-format
@@ -1785,12 +1788,12 @@ msgstr "Atvērt dokumentāciju"
 #: viewer/urlhandlermanager.cpp:464
 #, kde-format
 msgid "Expand all quoted text."
-msgstr "Izvērst visus citātus."
+msgstr "Izvērst visu citēto tekstu."
 
 #: viewer/urlhandlermanager.cpp:466
 #, kde-format
 msgid "Collapse quoted text."
-msgstr "Sakļaut citātu."
+msgstr "Sakļaut citēto tekstu."
 
 #: viewer/urlhandlermanager.cpp:492
 #, kde-format
@@ -1825,12 +1828,12 @@ msgstr "Adrese nokopēta starpliktuvē."
 #: viewer/urlhandlermanager.cpp:596
 #, kde-format
 msgid "Lookup the contact in KAddressbook"
-msgstr "Meklēt kontaktu „KAddressbook“"
+msgstr "Uzmeklēt kontaktu „KAddressbook“"
 
 #: viewer/urlhandlermanager.cpp:777
 #, kde-format
 msgid "Attachment: %1"
-msgstr "Piesaistne: %1"
+msgstr "Pielikums: %1"
 
 #: viewer/urlhandlermanager.cpp:780
 #, kde-format
@@ -1845,12 +1848,12 @@ msgstr "Iekapsulēta vēstule"
 #: viewer/urlhandlermanager.cpp:785
 #, kde-format
 msgid "Unnamed attachment"
-msgstr "Nenosaukta piesaistne"
+msgstr "Nenosaukts pielikums"
 
 #: viewer/urlhandlermanager.cpp:821
 #, kde-format
 msgid "Show GnuPG Audit Log for this operation"
-msgstr "Rādīt šīs darbības „GnuPG“ analīzes žurnālu"
+msgstr "Rādīt šīs darbības „GnuPG“ audita žurnālu"
 
 #: viewer/urlhandlermanager.cpp:859
 #, kde-format
@@ -1861,7 +1864,7 @@ msgstr "Atver URL..."
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Do you really want to execute <filename>%1</filename>?"
-msgstr "Vai tiešām gribat izpildīt <filename>%1</filename>?"
+msgstr "Vai tiešām vēlaties izpildīt <filename>%1</filename>?"
 
 #: viewer/urlhandlermanager.cpp:870
 #, kde-format
@@ -1872,7 +1875,7 @@ msgstr "Izpildīt"
 #: viewer/viewer.cpp:144
 #, kde-format
 msgid "Loading message..."
-msgstr "Ielādē vēstules..."
+msgstr "Ielādē vēstuli..."
 
 #: viewer/viewer_p.cpp:187
 #, kde-format
@@ -1880,7 +1883,7 @@ msgid ""
 "Stored DKIM key is different from the current one. Do you want to store this "
 "one too?"
 msgstr ""
-"Uzglabātā DKIM atslēga atšķiras no pašreizējās. Vai vēlaties uzglabāt arī šo?"
+"Saglabātā DKIM atslēga atšķiras no pašreizējās. Vai vēlaties saglabāt arī šo?"
 
 #: viewer/viewer_p.cpp:188
 #, kde-format
@@ -1892,20 +1895,22 @@ msgstr "Atslēga ir mainījusies"
 #, kde-format
 msgctxt "@action:button"
 msgid "Store"
-msgstr "Uzglabāt"
+msgstr "Saglabāt"
 
 #: viewer/viewer_p.cpp:362
 #, kde-format
 msgid ""
 "Deleting an attachment might invalidate any digital signature on this "
 "message."
-msgstr "Piesaistnes dzēšana var padarīt nederīgu šīs vēstules parakstu."
+msgstr ""
+"Pielikuma dzēšana var padarīt nederīgu jebkuru šīs vēstules digitālo "
+"parakstu."
 
 #: viewer/viewer_p.cpp:363 viewer/viewer_p.cpp:398
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachment"
-msgstr "Dzēst piesaistni"
+msgstr "Dzēst pielikumu"
 
 #: viewer/viewer_p.cpp:397
 #, kde-format
@@ -1913,8 +1918,7 @@ msgid ""
 "Deleting an attachment from an encrypted or old-style mailman message is not "
 "supported."
 msgstr ""
-"Piesaistnes dzēšana no šifrētas vai vecā stila e-pasta vēstules nav "
-"atbalstīta."
+"Pielikuma dzēšana no šifrētas vai vecā stila mailman vēstules nav atbalstīta."
 
 #: viewer/viewer_p.cpp:495 viewer/viewer_p.cpp:1710
 #, kde-format
@@ -1940,12 +1944,12 @@ msgstr "Kopēt"
 #: viewer/viewer_p.cpp:525 viewer/viewer_p.cpp:1724
 #, kde-format
 msgid "Delete Attachment"
-msgstr "Dzēst piesaistni"
+msgstr "Dzēst pielikumu"
 
 #: viewer/viewer_p.cpp:536
 #, kde-format
 msgid "Reply To Author"
-msgstr "&Atbildēt autoram"
+msgstr "Atbildēt autoram"
 
 #: viewer/viewer_p.cpp:544
 #, kde-format
@@ -1971,18 +1975,18 @@ msgstr "KDE e-pasta klients"
 #, kde-format
 msgctxt "@title:window"
 msgid "View Attachment: %1"
-msgstr "Skatīt piesaistni: %1"
+msgstr "Skatīt pielikumu: %1"
 
 #: viewer/viewer_p.cpp:1450
 #, kde-format
 msgctxt "View->"
 msgid "&Attachments"
-msgstr "&Piesaistnes"
+msgstr "&Pielikumi"
 
 #: viewer/viewer_p.cpp:1452
 #, kde-format
 msgid "Choose display style of attachments"
-msgstr "Izvēlieties piesaistņu attēlošanas stilu"
+msgstr "Izvēlieties pielikumu attēlošanas stilu"
 
 #: viewer/viewer_p.cpp:1455
 #, kde-format
@@ -1993,7 +1997,7 @@ msgstr "&Kā ikonas"
 #: viewer/viewer_p.cpp:1458
 #, kde-format
 msgid "Show all attachments as icons. Click to see them."
-msgstr "Rādīt visas piesaistnes kā ikonas. Jānospiež, lai tās redzētu."
+msgstr "Rādīt visus pielikumus kā ikonas. Noklikšķiniet, lai tos redzētu."
 
 #: viewer/viewer_p.cpp:1462
 #, kde-format
@@ -2004,7 +2008,7 @@ msgstr "&Viedi"
 #: viewer/viewer_p.cpp:1465
 #, kde-format
 msgid "Show attachments as suggested by sender."
-msgstr "Rādīt visas piesaistnes, kā to ir ieteicis sūtītājs."
+msgstr "Rādīt pielikumus tā, kā ieteicis sūtītājs."
 
 #: viewer/viewer_p.cpp:1469
 #, kde-format
@@ -2015,7 +2019,7 @@ msgstr "&Iekļauti"
 #: viewer/viewer_p.cpp:1472
 #, kde-format
 msgid "Show all attachments inline (if possible)"
-msgstr "Iekļaut piesaistnes vēstules tekstā (ja iespējams)"
+msgstr "Rādīt visus pielikumus iekļautus (ja iespējams)"
 
 #: viewer/viewer_p.cpp:1476
 #, kde-format
@@ -2026,7 +2030,7 @@ msgstr "&Slēpt"
 #: viewer/viewer_p.cpp:1479
 #, kde-format
 msgid "Do not show attachments in the message viewer"
-msgstr "Nerādīt piesaistnes vēstules skatītājā"
+msgstr "Nerādīt pielikumus vēstules skatītājā"
 
 #: viewer/viewer_p.cpp:1483
 #, kde-format
@@ -2037,7 +2041,7 @@ msgstr "Tikai galvenē"
 #: viewer/viewer_p.cpp:1486
 #, kde-format
 msgid "Show Attachments only in the header of the mail"
-msgstr "Rādīt piesaistnes tikai e-pasta galvenē"
+msgstr "Rādīt pielikumus tikai vēstules galvenē"
 
 #: viewer/viewer_p.cpp:1491
 #, kde-format
@@ -2097,7 +2101,7 @@ msgstr "&Saglabāt parādīšanas formātu"
 #, kde-format
 msgctxt "@action"
 msgid "&Reset Display Format"
-msgstr "&Atstatīt parādīšanas formātu"
+msgstr "&Atiestatīt parādīšanas formātu"
 
 #: viewer/viewer_p.cpp:1561
 #, kde-format
@@ -2126,7 +2130,7 @@ msgstr "Ritināt vēstuli lejup (vairāk)"
 #: viewer/viewer_p.cpp:1586
 #, kde-format
 msgid "Toggle HTML Display Mode"
-msgstr "Pārslēgt HMTL parādīšanas režīmu"
+msgstr "Pārslēgt HTML parādīšanas režīmu"
 
 #: viewer/viewer_p.cpp:1590
 #, kde-format
@@ -2175,7 +2179,7 @@ msgstr "Saglabāt &kā..."
 #: viewer/viewer_p.cpp:1715
 #, kde-format
 msgid "Save All Attachments..."
-msgstr "Saglabāt visas piesaistnes..."
+msgstr "Saglabāt visus pielikumus..."
 
 #: viewer/viewer_p.cpp:1956
 #, kde-format
@@ -2186,17 +2190,17 @@ msgstr "Tīkls nedarbojas."
 #, kde-format
 msgctxt "@title:window"
 msgid "Check Phishing URL"
-msgstr "Pārbaudīt URL pikšķerēšanu"
+msgstr "Pārbaudīt, vai URL nav pikšķerēšana"
 
 #: viewer/viewer_p.cpp:1959
 #, kde-format
 msgid "The URL %1 is not valid."
-msgstr "URL „%1“ nav derīga."
+msgstr "URL „%1“ nav derīgs."
 
 #: viewer/viewer_p.cpp:1979
 #, kde-format
 msgid "This web site is a malware, do you want to continue to show it?"
-msgstr "Šī tīmekļa vietne satur ļaunatūru, vai vēlaties to atvērt?"
+msgstr "Šī tīmekļa vietne satur ļaunatūru. Vai vēlaties turpināt to rādīt?"
 
 #: viewer/viewer_p.cpp:1980
 #, kde-format
@@ -2223,7 +2227,7 @@ msgstr "URL nokopēts starpliktuvē."
 #: viewer/viewer_p.cpp:2860
 #, kde-format
 msgid "Message loading failed: %1."
-msgstr "Vēstules ielādēšana neizdevās: %1"
+msgstr "Vēstules ielāde neizdevās: %1."
 
 #: viewer/viewer_p.cpp:2865
 #, kde-format
@@ -2237,14 +2241,14 @@ msgid ""
 "Open attachment <filename>%1</filename>?<nl/>Note that opening an attachment "
 "may compromise your system's security."
 msgstr ""
-"Vai atvērt piesaistni „<filename>%1</filename>“?<nl/>Ievērojiet, ka "
-"piesaistnes atvēršana var apdraudēt sistēmas drošumu."
+"Vai atvērt pielikumu <filename>%1</filename>?<nl/>Ņemiet vērā, ka pielikuma "
+"atvēršana var apdraudēt sistēmas drošību."
 
 #: widgets/attachmentdialog.cpp:35
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Attachment?"
-msgstr "Vai atvērt piesaistni?"
+msgstr "Vai atvērt pielikumu?"
 
 #: widgets/attachmentdialog.cpp:42
 #, kde-format
@@ -2306,7 +2310,8 @@ msgstr ""
 #: widgets/htmlstatusbar.cpp:139
 #, kde-format
 msgid "Click to toggle between HTML, plain text and calendar."
-msgstr "Spiediet, lai pārslēgtos starp HTML, vienkāršu tekstu un kalendāru."
+msgstr ""
+"Noklikšķiniet, lai pārslēgtos starp HTML, vienkāršu tekstu un kalendāru."
 
 #: widgets/invitationsettings.cpp:72
 #, kde-format
@@ -2320,13 +2325,13 @@ msgid ""
 ">People that have email programs that do understand invitations will still "
 "be able to work with this.</qt>"
 msgstr ""
-"<qt>Ielūgumus parasti nosūta kā vēstules piesaistnes. Šis slēdzis ļauj "
-"ielūgumu vēstules nosūtīt vēstules tekstā, bet ne piesaistnē. Tas ir "
-"nepieciešams, lai nosūtītu ielūgumus un atbildes uz „Microsoft Outlok“.<br /"
-">Bet, darot to, netiks nosūtīts programmām saprotams ielūguma apraksts, "
-"tāpēc cilvēkiem, kuru programmas nesaprot šādus ielūgumus, vēstules "
-"izskatīsies visai dīvaini.<br />Cilvēki, kuru programmas saprot šādus "
-"ielūgumus, joprojām spēs ar tiem strādāt.</qt>"
+"<qt>Ielūgumus parasti sūta kā vēstules pielikumus. Šis slēdzis liek ielūgumu "
+"vēstules sūtīt vēstules tekstā; tas ir nepieciešams, lai sūtītu ielūgumus un "
+"atbildes „Microsoft Outlook“.<br />Taču tad vairs netiek iekļauts aprakstošs "
+"teksts, ko pasta programmas var izlasīt; tāpēc cilvēkiem, kuru e-pasta "
+"programmas ielūgumus nesaprot, iegūtās vēstules izskatās ļoti dīvaini.<br /"
+">Cilvēki, kuru e-pasta programmas ielūgumus saprot, joprojām varēs ar tiem "
+"strādāt.</qt>"
 
 #: widgets/mailsourceviewtextbrowserwidget.cpp:132
 #, kde-format
@@ -2343,8 +2348,8 @@ msgstr "Neapstrādāts pirmkods"
 #, kde-format
 msgid "Raw, unmodified mail as it is stored on the filesystem or on the server"
 msgstr ""
-"Neapstrādāts, nemodificēts pasts, kāds tas tiek uzglabāts datņu sistēmā vai "
-"serverī."
+"Neapstrādāts, nemainīts pasts tāds, kāds tas glabājas datņu sistēmā vai "
+"serverī"
 
 #: widgets/mailsourcewebengineviewer.cpp:47
 #, kde-format
@@ -2355,7 +2360,7 @@ msgstr "HTML pirmkods"
 #: widgets/mailsourcewebengineviewer.cpp:48
 #, kde-format
 msgid "HTML code for displaying the message to the user"
-msgstr "HTML pirmkods, kas tiek izmantots vēstules atveidošanai"
+msgstr "HTML kods vēstules attēlošanai lietotājam"
 
 #: widgets/shownextmessagewidget.cpp:17
 #, kde-format

@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-13 01:15+0000\n"
-"PO-Revision-Date: 2025-11-11 18:54+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -23,7 +24,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to compress attachment"
-msgstr "Neizdevās saspiest piesaistni"
+msgstr "Neizdevās saspiest pielikumu"
 
 #: attachment/attachmentcontrollerbase.cpp:173
 #, kde-format
@@ -31,7 +32,7 @@ msgid ""
 "The compressed attachment is larger than the original. Do you want to keep "
 "the original one?"
 msgstr ""
-"Saspiestā piesaistne ir lielāka par oriģinālu. Vai vēlaties paturēt "
+"Saspiestais pielikums ir lielāks par oriģinālu. Vai vēlaties paturēt "
 "oriģinālu?"
 
 #: attachment/attachmentcontrollerbase.cpp:176
@@ -57,7 +58,7 @@ msgstr "Neizdevās pievienot datni"
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to reload attachment"
-msgstr "Neizdevās pārlādēt piesaistni"
+msgstr "Neizdevās pārlādēt pielikumu"
 
 #: attachment/attachmentcontrollerbase.cpp:331
 #, kde-format
@@ -105,7 +106,7 @@ msgstr "&Pievienot datni..."
 #: attachment/attachmentcontrollerbase.cpp:432
 #, kde-format
 msgid "Add Attachment..."
-msgstr "Pievienot piesaistni..."
+msgstr "Pievienot pielikumu..."
 
 #: attachment/attachmentcontrollerbase.cpp:436
 #, kde-format
@@ -126,7 +127,7 @@ msgstr "Sava „vCard“"
 #: attachment/attachmentcontrollerbase.cpp:445
 #, kde-format
 msgid "&Attach vCards..."
-msgstr "&Pievienot „vCard“..."
+msgstr "&Pievienot vCard kartītes..."
 
 #: attachment/attachmentcontrollerbase.cpp:449
 #, kde-format
@@ -136,12 +137,12 @@ msgstr "&Pievienot tekstu no starpliktuves..."
 #: attachment/attachmentcontrollerbase.cpp:450
 #, kde-format
 msgid "Attach Text From Clipboard"
-msgstr "Pievienot tekstu un starpliktuves"
+msgstr "Pievienot tekstu no starpliktuves"
 
 #: attachment/attachmentcontrollerbase.cpp:462
 #, kde-format
 msgid "&Remove Attachment"
-msgstr "&Noņemt piesaistni"
+msgstr "&Noņemt pielikumu"
 
 #: attachment/attachmentcontrollerbase.cpp:463
 #, kde-format
@@ -169,7 +170,7 @@ msgstr "Rediģēt ar..."
 #: attachment/attachmentcontrollerbase.cpp:486
 #, kde-format
 msgid "&Save Attachment As..."
-msgstr "&Saglabāt piesaistni kā..."
+msgstr "&Saglabāt pielikumu kā..."
 
 #: attachment/attachmentcontrollerbase.cpp:487
 #, kde-format
@@ -180,7 +181,7 @@ msgstr "Saglabāt kā..."
 #, kde-format
 msgctxt "@action"
 msgid "Attachment Pr&operties..."
-msgstr "Piesaist&nes īpašības..."
+msgstr "Pielikuma ī&pašības..."
 
 #: attachment/attachmentcontrollerbase.cpp:496
 #, kde-format
@@ -203,20 +204,20 @@ msgstr "Pārlādēt"
 #: attachment/attachmentcontrollerbase.cpp:682
 #, kde-format
 msgid "KMail was unable to write the attachment to a temporary file."
-msgstr "„KMail“ neizdevās ierakstīt piesaistni pagaidu datnē."
+msgstr "„KMail“ neizdevās ierakstīt pielikumu pagaidu datnē."
 
 #: attachment/attachmentcontrollerbase.cpp:631
 #: attachment/attachmentcontrollerbase.cpp:640
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to open attachment"
-msgstr "Nevar atvērt piesaistni"
+msgstr "Nevar atvērt pielikumu"
 
 #: attachment/attachmentcontrollerbase.cpp:683 attachment/editorwatcher.cpp:202
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to edit attachment"
-msgstr "Nevar rediģēt piesaistni"
+msgstr "Nevar rediģēt pielikumu"
 
 #: attachment/attachmentcontrollerbase.cpp:723
 #, kde-format
@@ -227,7 +228,7 @@ msgstr "nenosaukts"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment As"
-msgstr "Saglabāt piesaistni kā"
+msgstr "Saglabāt pielikumu kā"
 
 #: attachment/attachmentcontrollerbase.cpp:749
 #, kde-format
@@ -295,7 +296,7 @@ msgstr "Atlasiet pievienojamo publisko atslēgu."
 #: attachment/attachmentmodel.cpp:122
 #, kde-format
 msgid "unnamed attachment"
-msgstr "nenosaukta piesaistne"
+msgstr "nenosaukts pielikums"
 
 #: attachment/attachmentmodel.cpp:256
 #, kde-format
@@ -354,7 +355,7 @@ msgstr "Ieteikt automātisku parādīšanu"
 #: attachment/editorwatcher.cpp:66
 #, kde-format
 msgid "Edit with:"
-msgstr "Rediģēta ar:"
+msgstr "Rediģēt ar:"
 
 #: attachment/editorwatcher.cpp:200
 #, kde-format
@@ -362,13 +363,13 @@ msgid ""
 "KMail is unable to detect when the chosen editor is closed. To avoid data "
 "loss, editing the attachment will be aborted."
 msgstr ""
-"„KMail“ nespēj noteikt, vai izvēlētais redaktors ir aizvērts. Lai izvairītos "
-"no informācijas zuduma, piesaistnes rediģēšana tiks atcelta."
+"„KMail“ nevar noteikt, kad izvēlētais redaktors tiek aizvērts. Lai "
+"izvairītos no datu zuduma, pielikuma rediģēšana tiks pārtraukta."
 
 #: composer/composerviewbase.cpp:356
 #, kde-format
 msgid "&Keep markup, do not sign/encrypt"
-msgstr "&Paturēt formatūjumu, neparakstīt/nešifrēt"
+msgstr "&Paturēt formatējumu, neparakstīt/nešifrēt"
 
 #: composer/composerviewbase.cpp:356
 #, kde-format
@@ -401,7 +402,7 @@ msgid ""
 "<qt><p>Inline signing/encrypting of HTML messages is not possible;</p><p>do "
 "you want to delete your markup?</p></qt>"
 msgstr ""
-"<qt><p>HTML vēstuļu iekļauta parakstīšana/šifrēšana nav iespējama.</p><p>Vai "
+"<qt><p>HTML vēstuļu iekļauta parakstīšana/šifrēšana nav iespējama;</p><p>vai "
 "vēlaties dzēst formatējumu?</p></qt>"
 
 #: composer/composerviewbase.cpp:361
@@ -448,7 +449,7 @@ msgstr "„OpenPGP“ atslēgas termiņš ir beidzies"
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
-msgstr "S/MIME sertifikāts ir beidzies"
+msgstr "S/MIME sertifikāta derīgums ir beidzies"
 
 #: composer/composerviewbase.cpp:757
 #, kde-format
@@ -490,17 +491,17 @@ msgstr "Neizdevās rakstīt vēstuli: %1"
 #: composer/composerviewbase.cpp:1199
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
-msgstr "Radās kļūda, mēģinot ierindot vēstules nosūtīšanai: %1"
+msgstr "Radās problēmas, mēģinot ierindot vēstuli nosūtīšanai: %1"
 
 #: composer/composerviewbase.cpp:1368
 #, kde-format
 msgid "Could not autosave message: %1"
-msgstr "Neizdevās automātiski saglabāt ziņojumu: %1"
+msgstr "Neizdevās automātiski saglabāt vēstuli: %1"
 
 #: composer/composerviewbase.cpp:1387
 #, kde-format
 msgid "Could not write all data to file."
-msgstr "Neizdevās rakstīt datus datnē."
+msgstr "Neizdevās ierakstīt datnē visus datus."
 
 #: composer/composerviewbase.cpp:1390
 #, kde-format
@@ -541,8 +542,8 @@ msgid ""
 "have not attached anything.\n"
 "Do you want to attach a file to your message?"
 msgstr ""
-"Izskatās, ka jūsu uzrakstītajai vēstulei vajadzētu saturēt piesaistni, tomēr "
-"neesat tai neko pievienojis.\n"
+"Šķiet, ka jūsu uzrakstītā vēstule atsaucas uz pievienotu datni, taču jūs "
+"neko neesat pievienojuši.\n"
 "Vai vēlaties vēstulei pievienot datni?"
 
 #: composer/composerviewbase.cpp:1953
@@ -570,9 +571,9 @@ msgid ""
 "whether or not to sign this message.\n"
 "Sign this message?"
 msgstr ""
-"Saņēmēju parakstīšanas priekšrokas pārbaudes rezultāts atklāja, ka jums "
-"lūgs, vai parakstīt šo vēstuli.\n"
-"Vai vēlaties parakstīt vēstuli?"
+"Saņēmēju parakstīšanas preferenču pārbaudes rezultātā jums ir jāvaicā, vai "
+"parakstīt šo vēstuli.\n"
+"Vai parakstīt šo vēstuli?"
 
 #: composer/composerviewbase.cpp:2013 composer/composerviewbase.cpp:2041
 #, kde-format
@@ -607,8 +608,8 @@ msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
 "configured for this identity."
 msgstr ""
-"Jums pieprasīja parakstīt šo ziņojumu, tomēr šai identitātei nav "
-"konfigurētas derīgas paraksta atslēgas."
+"Jūs pieprasījāt parakstīt šo vēstuli, taču šai identitātei nav konfigurēta "
+"neviena derīga parakstīšanas atslēga."
 
 #: composer/composerviewbase.cpp:2068
 #, kde-format
@@ -640,7 +641,7 @@ msgid ""
 "Sending unsigned message might violate site policy.\n"
 "Sign message instead?"
 msgstr ""
-"Šīs vēstule netiks parakstīta.\n"
+"Šī vēstule netiks parakstīta.\n"
 "Neparakstītas vēstules nosūtīšana var pārkāpt organizācijas noteikumus.\n"
 "Vai tomēr parakstīt vēstuli?"
 
@@ -682,8 +683,8 @@ msgid ""
 "asked whether or not to encrypt this message.\n"
 "Encrypt this message?"
 msgstr ""
-"Saņēmēju šifrēšanas priekšroku pārbaude atklāja, ka jums prasīs, vai "
-"vēlaties vai nevēlaties šifrēt vēstuli.\n"
+"Saņēmēju šifrēšanas preferenču pārbaudes rezultātā jums ir jāvaicā, vai "
+"šifrēt šo vēstuli.\n"
 "Vai šifrēt šo vēstuli?"
 
 #: composer/composerviewbase.cpp:2153 composer/composerviewbase.cpp:2183
@@ -709,7 +710,7 @@ msgstr "&Tikai parakstīt"
 #: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Send As-Is"
-msgstr "&Nosūtīt šādu"
+msgstr "&Nosūtīt bez izmaiņām"
 
 #: composer/composerviewbase.cpp:2176
 #, kde-format
@@ -740,8 +741,8 @@ msgid ""
 "yourself, but no valid trusted encryption keys have been configured for this "
 "identity."
 msgstr ""
-"Jums ir lūgts šifrēt šo vēstuli un arī savu kopiju, tomēr šai identitātei "
-"nav konfigurētas uzticamas šifrēšanas atslēgas."
+"Jūs pieprasījāt šifrēt šo vēstuli un šifrēt kopiju arī sev, taču šai "
+"identitātei nav konfigurēta neviena derīga uzticama šifrēšanas atslēga."
 
 #: composer/composerviewbase.cpp:2211
 #, kde-format
@@ -763,9 +764,9 @@ msgid ""
 "leak sensitive information.\n"
 "Encrypt all parts instead?"
 msgstr ""
-"Atsevišķas šīs vēstules daļas nebūs šifrētas.\n"
-"Tikai daļēji šifrētas vēstules sūtīšana var pārkāpt vietnes politiku un/vai "
-"atklāt sensitīvu informāciju.\n"
+"Dažas šīs vēstules daļas netiks šifrētas.\n"
+"Tikai daļēji šifrētu vēstuļu sūtīšana var pārkāpt organizācijas noteikumus "
+"un/vai atklāt sensitīvu informāciju.\n"
 "Vai tomēr šifrēt visas daļas?"
 
 #: composer/composerviewbase.cpp:2232
@@ -776,8 +777,8 @@ msgid ""
 "information.\n"
 "Encrypt messages instead?"
 msgstr ""
-"Šī vēstules netiks šifrēta.\n"
-"Nešifrētas vēstules sūtīšana var pārkāpt organizācijas politiku un/vai "
+"Šī vēstule netiks šifrēta.\n"
+"Nešifrētu vēstuļu sūtīšana var pārkāpt organizācijas noteikumus un/vai "
 "atklāt sensitīvu informāciju.\n"
 "Vai tomēr šifrēt vēstules?"
 
@@ -835,7 +836,7 @@ msgid ""
 "The following keys or certificates are <b>revoked</b>: \n"
 msgstr ""
 "\n"
-"Sekojošās atslēgas vai sertifikāti ir <b>atsaukti</b>: \n"
+"Šīs atslēgas vai sertifikāti ir <b>atsaukti</b>: \n"
 
 #: composer/keyresolver.cpp:337
 #, kde-format
@@ -853,12 +854,12 @@ msgid ""
 "If you choose to continue, and the keys are needed later on, you will be "
 "prompted to specify the keys to use."
 msgstr ""
-"Viena vai vairākas no konfigurētajām „OpenPGP“ šifrēšanas atslēgām vai kāds "
-"no S/MIME sertifikātiem nav piemērots šifrēšanai. Konfigurējiet savas "
-"šifrēšanas atslēgas un sertifikātus šai identitātei identitātes "
-"konfigurācijas logā.\n"
-"Ja izvēlēsieties turpināt un vēlāk būs vajadzīgas atslēgas, jums lūgs "
-"precizēt izmantojamās atslēgas."
+"Viena vai vairākas no jūsu konfigurētajām „OpenPGP“ šifrēšanas atslēgām vai "
+"S/MIME sertifikātiem nav izmantojami šifrēšanai. Identitātes konfigurācijas "
+"dialoglodziņā no jauna konfigurējiet šīs identitātes šifrēšanas atslēgas un "
+"sertifikātus.\n"
+"Ja izvēlēsieties turpināt un atslēgas vēlāk būs vajadzīgas, jums lūgs "
+"norādīt izmantojamās atslēgas."
 
 #: composer/keyresolver.cpp:655 composer/keyresolver.cpp:1008
 #: composer/keyresolver.cpp:1037
@@ -876,12 +877,12 @@ msgid ""
 "If you choose to continue, and the keys are needed later on, you will be "
 "prompted to specify the keys to use."
 msgstr ""
-"Viena vai vairākas no konfigurētajām „OpenPGP“ parakstīšanas atslēgām vai "
-"kāds no S/MIME sertifikātiem nav piemērots šifrēšanai. Konfigurējiet no "
-"jauna savas šifrēšanas atslēgas un sertifikātus šai identitātei identitātes "
-"konfigurācijas logā.\n"
-"Ja izvēlēsieties turpināt un vēlāk būs vajadzīgas atslēgas, jums lūgs "
-"precizēt izmantojamās atslēgas."
+"Viena vai vairākas no jūsu konfigurētajām „OpenPGP“ parakstīšanas atslēgām "
+"vai S/MIME parakstīšanas sertifikātiem nav izmantojami parakstīšanai. "
+"Identitātes konfigurācijas dialoglodziņā no jauna konfigurējiet šīs "
+"identitātes parakstīšanas atslēgas un sertifikātus.\n"
+"Ja izvēlēsieties turpināt un atslēgas vēlāk būs vajadzīgas, jums lūgs "
+"norādīt izmantojamās atslēgas."
 
 #: composer/keyresolver.cpp:697 composer/keyresolver.cpp:1066
 #: composer/keyresolver.cpp:1084
@@ -900,12 +901,12 @@ msgid ""
 "You may continue without encrypting to yourself, but be aware that you will "
 "not be able to read your own messages if you do so."
 msgstr ""
-"Saņēmēja šifrēšanas priekšroku pārbaude ir norādījusi, ka vēstulei jātiek "
-"šifrētai ar „OpenPGP“ — vismaz atsevišķiem saņēmējiem.\n"
-"Jūsu sistēma nav konfigurētas derīgas „OpenPGP“ šifrēšanas atslēgas šai "
-"identitātei.\n"
-"Varat turpināt bez šifrēšanas, bet ievērojiet, ka tādā gadījumā nevarēsiet "
-"izlasīt savas sūtītās vēstules."
+"Saņēmēju šifrēšanas preferenču pārbaude parādīja, ka vēstule jāšifrē ar "
+"„OpenPGP“ — vismaz dažiem saņēmējiem;\n"
+"taču šai identitātei nav konfigurēta neviena derīga uzticama „OpenPGP“ "
+"šifrēšanas atslēga.\n"
+"Varat turpināt, nešifrējot sev, taču ņemiet vērā, ka tad nevarēsiet izlasīt "
+"paši savas vēstules."
 
 #: composer/keyresolver.cpp:1027
 #, kde-format
@@ -917,12 +918,12 @@ msgid ""
 "You may continue without encrypting to yourself, but be aware that you will "
 "not be able to read your own messages if you do so."
 msgstr ""
-"Saņēmēja šifrēšanas priekšroku pārbaude ir norādījusi, ka vēstulei jātiek "
-"šifrētai ar S/MIME — vismaz atsevišķiem saņēmējiem.\n"
-"Jūsu sistēma nav konfigurēti derīgi S/MIME šifrēšanas sertifikāti šai "
-"identitātei.\n"
-"Varat turpināt bez šifrēšanas, bet ievērojiet, ka tādā gadījumā nevarēsiet "
-"izlasīt savas sūtītās vēstules."
+"Saņēmēju šifrēšanas preferenču pārbaude parādīja, ka vēstule jāšifrē ar S/"
+"MIME — vismaz dažiem saņēmējiem;\n"
+"taču šai identitātei nav konfigurēts neviens derīgs S/MIME šifrēšanas "
+"sertifikāts.\n"
+"Varat turpināt, nešifrējot sev, taču ņemiet vērā, ka tad nevarēsiet izlasīt "
+"paši savas vēstules."
 
 #: composer/keyresolver.cpp:1059
 #, kde-format
@@ -932,10 +933,10 @@ msgid ""
 "however, you have not configured valid OpenPGP signing certificates for this "
 "identity."
 msgstr ""
-"Saņēmēja šifrēšanas priekšroku pārbaude ir norādījusi, ka vēstulei jātiek "
-"parakstītai ar „OpenPGP“ — vismaz atsevišķiem saņēmējiem.\n"
-"Jūsu sistēma nav konfigurētas derīgas „OpenPGP“ parakstīšanas atslēgas šai "
-"identitātei."
+"Saņēmēju parakstīšanas preferenču pārbaude parādīja, ka vēstule jāparaksta "
+"ar „OpenPGP“ — vismaz dažiem saņēmējiem;\n"
+"taču šai identitātei nav konfigurēts neviens derīgs „OpenPGP“ parakstīšanas "
+"sertifikāts."
 
 #: composer/keyresolver.cpp:1067
 #, kde-format
@@ -951,10 +952,10 @@ msgid ""
 "however, you have not configured valid S/MIME signing certificates for this "
 "identity."
 msgstr ""
-"Saņēmēja šifrēšanas priekšroku pārbaude ir norādījusi, ka vēstulei jātiek "
-"parakstītai ar S/MIME — vismaz atsevišķiem saņēmējiem.\n"
-"Jūsu sistēma nav konfigurēti derīgi S/MIME parakstīšanas sertifikāti šai "
-"identitātei."
+"Saņēmēju parakstīšanas preferenču pārbaude parādīja, ka vēstule jāparaksta "
+"ar S/MIME — vismaz dažiem saņēmējiem;\n"
+"taču šai identitātei nav konfigurēts neviens derīgs S/MIME parakstīšanas "
+"sertifikāts."
 
 #: composer/keyresolver.cpp:1085
 #, kde-format
@@ -969,9 +970,9 @@ msgid ""
 "signature matching your available signing keys.\n"
 "Send message without signing?"
 msgstr ""
-"Saņēmēja šifrēšanas priekšroku pārbaudē neatradās kopējas paraktu tips, kas "
-"atbilst jums pieejamajām parakstīšanas atslēgām.\n"
-"Vai nosūtīt vēstule, to neparakstot?"
+"Saņēmēju parakstīšanas preferenču pārbaudē netika atrasts neviens kopīgs "
+"paraksta tips, kas atbilstu jums pieejamajām parakstīšanas atslēgām.\n"
+"Vai nosūtīt vēstuli, to neparakstot?"
 
 #: composer/keyresolver.cpp:1151
 #, kde-format
@@ -985,8 +986,8 @@ msgid ""
 "You did not select an encryption key for yourself (encrypt to self). You "
 "will not be able to decrypt your own message if you encrypt it."
 msgstr ""
-"Jūs nenorādījāt šifrēšanas atslēgu sev (šifrēšana sev). Nevarēsiet atšifrēt "
-"savas vēstules, ja tās šifrēsiet."
+"Jūs neatlasījāt šifrēšanas atslēgu sev (šifrēšana sev). Ja šifrēsiet savu "
+"vēstuli, nevarēsiet to atšifrēt."
 
 #: composer/keyresolver.cpp:1317 composer/keyresolver.cpp:1342
 #: composer/keyresolver.cpp:1358
@@ -1002,7 +1003,7 @@ msgid ""
 "therefore, the message will not be encrypted."
 msgstr ""
 "Jūs neatlasījāt šifrēšanas atslēgu šīs vēstules saņēmējam, tāpēc vēstule "
-"netiks parakstīta."
+"netiks šifrēta."
 
 #: composer/keyresolver.cpp:1337
 #, kde-format
@@ -1010,8 +1011,8 @@ msgid ""
 "You did not select an encryption key for any of the recipients of this "
 "message; therefore, the message will not be encrypted."
 msgstr ""
-"Jūs neatlasījāt šifrēšanas atslēgu šīs vēstules saņēmējam, tāpēc vēstule "
-"netiks šifrēta."
+"Jūs neatlasījāt šifrēšanas atslēgu nevienam no šīs vēstules saņēmējiem, "
+"tāpēc vēstule netiks šifrēta."
 
 #: composer/keyresolver.cpp:1350
 #, kde-format
@@ -1029,7 +1030,7 @@ msgid ""
 "will not be able to decrypt the message if you encrypt it."
 msgstr ""
 "Jūs neatlasījāt šifrēšanas atslēgas dažiem saņēmējiem. Šīs personas nevarēs "
-"atšifrēt vēstules, ja tās šifrēsiet."
+"atšifrēt vēstuli, ja to šifrēsiet."
 
 #: composer/keyresolver.cpp:1431
 #, kde-format
@@ -1046,9 +1047,9 @@ msgid ""
 "\n"
 "Please re-select the certificate(s) which should be used for this recipient."
 msgstr ""
-"Ar šifrēšanas sertifikātu(-iem) radās problēma ar „%1“.\n"
+"Radās problēma ar „%1“ šifrēšanas sertifikātu(-iem).\n"
 "\n"
-"Atkārtoti atlasiet sertifikātu(-us), ko izmantot ar šo saņēmēju."
+"Atkārtoti atlasiet sertifikātu(-us), ko izmantot šim saņēmējam."
 
 #: composer/keyresolver.cpp:1547
 #, kde-format
@@ -1062,10 +1063,10 @@ msgid ""
 "external certificates by clicking the button: search for external "
 "certificates.</qt>"
 msgstr ""
-"<qt>Neizdevās atrast nevienu derīgu un uzticamu šifrēšanas sertifikātu "
-"lietošanai ar „%1“.<br/><br/>Atlasiet sertifikātu(s), kas ir izmantojami šim "
-"saņēmējam. Ja sarakstā nav piemērota sertifikāta, varat meklēt ārējus "
-"sertifikātus, klikšķinot uz pogas: meklēt ārējus sertifikātus.</qt>"
+"<qt>Saņēmējam „%1“ netika atrasts neviens derīgs un uzticams šifrēšanas "
+"sertifikāts.<br/><br/>Atlasiet sertifikātu(-us), ko izmantot šim saņēmējam. "
+"Ja sarakstā nav piemērota sertifikāta, varat meklēt ārējus sertifikātus, "
+"noklikšķinot uz pogas „meklēt ārējus sertifikātus“.</qt>"
 
 #: composer/keyresolver.cpp:1557
 #, kde-format
@@ -1077,9 +1078,9 @@ msgid ""
 "\n"
 "Select the certificate(s) which should be used for this recipient."
 msgstr ""
-"„%1“ atbilst vairāk par vienu sertifikātu.\n"
+"„%1“ atbilst vairāk nekā viens sertifikāts.\n"
 "\n"
-"Atkārtoti atlasiet sertifikātu(-us), ko izmantot ar šo saņēmēju."
+"Atlasiet sertifikātu(-us), ko izmantot šim saņēmējam."
 
 #: contactpreference/savecontactpreferencejob.cpp:72
 #, kde-format
@@ -1100,7 +1101,7 @@ msgstr "Atlasiet adrešu grāmatas mapi, kurā saglabāt jauno kontaktu:"
 #: followupreminder/followupremindercreatejob.cpp:78
 #, kde-format
 msgid "Wait answer from \"%1\" send to \"%2\""
-msgstr "Gaidīt atbildi no „%1“, nosūtīt „%2“"
+msgstr "Gaidīt atbildi no „%1“, nosūtīts „%2“"
 
 #: followupreminder/followupremindercreatejob.cpp:101
 #, kde-format
@@ -1116,6 +1117,8 @@ msgstr ""
 msgid ""
 "Failed to store a new reminder: the follow-up reminder agent is not running."
 msgstr ""
+"Neizdevās saglabāt jaunu atgādinājumu: turpmāko darbību atgādinājumu aģents "
+"nedarbojas."
 
 #: followupreminder/followupremindercreatejob.cpp:136
 #, kde-format
@@ -1136,12 +1139,12 @@ msgstr "Datums:"
 #: followupreminder/followupreminderselectdatedialog.cpp:74
 #, kde-format
 msgid "Store to-do in:"
-msgstr "Uzdevumu saglabāt:"
+msgstr "Saglabāt darāmo darbu:"
 
 #: followupreminder/followupreminderselectdatedialog.cpp:108
 #, kde-format
 msgid "The selected date must be greater than the current date."
-msgstr "Atlasītajam datumam ir jābūt lielākam par pašreizējo datumu."
+msgstr "Atlasītajam datumam ir jābūt vēlākam par pašreizējo datumu."
 
 #: followupreminder/followupreminderselectdatedialog.cpp:108
 #, kde-format
@@ -1180,8 +1183,7 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Šis ir MIME kopsavilkuma pārsūtījums. Vēstules saturs ir pievienots "
-"piesaistnei(-ēm).\n"
+"Šis ir MIME kopsavilkuma pārsūtījums. Vēstules saturs ir pielikumā(-os).\n"
 "\n"
 "\n"
 
@@ -1209,10 +1211,10 @@ msgid ""
 "current time</li><li>%d set current date</li><li>%n original filename</"
 "li><li>%e original extension</li><li>%x new extension</li></ul></qt>"
 msgstr ""
-"<qt><p>Te varat definēt attēla datnes nosaukumu. Varat izmantot:</p><ul><li>"
-"%t iestatīt pašreizējo laiku</li><li>%d iestatīt pašreizējo datumu</li><li>"
-"%n oriģinālais datnes nosaukums</li><li>%e oriģinālais nosaukums</li><li>%x "
-"jaunais paplašinājums</li></ul></qt>"
+"<qt><p>Šeit varat definēt attēla datnes nosaukumu. Varat izmantot:</"
+"p><ul><li>%t — pašreizējais laiks</li><li>%d — pašreizējais datums</li><li>"
+"%n — oriģinālais datnes nosaukums</li><li>%e — oriģinālais paplašinājums</"
+"li><li>%x — jaunais paplašinājums</li></ul></qt>"
 
 #: imagescaling/imagescalingwidget.cpp:189
 #, kde-format
@@ -1240,19 +1242,19 @@ msgstr "Automātiski mainīt attēlu izmērus"
 #: imagescaling/ui/imagescalingwidget.ui:28
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, KeepImageRatio)
 #: imagescaling/ui/imagescalingwidget.ui:34
 #, kde-format
 msgid "Keep ratio"
-msgstr "Paturēt malu attiecību"
+msgstr "Saglabāt malu attiecību"
 
 #. i18n: ectx: property (text), widget (QCheckBox, AskBeforeResizing)
 #: imagescaling/ui/imagescalingwidget.ui:41
 #, kde-format
 msgid "Ask before resizing"
-msgstr "Jautāt pirms izmaiņa maiņas"
+msgstr "Jautāt pirms izmēra maiņas"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: imagescaling/ui/imagescalingwidget.ui:50
@@ -1300,25 +1302,25 @@ msgstr " px"
 #: imagescaling/ui/imagescalingwidget.ui:163
 #, kde-format
 msgid "Enlarge image to minimum dimension"
-msgstr "Palielināt attēlu līdz maksimālajiem izmēriem"
+msgstr "Palielināt attēlu līdz minimālajam izmēram"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: imagescaling/ui/imagescalingwidget.ui:174
 #, kde-format
 msgid "Minimum width:"
-msgstr "Minimālais platums"
+msgstr "Minimālais platums:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: imagescaling/ui/imagescalingwidget.ui:181
 #, kde-format
 msgid "Minimum height:"
-msgstr "Minimālais augstums"
+msgstr "Minimālais augstums:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, skipImageSizeLower)
 #: imagescaling/ui/imagescalingwidget.ui:230
 #, kde-format
 msgid "Skip image whose size of the source file is lower than:"
-msgstr "Izlaist attēlu, kuras izmērs avota datnē ir mazāks par:"
+msgstr "Izlaist attēlu, ja tā avota datnes izmērs ir mazāks par:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, imageSize)
 #: imagescaling/ui/imagescalingwidget.ui:237
@@ -1388,19 +1390,19 @@ msgstr "Attēla formāts"
 #: imagescaling/ui/imagescalingwidget.ui:332
 #, kde-format
 msgid "Resize all images with one of these formats"
-msgstr "Mainiet attēlu izmērus ar vienu no šiem formātiem"
+msgstr "Mainīt izmēru visiem attēliem kādā no šiem formātiem"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: imagescaling/ui/imagescalingwidget.ui:345
 #, kde-format
 msgid "Resize filename"
-msgstr "Mainīt datnes izmēru"
+msgstr "Mainīta izmēra datnes nosaukums"
 
 #. i18n: ectx: property (text), widget (QCheckBox, renameResizedImage)
 #: imagescaling/ui/imagescalingwidget.ui:371
 #, kde-format
 msgid "Rename resized images with following pattern:"
-msgstr "Pārdēvēt attēlus ar izmainītu izmēru pēc šāda šablona:"
+msgstr "Pārdēvēt attēlus ar mainītu izmēru pēc šāda šablona:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
 #: imagescaling/ui/imagescalingwidget.ui:389
@@ -1424,7 +1426,7 @@ msgstr "Mainīt izmēru, ja katra e-pasta adrese satur vienu no šiem šabloniem
 #: imagescaling/ui/imagescalingwidget.ui:412
 #, kde-format
 msgid "Resize if one emails address contains one of the pattern"
-msgstr "Mainīt izmēru, ja e-pastu adreses satur kādu no šabloniem"
+msgstr "Mainīt izmēru, ja kāda e-pasta adrese satur kādu no šabloniem"
 
 #. i18n: ectx: property (text), widget (QRadioButton, doNotResizeEachEmails)
 #: imagescaling/ui/imagescalingwidget.ui:429
@@ -1447,12 +1449,12 @@ msgstr "Starpliktuvē nav atrasts teksts"
 #, kde-format
 msgctxt "@title:window"
 msgid "Define Attachment Name"
-msgstr "Definēt piesaistnes nosaukumu"
+msgstr "Definēt pielikuma nosaukumu"
 
 #: job/attachmentclipboardjob.cpp:46
 #, kde-format
 msgid "Attachment Name:"
-msgstr "Piesaistnes nosaukums:"
+msgstr "Pielikuma nosaukums:"
 
 #: job/attachmentclipboardjob.cpp:49
 #, kde-format
@@ -1462,7 +1464,7 @@ msgstr "Starpliktuves teksts"
 #: job/attachmentfrompublickeyjob.cpp:50
 #, kde-format
 msgid "OpenPGP key 0x%1"
-msgstr "„OpenPGP“ atslēga 0×%1"
+msgstr "„OpenPGP“ atslēga 0x%1"
 
 #: job/attachmentfrompublickeyjob.cpp:63 job/autocryptheadersjob.cpp:81
 #, kde-format
@@ -1499,8 +1501,8 @@ msgid ""
 "<p>An error occurred while trying to export the key from the backend:</"
 "p><p><b>No valid key found for user %1 (%2)</b></p>"
 msgstr ""
-"<p>Notika kļūda, mēģinot eksportēt atslēgu no aizmugursistēmas:</p><p><b> %1 "
-"lietotājam nav atrasta derīga atslēga (%2)</b></p>"
+"<p>Notika kļūda, mēģinot eksportēt atslēgu no aizmugursistēmas:</"
+"p><p><b>Lietotājam %1 (%2) nav atrasta derīga atslēga</b></p>"
 
 #: job/composerjob.cpp:291
 #, kde-format
@@ -1511,33 +1513,34 @@ msgstr "Nav atrasti saņēmēju atslēgas dati."
 #, kde-format
 msgid "Asked to use word wrapping, but not given wrapped plain text."
 msgstr ""
-"Lūdza izmantot teksta aplaušanu, bet nav sniegts aplauzts vienkāršs teksts."
+"Lūdza izmantot vārdu aplaušanu, bet netika dots aplauzts vienkāršs teksts."
 
 #: job/maintextjob.cpp:63
 #, kde-format
 msgid "Asked not to use word wrapping, but not given clean plain text."
-msgstr "Lūdza neizmantot teksta aplaušanu, bet nav dots tīrs vienkāršs teksts."
+msgstr ""
+"Lūdza neizmantot vārdu aplaušanu, bet netika dots tīrs vienkāršs teksts."
 
 #: job/maintextjob.cpp:88
 #, kde-format
 msgid "Could not get text codec for charset \"%1\"."
-msgstr "Nevarēja iegūt teksta kodētāju rakstzīmju kopai „%1“."
+msgstr "Nevarēja iegūt teksta kodeku rakstzīmju kopai „%1“."
 
 #: job/singlepartjob.cpp:65
 #, kde-format
 msgid "%1 Content-Transfer-Encoding cannot correctly encode this message."
-msgstr "„%1“ satura nodošanas kodējums neļauj pareizi kodēt šo vēstuli."
+msgstr "„%1“ Content-Transfer-Encoding nevar pareizi kodēt šo vēstuli."
 
 #: mdn/mdnadvicedialog.cpp:21
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Disposition Notification Request"
-msgstr "Vēstules nosūtīšanas paziņojuma pieprasījums"
+msgstr "Vēstules apstrādes paziņojuma pieprasījums"
 
 #: mdn/mdnadvicedialog.cpp:30
 #, kde-format
 msgid "Send \"&denied\""
-msgstr "Nosūtīts „&noraidīts“"
+msgstr "Sūtīt „&noraidīts“"
 
 #: mdn/mdnadvicedialog.cpp:32
 #, kde-format
@@ -1558,7 +1561,7 @@ msgid ""
 msgstr ""
 "Šī vēstule satur pieprasījumu atgriezt paziņojumu par vēstules saņemšanu.\n"
 "Varat ignorēt pieprasījumu vai likt pasta programmai nosūtīt „noraidīts“ vai "
-"normālu atbildi."
+"parastu atbildi."
 
 #: mdn/mdnadvicehelper.cpp:33
 msgid ""
@@ -1583,10 +1586,10 @@ msgid ""
 "You can either ignore the request or let the mail program send a \"denied\" "
 "or normal response."
 msgstr ""
-"Šī vēstule saņem pieprasījumu sūtīt paziņojumu par vēstules saņemšanu,\n"
-"bet tā pieprasa paziņojumu sūtīt vairāk nekā uz vienu adresi.\n"
+"Šī vēstule satur pieprasījumu sūtīt paziņojumu par vēstules saņemšanu,\n"
+"bet paziņojumu pieprasīts sūtīt uz vairāk nekā vienu adresi.\n"
 "Varat ignorēt pieprasījumu vai likt pasta programmai sūtīt „noraidīts“ vai "
-"normālu atbildi."
+"parastu atbildi."
 
 #: mdn/mdnadvicehelper.cpp:49
 msgid ""
@@ -1597,9 +1600,9 @@ msgid ""
 "or normal response."
 msgstr ""
 "Šī vēstule satur pieprasījumu sūtīt paziņojumu par vēstules saņemšanu,\n"
-"tomēr nav noteikts atgriešanas ceļš.\n"
+"tomēr nav iestatīts atgriešanas ceļš.\n"
 "Varat vai nu to ignorēt, vai arī likt pasta programmai sūtīt „noraidīts“ vai "
-"normālu atbildi."
+"parastu atbildi."
 
 #: mdn/mdnadvicehelper.cpp:56
 msgid ""
@@ -1614,7 +1617,7 @@ msgstr ""
 "tomēr atgriešanas ceļa adrese atšķiras no adreses, uz kuru ir prasīts sūtīt "
 "paziņojumu.\n"
 "Varat ignorēt šo pieprasījumu vai likt pasta programmai sūtīt „noraidīts“ "
-"vai normālu atbildi."
+"vai parastu atbildi."
 
 #: recipient/distributionlistdialog.cpp:98
 #, kde-format
@@ -1650,7 +1653,7 @@ msgstr "Vārds"
 #, kde-format
 msgctxt "@title:column Email of the recipient"
 msgid "Email"
-msgstr "E-pasta adrese"
+msgstr "E-pasts"
 
 #: recipient/distributionlistdialog.cpp:242
 #, kde-format
@@ -1745,9 +1748,9 @@ msgstr "Iestatīt šīs vēstules saņēmēju e-pasta adrešu sarakstu"
 msgctxt "@info:status"
 msgid "Truncating recipients list to %2 of %1 entry."
 msgid_plural "Truncating recipients list to %2 of %1 entries."
-msgstr[0] "Saīsina saņēmēju sarakstu līdz %2 no %1 ieraksta"
-msgstr[1] "Saīsina saņēmēju sarakstu līdz %2 no %1 ierakstiem"
-msgstr[2] "Saīsina saņēmēju sarakstu līdz %2 no %1 ierakstu"
+msgstr[0] "Saīsina saņēmēju sarakstu līdz %2 no %1 ieraksta."
+msgstr[1] "Saīsina saņēmēju sarakstu līdz %2 no %1 ierakstiem."
+msgstr[2] "Saīsina saņēmēju sarakstu līdz %2 no %1 ierakstiem."
 
 #: recipient/recipientseditorsidewidget.cpp:30
 #, kde-format
@@ -1822,7 +1825,7 @@ msgstr "Atlasīt saņēmēju"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search &Directory Service"
-msgstr "Meklēšanas &mapes serviss"
+msgstr "Meklēt &direktoriju pakalpojumā"
 
 #: recipient/recipientspicker.cpp:80
 #, kde-format
@@ -1896,7 +1899,7 @@ msgstr "Sūtīt vēlāk"
 #, kde-format
 msgctxt "@option:check"
 msgid "Delay"
-msgstr "Aizturēt"
+msgstr "Aizture"
 
 #: sendlater/sendlaterdialog.cpp:68
 #, kde-format
@@ -1943,7 +1946,7 @@ msgstr "Nosūtīšanas laiks:"
 #: sendlater/ui/sendlaterwidget.ui:39
 #, kde-format
 msgid "Repeat every:"
-msgstr "Atkārtot katru:"
+msgstr "Atkārtot ik pēc:"
 
 #. i18n: ectx: label, entry (ActivateQuickTextFormat), group (Composer)
 #: settings/messagecomposer.kcfg:6
@@ -1988,8 +1991,8 @@ msgid ""
 "Disable this option if you only want contacts from your addressbooks to "
 "appear in the autocompletion list in the composer's address fields."
 msgstr ""
-"Izslēdziet šo opciju, ja vēlaties, lai automātiskā pabeigšana palīdzētu "
-"pierakstīt tikai adrešu grāmatā esošās adreses."
+"Izslēdziet šo opciju, ja vēlaties, lai rakstītāja adrešu lauku automātiskās "
+"pabeigšanas sarakstā parādītos tikai kontakti no jūsu adrešu grāmatām."
 
 #. i18n: ectx: label, entry (ShowRecentAddressesInComposer), group (Composer)
 #: settings/messagecomposer.kcfg:31
@@ -2023,7 +2026,7 @@ msgstr "&Aplauzt tekstu pie kolonnas:"
 #: settings/messagecomposer.kcfg:50
 #, kde-format
 msgid "Improve plain text version of HTML message"
-msgstr "Uzlabot HTML ziņu vienkārša teksta versiju"
+msgstr "Uzlabot HTML vēstules vienkārša teksta versiju"
 
 #. i18n: ectx: label, entry (CryptoAutoSign), group (Composer)
 #: settings/messagecomposer.kcfg:54
@@ -2041,7 +2044,7 @@ msgstr "Ieslēgt šifrēšanu, ja ir atrastas atslēgas visiem saņēmējiem"
 #: settings/messagecomposer.kcfg:62
 #, kde-format
 msgid "Warn before sending unencrypted messages"
-msgstr "Brīdināt pirms nešifrēto vēstuļu sūtīšanas"
+msgstr "Brīdināt pirms nešifrētu vēstuļu sūtīšanas"
 
 #. i18n: ectx: label, entry (CryptoWarningUnsigned), group (Composer)
 #: settings/messagecomposer.kcfg:66
@@ -2065,8 +2068,8 @@ msgid ""
 "The minimum number of days that the encryption certificate should be valid "
 "before issuing a warning"
 msgstr ""
-"Minimālais dienu skaits, kādu vēl jābūt derīgam sertifikātam pirms "
-"brīdinājuma izdošanas"
+"Minimālais dienu skaits, cik ilgi vēl jābūt derīgam šifrēšanas sertifikātam, "
+"pirms tiek izdots brīdinājums"
 
 #. i18n: ectx: label, entry (CryptoWarnEncrChaincertNearExpiryThresholdDays), group (Composer)
 #: settings/messagecomposer.kcfg:82
@@ -2075,8 +2078,8 @@ msgid ""
 "The minimum number of days that all certificates in the chain should be "
 "valid before issuing a warning"
 msgstr ""
-"Minimālais dienu skaits, kurā visiem sertifikātiem ķēdē jābūt derīgiem pirms "
-"brīdinājuma izdošanas"
+"Minimālais dienu skaits, cik ilgi vēl jābūt derīgiem visiem ķēdes "
+"sertifikātiem, pirms tiek izdots brīdinājums"
 
 #. i18n: ectx: label, entry (CryptoWarnEncrRootNearExpiryThresholdDays), group (Composer)
 #: settings/messagecomposer.kcfg:86
@@ -2085,8 +2088,8 @@ msgid ""
 "The minimum number of days that the root certificate should be valid before "
 "issuing a warning"
 msgstr ""
-"Minimālais dienu skaits, kurā saknes sertifikātam jābūt derīgam pirms "
-"brīdinājuma izdošanas."
+"Minimālais dienu skaits, cik ilgi vēl jābūt derīgam saknes sertifikātam, "
+"pirms tiek izdots brīdinājums"
 
 #. i18n: ectx: label, entry (CryptoShowKeysForApproval), group (Composer)
 #: settings/messagecomposer.kcfg:90
@@ -2198,12 +2201,12 @@ msgstr "BCC lauka nosaukums"
 #: snippet/convertsnippetvariablemenu.cpp:89
 #, kde-format
 msgid "Attachment"
-msgstr "Piesaistne"
+msgstr "Pielikums"
 
 #: snippet/convertsnippetvariablemenu.cpp:90
 #, kde-format
 msgid "Number Of Attachments"
-msgstr "Piesaistņu skaits"
+msgstr "Pielikumu skaits"
 
 #: snippet/convertsnippetvariablemenu.cpp:93
 #, kde-format
@@ -2304,13 +2307,12 @@ msgstr "Mēneša nosaukums gari (%1)"
 #: snippet/convertsnippetvariablemenu.cpp:154
 #, kde-format
 msgid "Last Month Name Long (%1)"
-msgstr "Pēdējais mēnesis gari (%1)"
+msgstr "Pagājušā mēneša nosaukums gari (%1)"
 
 #: snippet/convertsnippetvariablemenu.cpp:157
-#, fuzzy, kde-format
-#| msgid "Day Of Week Name Short (%1)"
+#, kde-format
 msgid "Day Of Week Number (%1)"
-msgstr "Nedēļas diena īsi (%1)"
+msgstr "Nedēļas dienas numurs (%1)"
 
 #: snippet/convertsnippetvariablemenu.cpp:160
 #, kde-format
@@ -2325,7 +2327,7 @@ msgstr "Nedēļas diena gari (%1)"
 #: snippet/convertsnippetvariablemenu.cpp:166
 #, kde-format
 msgid "Year Last Month (%1)"
-msgstr "Gada pēdējais mēnesis (%1)"
+msgstr "Pagājušā mēneša gads (%1)"
 
 #: snippet/convertsnippetvariablemenu.cpp:171
 #, kde-format
@@ -2343,7 +2345,8 @@ msgctxt ""
 "comma-separated list of keywords that are used to detect whether the user "
 "forgot to attach his attachment. Do not add space between words."
 msgid "attachment,attached"
-msgstr "pielikums,pievienots,piesaistne,piesaistņu"
+msgstr ""
+"attachment,attached,pielikums,pielikumā,pievienots,pievienoju,pielikumi"
 
 #: utils/util.cpp:268
 #, kde-format
@@ -2351,7 +2354,7 @@ msgid ""
 "The mail dispatcher is not set up, so mails cannot be sent. Do you want to "
 "create a mail dispatcher?"
 msgstr ""
-"Pasta sūtītājs nav iestatīts, tāpēc pastu nevar nosūtīt. Vai vēlaties "
+"Pasta nosūtītājs nav iestatīts, tāpēc pastu nevar nosūtīt. Vai vēlaties "
 "izveidot pasta nosūtītāju?"
 
 #: utils/util.cpp:269
@@ -2372,8 +2375,8 @@ msgid ""
 "The mail dispatcher is offline, so mails cannot be sent. Do you want to make "
 "it online?"
 msgstr ""
-"Pasta nosūtītājs atrodas bezsaistē, tāpēc pastu nevar nosūtīt. Vai vēlaties "
-"ieslēgt tiešsaisti?"
+"Pasta nosūtītājs ir bezsaistē, tāpēc pastu nevar nosūtīt. Vai vēlaties to "
+"pārslēgt tiešsaistē?"
 
 #: utils/util.cpp:287
 #, kde-format
@@ -2385,7 +2388,7 @@ msgstr "Pasta nosūtītājs ir bezsaistē."
 #, kde-format
 msgctxt "@action:button"
 msgid "Set Online"
-msgstr "Strādāt tiešsaistē"
+msgstr "Pārslēgt tiešsaistē"
 
 #~ msgctxt "@title:menu"
 #~ msgid "&Open With"
