@@ -3153,7 +3153,7 @@ ModelPrivate::ViewItemJobResult ModelPrivate::viewItemJobStepInternalForJobPass1
             case MessageItem::ImperfectParentFound:
             case MessageItem::ParentMissing:
                 if (!dyingMessage->inReplyToIdMD5().isEmpty()) {
-                    mThreadingCacheMessageInReplyToIdMD5ToMessageItem.remove(dyingMessage->inReplyToIdMD5());
+                    mThreadingCacheMessageInReplyToIdMD5ToMessageItem.remove(dyingMessage->inReplyToIdMD5(), dyingMessage);
                 }
                 break;
             default:
