@@ -218,8 +218,9 @@ public:
     /**
      * Threading cache.
      * MessageIdMD5 -> MessageItem, pointers are shallow copies
+     * A folder can hold several copies of a message.
      */
-    QHash<MD5Hash, MessageItem *> mThreadingCacheMessageIdMD5ToMessageItem;
+    QMultiHash<MD5Hash, MessageItem *> mThreadingCacheMessageIdMD5ToMessageItem;
 
     /**
      * Threading cache.
