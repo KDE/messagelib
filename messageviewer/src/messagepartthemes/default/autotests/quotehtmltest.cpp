@@ -135,6 +135,8 @@ void QuoteHtmlTest::testQuoteHtml_data()
         << u"            Bug ID: 358324"_s
         << u"<div class=\"noquote\"><div dir=\"ltr\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bug ID: 358324</div></div>"_s
         << false << 1;
+    QTest::newRow("emptytext") << QString() << QString() << false << 1;
+    QTest::newRow("onlylinebreaks") << u"\n\n"_s << QString() << false << 1;
 
     QTest::newRow("bug-369072")
         << u"test\n>quote1\n>>quote2\n>>>quote3\n>>new quote2\n>new quote1\nnew text"_s
