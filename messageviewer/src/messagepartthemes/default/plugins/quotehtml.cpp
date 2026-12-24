@@ -287,7 +287,7 @@ void quotedHTML(const QString &s, MessageViewer::RenderContext *context, Message
     /* really finish the last quotelevel */
     if (currQuoteLevel == -1) {
         htmlWriter->write(normalEndTag);
-    } else {
+    } else if (currQuoteLevel >= 0) {
         htmlWriter->write(quoteEnd + cssHelper->addEndBlockQuote(currQuoteLevel + 1));
     }
 }
