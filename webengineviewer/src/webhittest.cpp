@@ -8,29 +8,12 @@
 #include "webenginemanagescript.h"
 #include "webhittestresult.h"
 #include <QPoint>
+#include <QPointer>
 #include <QWebEnginePage>
 
 using namespace Qt::Literals::StringLiterals;
 
 using namespace WebEngineViewer;
-template<typename Arg, typename R, typename C>
-
-struct InvokeWrapperWebhittest {
-    R *receiver;
-    void (C::*memberFunction)(Arg);
-    void operator()(Arg result)
-    {
-        (receiver->*memberFunction)(result);
-    }
-};
-
-template<typename Arg, typename R, typename C>
-
-static InvokeWrapperWebhittest<Arg, R, C> invoke(R *receiver, void (C::*memberFunction)(Arg))
-{
-    InvokeWrapperWebhittest<Arg, R, C> wrapper = {receiver, memberFunction};
-    return wrapper;
-}
 
 class WebEngineViewer::WebHitTestPrivate
 {
@@ -110,7 +93,11 @@ WebHitTest::WebHitTest(QWebEnginePage *page, const QPoint &zoomedPos, const QPoi
 
     const QString &js = source.arg(d->m_zoomedPos.x()).arg(d->m_zoomedPos.y());
     d->m_pageUrl = page->url();
-    page->runJavaScript(js, WebEngineViewer::WebEngineManageScript::scriptWordId(), invoke(this, &WebHitTest::handleHitTest));
+    page->runJavaScript(js, WebEngineViewer::WebEngineManageScript::scriptWordId(), [guard = QPointer(this)](const QVariant &result) {
+        if (guard) {
+            guard->handleHitTest(result);
+        }
+    });
 }
 
 WebHitTest::~WebHitTest() = default;
@@ -118,8 +105,11 @@ WebHitTest::~WebHitTest() = default;
 void WebHitTest::handleHitTest(const QVariant &result)
 {
     const WebHitTestResult webHitResult(d->m_pos, d->m_pageUrl, result);
+    const QPointer guard(this);
     Q_EMIT finished(webHitResult);
-    deleteLater();
+    if (guard) {
+        deleteLater();
+    }
 }
 
 #include "moc_webhittest.cpp"
