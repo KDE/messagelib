@@ -20,9 +20,9 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 25.08.2\n"
 
 #: core/aggregation.cpp:175
 #, kde-format
@@ -1995,7 +1995,7 @@ msgstr "Klikšķis uz galvenes kārto vēstules:"
 msgctxt "@info:tooltip"
 msgid "The sorting order that clicking on this column header will switch to."
 msgstr ""
-"Kārtošanas secība, uz kuru pārslēgsies, uzklikšķinot uz šīs kolonnas "
+"Kārtošanas secība, uz kuru pārslēgsies, noklikšķinot uz šīs kolonnas "
 "galvenes."
 
 #: utils/themeeditor.cpp:85
@@ -2303,13 +2303,11 @@ msgid "C&ancel"
 msgstr "&Atcelt"
 
 #, fuzzy
-#~| msgid "Filter Mails by Status"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Filter Mails by Status"
 #~ msgstr "Filtrēt vēstules pēc statusa"
 
 #, fuzzy
-#~| msgid "Clear Filter"
 #~ msgctxt "@action:button"
 #~ msgid "Clear Filter"
 #~ msgstr "Notīrīt filtru"
@@ -2324,22 +2322,18 @@ msgstr "&Atcelt"
 #~ msgstr "Pārdēvēt..."
 
 #, fuzzy
-#~| msgid "Rename Filter"
 #~ msgid "Rename Filter"
 #~ msgstr "Pārdēvēt filtru"
 
 #, fuzzy
-#~| msgid "unnamed"
 #~ msgid "name"
 #~ msgstr "nenosaukts"
 
 #, fuzzy
-#~| msgid "&Rename"
 #~ msgid "Rename"
 #~ msgstr "Pā&rdēvēt"
 
 #, fuzzy
-#~| msgid "Filtering messages"
 #~ msgid "Filter Name"
 #~ msgstr "Filtrē vēstules"
 
@@ -2358,12 +2352,10 @@ msgstr "&Atcelt"
 #~ "peles vidējo pogu."
 
 #, fuzzy
-#~| msgid "Available Filters"
 #~ msgid "Quick Filter:"
 #~ msgstr "Pieejamie filtri"
 
 #, fuzzy
-#~| msgid "Configure..."
 #~ msgid "More..."
 #~ msgstr "Konfigurēt..."
 
@@ -2385,7 +2377,6 @@ msgstr "&Atcelt"
 #~ msgstr "Izrotāta"
 
 #, fuzzy
-#~| msgid "Last Search"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Lock search"
 #~ msgstr "Pēdējā meklēšana"
@@ -2402,43 +2393,36 @@ msgstr "&Atcelt"
 #~ msgstr "Jauna"
 
 #, fuzzy
-#~| msgid "Name"
 #~ msgctxt "@title column attachment name."
 #~ msgid "Name"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgid "Size"
 #~ msgctxt "@title column attachment size."
 #~ msgid "Size"
 #~ msgstr "Izmērs"
 
 #, fuzzy
-#~| msgid "Encoding"
 #~ msgctxt "@title column attachment encoding."
 #~ msgid "Encoding"
 #~ msgstr "Kodējums"
 
 #, fuzzy
-#~| msgid "Type"
 #~ msgctxt "@title column attachment type."
 #~ msgid "Type"
 #~ msgstr "Tips"
 
 #, fuzzy
-#~| msgid "Compress"
 #~ msgctxt "@title column attachment compression checkbox."
 #~ msgid "Compress"
 #~ msgstr "Saspiest"
 
 #, fuzzy
-#~| msgid "Encrypt"
 #~ msgctxt "@title column attachment encryption checkbox."
 #~ msgid "Encrypt"
 #~ msgstr "Šifrēt"
 
 #, fuzzy
-#~| msgid "Sign"
 #~ msgctxt "@title column attachment signed checkbox."
 #~ msgid "Sign"
 #~ msgstr "Parakstīt"
@@ -2594,14 +2578,6 @@ msgstr "&Atcelt"
 #~ "p><p> derīgums beidzās pirms %1 dienām.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for your "
-#~| "S/MIME signing certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for your "
-#~| "S/MIME signing certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The root certificate</p><p align=center><b>%4</b></p><p>for your S/"
 #~ "MIME signing certificate</p><p align=center><b>%2</b> (serial number %3)</"
@@ -2624,14 +2600,6 @@ msgstr "&Atcelt"
 #~ "%3)</p><p>ir derīgs mazāk nekā %1 dienu.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for your "
-#~| "S/MIME encryption certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for your "
-#~| "S/MIME encryption certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The root certificate</p><p align=center><b>%4</b></p><p>for your S/"
 #~ "MIME encryption certificate</p><p align=center><b>%2</b> (serial number "
@@ -2654,14 +2622,6 @@ msgstr "&Atcelt"
 #~ "%3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for S/"
-#~| "MIME certificate</p><p align=\"center\"><b>%2</b> (serial number %3)</"
-#~| "p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The root certificate</p><p align=\"center\"><b>%4</b></p><p>for S/"
-#~| "MIME certificate</p><p align=\"center\"><b>%2</b> (serial number %3)</"
-#~| "p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The root certificate</p><p align=center><b>%4</b></p><p>for S/MIME "
 #~ "certificate</p><p align=center><b>%2</b> (serial number %3)</p><p>expired "
@@ -2684,14 +2644,6 @@ msgstr "&Atcelt"
 #~ "p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for your S/MIME signing certificate</p><p align=\"center\"><b>%2</"
-#~| "b> (serial number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for your S/MIME signing certificate</p><p align=\"center\"><b>%2</"
-#~| "b> (serial number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The intermediate CA certificate</p><p align=center><b>%4</b></p><p>for "
 #~ "your S/MIME signing certificate</p><p align=center><b>%2</b> (serial "
@@ -2714,14 +2666,6 @@ msgstr "&Atcelt"
 #~ "numurs %3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for your S/MIME encryption certificate</p><p align=\"center\"><b>"
-#~| "%2</b> (serial number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for your S/MIME encryption certificate</p><p align=\"center\"><b>"
-#~| "%2</b> (serial number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The intermediate CA certificate</p><p align=center><b>%4</b></p><p>for "
 #~ "your S/MIME encryption certificate</p><p align=center><b>%2</b> (serial "
@@ -2744,14 +2688,6 @@ msgstr "&Atcelt"
 #~ "numurs %3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for S/MIME certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The intermediate CA certificate</p><p align=\"center\"><b>%4</b></"
-#~| "p><p>for S/MIME certificate</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The intermediate CA certificate</p><p align=center><b>%4</b></p><p>for "
 #~ "S/MIME certificate</p><p align=center><b>%2</b> (serial number %3)</"
@@ -2774,12 +2710,6 @@ msgstr "&Atcelt"
 #~ "p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>Your S/MIME signing certificate</p><p align=\"center\"><b>%2</b> "
-#~| "(serial number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>Your S/MIME signing certificate</p><p align=\"center\"><b>%2</b> "
-#~| "(serial number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>Your S/MIME signing certificate</p><p align=center><b>%2</b> (serial "
 #~ "number %3)</p><p>expired less than a day ago.</p>"
@@ -2797,12 +2727,6 @@ msgstr "&Atcelt"
 #~ "(sērijas numurs %3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>Your S/MIME encryption certificate</p><p align=\"center\"><b>%2</b> "
-#~| "(serial number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>Your S/MIME encryption certificate</p><p align=\"center\"><b>%2</b> "
-#~| "(serial number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>Your S/MIME encryption certificate</p><p align=center><b>%2</b> "
 #~ "(serial number %3)</p><p>expired less than a day ago.</p>"
@@ -2820,12 +2744,6 @@ msgstr "&Atcelt"
 #~ "(sērijas numurs %3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>The S/MIME certificate for</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than a day.</p>"
-#~| msgid_plural ""
-#~| "<p>The S/MIME certificate for</p><p align=\"center\"><b>%2</b> (serial "
-#~| "number %3)</p><p>expires in less than %1 days.</p>"
 #~ msgid ""
 #~ "<p>The S/MIME certificate for</p><p align=center><b>%2</b> (serial number "
 #~ "%3)</p><p>expired less than a day ago.</p>"
@@ -2843,12 +2761,10 @@ msgstr "&Atcelt"
 #~ "numurs %3)</p><p>ir derīgs mazāk nekā %1 dienas.</p>"
 
 #, fuzzy
-#~| msgid "OpenPGP Key Expires Soon"
 #~ msgid "OpenPGP Key Expired"
 #~ msgstr "Drīz beigsies OpenPGP atslēgas derīguma termiņš"
 
 #, fuzzy
-#~| msgid "S/MIME Certificate Expires Soon"
 #~ msgid "S/MIME Certificate Expired"
 #~ msgstr "Drīz beigsies S/MIME sertifikāta derīguma termiņš"
 
@@ -3247,13 +3163,6 @@ msgstr "&Atcelt"
 #~ "Lūdzu norādiet šim saņēmējam citu atslēgu(as)."
 
 #, fuzzy
-#~| msgctxt ""
-#~| "if in your language something like 'key(s)' is not possible please use "
-#~| "the plural in the translation"
-#~| msgid ""
-#~| "No valid and trusted encryption key was found for \"%1\".\n"
-#~| "\n"
-#~| "Select the key(s) which should be used for this recipient."
 #~ msgctxt ""
 #~ "if in your language something like 'key(s)' is not possible please use "
 #~ "the plural in the translation"
@@ -3283,7 +3192,6 @@ msgstr "&Atcelt"
 #~ msgstr "Vārda izvēle"
 
 #, fuzzy
-#~| msgid "Which name shall the contact '%1' have in your addressbook?"
 #~ msgid "Which name shall the contact '%1' have in your address book?"
 #~ msgstr "Ar kādu vārdu saglabāt kontaktu '%1' jūsu adrešu grāmatā?"
 
@@ -3401,7 +3309,6 @@ msgstr "&Atcelt"
 #~ ">Iemesls: %1"
 
 #, fuzzy
-#~| msgid "Encryption State Icon"
 #~ msgid "Encrypted data not shown"
 #~ msgstr "Šifrēšanas stāvokļa ikona"
 
@@ -3412,7 +3319,6 @@ msgstr "&Atcelt"
 #~ msgstr "Atšifrēt vēstuli"
 
 #, fuzzy
-#~| msgid "Crypto plug-in \"%1\" could not decrypt the data."
 #~ msgid "Could not decrypt the data."
 #~ msgstr "Šifrēšanas spraudnis \"%1\" nespēja atšifrēt datus."
 
@@ -3548,7 +3454,6 @@ msgstr "&Atcelt"
 #~ "neatgrieza baitu masīvu. Lūdzu ziņojiet par šo kļūdu."
 
 #, fuzzy
-#~| msgid "Unnamed"
 #~ msgctxt "display name for an unnamed attachment"
 #~ msgid "Unnamed"
 #~ msgstr "Nenosaukts"
@@ -3623,9 +3528,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pārbaudes žurnāls nav pieejams"
 
 #, fuzzy
-#~| msgid ""
-#~| "Error retrieving quota information from server\n"
-#~| "%1"
 #~ msgid "Error Retrieving Audit Log: %1"
 #~ msgstr ""
 #~ "Neizdevās ielādēt kvotas informāciju no servera\n"
@@ -3642,8 +3544,6 @@ msgstr "&Atcelt"
 #~ msgstr "Iekapsulēta vēstule"
 
 #, fuzzy
-#~| msgid "Please wait while the message is transferred"
-#~| msgid_plural "Please wait while the %1 messages are transferred"
 #~ msgid "Please wait while the message is being decrypted..."
 #~ msgstr "Lūdzu uzgaidiet, kamēr pārsūta %1 vēstuli"
 
@@ -3657,8 +3557,6 @@ msgstr "&Atcelt"
 #~ msgstr "Iemesls: %1"
 
 #, fuzzy
-#~| msgid "Please wait while the message is transferred"
-#~| msgid_plural "Please wait while the %1 messages are transferred"
 #~ msgid "Please wait while the signature is being verified..."
 #~ msgstr "Lūdzu uzgaidiet, kamēr pārsūta %1 vēstuli"
 
@@ -3746,7 +3644,6 @@ msgstr "&Atcelt"
 #~ msgstr "Iekapsulētās daļas beigas"
 
 #, fuzzy
-#~| msgid "Message will not be encrypted"
 #~ msgid "The message could not be decrypted."
 #~ msgstr "Vēstule netiks šifrēta"
 
@@ -3880,9 +3777,6 @@ msgstr "&Atcelt"
 #~ msgstr "Rediģēt ar:"
 
 #, fuzzy
-#~| msgid ""
-#~| "KMail is unable to detect when the choosen editor is closed. To avoid "
-#~| "data loss, editing the attachment will be aborted."
 #~ msgid ""
 #~ "KMail is unable to detect when the chosen editor is closed. To avoid data "
 #~ "loss, editing the attachment will be aborted."
@@ -4132,8 +4026,6 @@ msgstr "&Atcelt"
 #~ msgstr "Kļūda nolasot lietotāja atļaujas."
 
 #, fuzzy
-#~| msgid ""
-#~| "Information not retrieved from server yet, please use \"Check Mail\"."
 #~ msgid ""
 #~ "Information not retrieved from server, you need to use \"Check Mail\" and "
 #~ "have administrative privileges on the folder."
@@ -4589,9 +4481,6 @@ msgstr "&Atcelt"
 #~ "Lūdzu norādiet to pats, izmantojot izvēlni Opcijas."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Not all characters fit into the chosen encoding.<br /><br />Send the "
-#~| "message anyway?</qt>"
 #~ msgid ""
 #~ "<qt>Not all characters fit into the chosen encoding '%1'.<br /><br />Send "
 #~ "the message anyway and lose some characters or let Kmail try to "
@@ -4604,20 +4493,14 @@ msgstr "&Atcelt"
 #~ msgstr "Dažas rakstzīmes tiks pazaudētas"
 
 #, fuzzy
-#~| msgid "Send Now"
 #~ msgid "Send Anyway"
 #~ msgstr "Sūtīt uzreiz"
 
 #, fuzzy
-#~| msgid "Auto-Detect"
 #~ msgid "Auto-Detect Encoding"
 #~ msgstr "Auto-noteikt"
 
 #, fuzzy
-#~| msgid ""
-#~| "This message could not be signed, since the chosen backend does not seem "
-#~| "to support signing; this should actually never happen, please report "
-#~| "this bug."
 #~ msgid ""
 #~ "This message could not be signed, since no valid signing keys have been "
 #~ "found; this should actually never happen, please report this bug."
@@ -4844,8 +4727,6 @@ msgstr "&Atcelt"
 #~ msgstr "Vecas mapes"
 
 #, fuzzy
-#~| msgctxt "Search for messages."
-#~| msgid "Search"
 #~ msgctxt ""
 #~ "@info/plain Displayed grayed-out inside the textbox, verb to search"
 #~ msgid "Search"
@@ -4867,7 +4748,6 @@ msgstr "&Atcelt"
 #~ msgstr "Kopēt vēstuli uz mapi"
 
 #, fuzzy
-#~| msgid "Jump to Folder"
 #~ msgid "Jump to Folder..."
 #~ msgstr "Pāriet uz mapi"
 
@@ -5222,12 +5102,10 @@ msgstr "&Atcelt"
 #~ msgstr "Pārbaudīt pastu iecienītajās mapēs"
 
 #, fuzzy
-#~| msgid "Check &Mail"
 #~ msgid "Check Mail In"
 #~ msgstr "&Pārbaudīt pastu"
 
 #, fuzzy
-#~| msgid "Check &Mail"
 #~ msgid "Check Mail"
 #~ msgstr "&Pārbaudīt pastu"
 
@@ -5235,7 +5113,6 @@ msgstr "&Atcelt"
 #~ msgstr "No&sūtīt ierindotās vēstules"
 
 #, fuzzy
-#~| msgid "Onlinestatus (unknown)"
 #~ msgid "Online status (unknown)"
 #~ msgstr "Tiešaistes satuss (nezināms)"
 
@@ -5594,14 +5471,12 @@ msgstr "&Atcelt"
 #~ msgstr "Iestatīt kā noklusējuma"
 
 #, fuzzy
-#~| msgid "Receiving"
 #~ msgctxt ""
 #~ "@title:tab Tab page where the user configures accounts to receive mail"
 #~ msgid "Receiving"
 #~ msgstr "Saņemšana"
 
 #, fuzzy
-#~| msgid "Sending"
 #~ msgctxt ""
 #~ "@title:tab Tab page where the user configures accounts to send mail"
 #~ msgid "Sending"
@@ -5801,25 +5676,18 @@ msgstr "&Atcelt"
 #~ msgstr "Rādīt mapju ātrās meklēšanas lauku"
 
 #, fuzzy
-#~| msgid "Folder List"
 #~ msgid "Folder Tooltips"
 #~ msgstr "Mapju saraksts"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Always display tooltips"
-#~| msgid "Always"
 #~ msgid "Always"
 #~ msgstr "Vienmēr"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "When Text Obscured"
 #~ msgid "When Text Obscured"
 #~ msgstr "Kad teksts ir aizklāts"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Never display tooltips."
-#~| msgid "Never"
 #~ msgid "Never"
 #~ msgstr "Nekad"
 
@@ -5840,12 +5708,10 @@ msgstr "&Atcelt"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Default Aggregation"
 #~ msgid "Default Aggregation:"
 #~ msgstr "Noklusētā agregēšana"
 
 #, fuzzy
-#~| msgid "Default Theme"
 #~ msgid "Default Theme:"
 #~ msgstr "Noklusētā tēma"
 
@@ -5948,7 +5814,6 @@ msgstr "&Atcelt"
 #~ msgstr "Mainīt te&ksta krāsu:"
 
 #, fuzzy
-#~| msgid "Background Color"
 #~ msgid "Change &background color:"
 #~ msgstr "Fona krāsa"
 
@@ -5995,19 +5860,15 @@ msgstr "&Atcelt"
 #~ msgstr " min"
 
 #, fuzzy
-#~| msgid "Default forward template"
 #~ msgid "Default Forwarding Type:"
 #~ msgstr "Noklusētā pārsūtīšanas sagatave"
 
 #, fuzzy
-#~| msgctxt "View->attachments->"
-#~| msgid "&Inline"
 #~ msgctxt "@item:inlistbox Inline mail forwarding"
 #~ msgid "Inline"
 #~ msgstr "&Iekļauti"
 
 #, fuzzy
-#~| msgid "Has Attachment"
 #~ msgid "As Attachment"
 #~ msgstr "Ir pielikums"
 
@@ -6420,7 +6281,6 @@ msgstr "&Atcelt"
 #~ msgstr "Sagataves"
 
 #, fuzzy
-#~| msgid "&Use custom message templates"
 #~ msgid "&Use custom message templates for this identity"
 #~ msgstr "&Lietot pielāgotas vēstuļu sagataves"
 
@@ -6596,7 +6456,6 @@ msgstr "&Atcelt"
 #~ msgstr "Savienojumā ar kontu %1 iestājās noildze."
 
 #, fuzzy
-#~| msgid "Only check for new mail"
 #~ msgid "Error while checking account %1 for new mail:%2"
 #~ msgstr "Tikai pārbaudīt pienākušo pastu"
 
@@ -6666,13 +6525,11 @@ msgstr "&Atcelt"
 #~ msgstr "Derīga (Ham)"
 
 #, fuzzy
-#~| msgid "Action Item"
 #~ msgctxt "msg status"
 #~ msgid "Action Item"
 #~ msgstr "Nepieciešama darbība"
 
 #, fuzzy
-#~| msgid "Add new tag"
 #~ msgid "Add Tag"
 #~ msgstr "Pievienot jaunu tagu"
 
@@ -6731,18 +6588,14 @@ msgstr "&Atcelt"
 #~ msgstr "Pārsūtīt uz"
 
 #, fuzzy
-#~| msgid "Please wait while the message is transferred"
-#~| msgid_plural "Please wait while the %1 messages are transferred"
 #~ msgid "The addressee to whom the message will be forwarded."
 #~ msgstr "Lūdzu uzgaidiet, kamēr pārsūta %1 vēstuli"
 
 #, fuzzy
-#~| msgid "Default Theme"
 #~ msgid "Default Template"
 #~ msgstr "Noklusētā tēma"
 
 #, fuzzy
-#~| msgid "Message template for forward"
 #~ msgid "The template used when forwarding"
 #~ msgstr "Sagatave pārsūtīšanai"
 
@@ -6762,26 +6615,20 @@ msgstr "&Atcelt"
 #~ msgstr "Pievienot adrešu grāmatai"
 
 #, fuzzy
-#~| msgctxt "Placeholder for the case that there is no folder."
-#~| msgid "<placeholder>none</placeholder>"
 #~ msgid "<placeholder>Default</placeholder>"
 #~ msgstr "<placeholder>nav</placeholder>"
 
 #, fuzzy
-#~| msgid "From"
 #~ msgctxt "Email sender"
 #~ msgid "From"
 #~ msgstr "No"
 
 #, fuzzy
-#~| msgctxt "Receiver of the emial"
-#~| msgid "To"
 #~ msgctxt "Email recipient"
 #~ msgid "To"
 #~ msgstr "Kam"
 
 #, fuzzy
-#~| msgid "is in address book"
 #~ msgid "in addressbook"
 #~ msgstr "ir adrešu grāmatā"
 
@@ -7013,22 +6860,18 @@ msgstr "&Atcelt"
 #~ msgstr "Slēpt paraksta detaļas."
 
 #, fuzzy
-#~| msgid "has no attachment"
 #~ msgid "Show attachment list."
 #~ msgstr "nav pielikuma"
 
 #, fuzzy
-#~| msgid "Save Attachment As"
 #~ msgid "Hide attachment list."
 #~ msgstr "Saglabā pielikumu kā"
 
 #, fuzzy
-#~| msgid "Show Default Columns"
 #~ msgid "Show full \"To\" list"
 #~ msgstr "Rādīt noklusētās kolonas"
 
 #, fuzzy
-#~| msgid "Show Default Columns"
 #~ msgid "Show full \"Cc\" list"
 #~ msgstr "Rādīt noklusētās kolonas"
 
@@ -7125,21 +6968,6 @@ msgstr "&Atcelt"
 #~ msgstr "Noklusētā pārsūtīšanas sagatave"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "Default forward template: %1: subject of original message, %2: date of "
-#~| "original message, %3: mail address of original sender, %4: mail address "
-#~| "of original receiver, %5: original message text"
-#~| msgid ""
-#~| "\n"
-#~| "----------  Forwarded Message  ----------\n"
-#~| "\n"
-#~| "Subject: %1\n"
-#~| "Date: %2\n"
-#~| "From: %3\n"
-#~| "To: %4\n"
-#~| "\n"
-#~| "%5\n"
-#~| "-------------------------------------------------------"
 #~ msgctxt ""
 #~ "Default forward template: %1: subject of original message, %2: date of "
 #~ "original message, %3: time of original message, %4: mail address of "
@@ -7225,7 +7053,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pašrocīgi, velkot un nometot"
 
 #, fuzzy
-#~| msgid "Subscription..."
 #~ msgid "Serverside Subscription..."
 #~ msgstr "Pieraksts..."
 
@@ -7381,7 +7208,6 @@ msgstr "&Atcelt"
 #~ msgstr "Izvēlētie saņēmēji"
 
 #, fuzzy
-#~| msgid "&Address Book"
 #~ msgid "Address Books"
 #~ msgstr "&Adrešu grāmata"
 
@@ -7705,8 +7531,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgctxt "to view something"
-#~| msgid "View"
 #~ msgctxt "@title:tab View settings for a folder."
 #~ msgid "View"
 #~ msgstr "Skatīt"
@@ -7715,40 +7539,30 @@ msgstr "&Atcelt"
 #~ msgstr "Pieejas kontrole"
 
 #, fuzzy
-#~| msgid "Maintainer"
 #~ msgid "Maintenance"
 #~ msgstr "Uzturētājs"
 
 #, fuzzy
-#~| msgctxt "@item:intext Sender of message is unknown"
-#~| msgid "Unknown"
 #~ msgctxt "type of folder content"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
 
 #, fuzzy
-#~| msgctxt "type of folder content"
-#~| msgid "Mail"
 #~ msgctxt "type of folder storage"
 #~ msgid "Mailbox"
 #~ msgstr "Pasts"
 
 #, fuzzy
-#~| msgid "Account Type: Disconnected IMAP Account"
 #~ msgctxt "type of folder storage"
 #~ msgid "Disconnected IMAP"
 #~ msgstr "Konta tips: nesaistes IMAP konts"
 
 #, fuzzy
-#~| msgctxt "Search for messages."
-#~| msgid "Search"
 #~ msgctxt "type of folder storage"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgctxt "@item:intext Sender of message is unknown"
-#~| msgid "Unknown"
 #~ msgctxt "type of folder storage"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
@@ -7800,7 +7614,6 @@ msgstr "&Atcelt"
 #~ "nosūtīto vēstuļu mapē."
 
 #, fuzzy
-#~| msgid "The most recently selected folder in the folder selection dialog."
 #~ msgid "Hide this folder in the folder selection dialog"
 #~ msgstr "Pēdējā mapju izvēles logā izvēlētā mape."
 
@@ -7919,110 +7732,87 @@ msgstr "&Atcelt"
 #~ msgstr "Saņēmējs"
 
 #, fuzzy
-#~| msgid "Default Aggregation"
 #~ msgid "Use default aggregation"
 #~ msgstr "Noklusētā agregēšana"
 
 #, fuzzy
-#~| msgid "Default Theme"
 #~ msgid "Use default theme"
 #~ msgstr "Noklusētā tēma"
 
 #, fuzzy
-#~| msgid "&Use custom message templates"
 #~ msgid "&Use custom message templates in this folder"
 #~ msgstr "&Lietot pielāgotas vēstuļu sagataves"
 
 #, fuzzy
-#~| msgid "&File"
 #~ msgid "Files"
 #~ msgstr "&Fails"
 
 #, fuzzy
-#~| msgid "Content Items"
 #~ msgctxt "@label:textbox Folder content type (eg. Mail)"
 #~ msgid "Contents:"
 #~ msgstr "Satura vienības"
 
 #, fuzzy
-#~| msgid "Folder List"
 #~ msgid "Folder type:"
 #~ msgstr "Mapju saraksts"
 
 #, fuzzy
-#~| msgid "Not available"
 #~ msgctxt "folder size"
 #~ msgid "Not available"
 #~ msgstr "Nav pieejams"
 
 #, fuzzy
-#~| msgid "Size"
 #~ msgid "Size:"
 #~ msgstr "Izmērs"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Recreate Index"
 #~ msgid "Recreate Index"
 #~ msgstr "Pārbūvēt indeksu"
 
 #, fuzzy
-#~| msgid "&Refresh Local IMAP Cache"
 #~ msgid "Rebuild Local IMAP Cache"
 #~ msgstr "At&svaidzināt lokālo IMAP kešu"
 
 #, fuzzy
-#~| msgid "Message"
 #~ msgid "Messages"
 #~ msgstr "Vēstule"
 
 #, fuzzy
-#~| msgid "Total Messages"
 #~ msgid "Total messages:"
 #~ msgstr "Vēstules kopā"
 
 #, fuzzy
-#~| msgid "Unread Messages"
 #~ msgid "Unread messages:"
 #~ msgstr "Nelasītas vēstules"
 
 #, fuzzy
-#~| msgctxt "@item:intext Sender of message is unknown"
-#~| msgid "Unknown"
 #~ msgctxt "compaction status"
 #~ msgid "Unknown"
 #~ msgstr "Nezināms"
 
 #, fuzzy
-#~| msgid "Location:"
 #~ msgid "Compaction:"
 #~ msgstr "Vieta:"
 
 #, fuzzy
-#~| msgid "&Compact Folder"
 #~ msgid "Compact Now"
 #~ msgstr "Sa&blīvēt mapi"
 
 #, fuzzy
-#~| msgid "My %1 (%2)"
 #~ msgid "%1 (%2)"
 #~ msgstr "Mans %1 (%2)"
 
 #, fuzzy
-#~| msgctxt "Indicates whether or not a header label is visible"
-#~| msgid "Visible"
 #~ msgctxt "compaction status"
 #~ msgid "Possible"
 #~ msgstr "Redzams"
 
 #, fuzzy
-#~| msgid "&Compact Folder"
 #~ msgctxt "@title"
 #~ msgid "Really compact folder?"
 #~ msgstr "Sa&blīvēt mapi"
 
 #, fuzzy
-#~| msgid "&Compact Folder"
 #~ msgctxt "@action:button"
 #~ msgid "Compact Folder"
 #~ msgstr "Sa&blīvēt mapi"
@@ -8132,12 +7922,6 @@ msgstr "&Atcelt"
 #~ msgstr "POP filtrs"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "<title>Messages to filter found on POP Account: <emphasis>%1</emphasis></"
-#~| "title><para>The messages shown exceed the maximum size limit you defined "
-#~| "for this account.</para><para>You can select what you want to do with "
-#~| "them by checking the appropriate button.</para>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "<title>Messages to filter found on POP Account: <emphasis>%1</emphasis></"
@@ -8151,8 +7935,6 @@ msgstr "&Atcelt"
 #~ "atzīmējot atbilstošo pogu.</para>"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Messages Exceeding Size"
 #~ msgctxt "@title:group"
 #~ msgid "Messages Exceeding Size"
 #~ msgstr "Izmēru pārsniedzošas vēstules"
@@ -8236,7 +8018,6 @@ msgstr "&Atcelt"
 #~ msgstr "Kļūda kopējot vēstules."
 
 #, fuzzy
-#~| msgid "%1 messages waiting to be filtered"
 #~ msgid "1 message waiting to be filtered"
 #~ msgid_plural "%1 messages waiting to be filtered"
 #~ msgstr[0] "%1 vēstules gaida filtrēšanu"
@@ -8308,12 +8089,10 @@ msgstr "&Atcelt"
 #~ msgstr "Pārsūtīt"
 
 #, fuzzy
-#~| msgid "Attempt decryption of encrypted messages when viewing"
 #~ msgid "Additional recipients of the message"
 #~ msgstr "Apskatot, mēģināt automātiski atšifrēt vēstules"
 
 #, fuzzy
-#~| msgid "Attempt decryption of encrypted messages when viewing"
 #~ msgid "Additional recipients who get a copy of the message"
 #~ msgstr "Apskatot, mēģināt automātiski atšifrēt vēstules"
 
@@ -8369,11 +8148,6 @@ msgstr "&Atcelt"
 #~ msgstr "Noklusētā kārtošanas kārtība"
 
 #, fuzzy
-#~| msgid ""
-#~| "Locally unsubscribing from folders will remove all information that is "
-#~| "present locally about those folders. The folders will not be changed on "
-#~| "the server. Press cancel now if you want to make sure all local changes "
-#~| "have been written to the server by checking mail first."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Locally unsubscribing from folders will remove all information that is "
@@ -8387,17 +8161,11 @@ msgstr "&Atcelt"
 #~ "saglabātas serverī."
 
 #, fuzzy
-#~| msgid "Local changes will be lost when unsubscribing"
 #~ msgctxt "@title:window"
 #~ msgid "Local changes will be lost when unsubscribing"
 #~ msgstr "Atrakstoties tiks pazaudētas lokālās izmaiņas"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Currently subscriptions are not used for server <resource>%1</resource>."
-#~| "<nl/>\n"
-#~| "Do you want to enable subscriptions?"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Currently local subscriptions are not used for account <resource>%1</"
@@ -8514,7 +8282,6 @@ msgstr "&Atcelt"
 #~ "izmantota kā noklusētā vērtība."
 
 #, fuzzy
-#~| msgid "Set Transport To"
 #~ msgid "Select Transport"
 #~ msgstr "uzstādīt transportu uz"
 
@@ -8603,26 +8370,21 @@ msgstr "&Atcelt"
 #~ msgstr "Startē..."
 
 #, fuzzy
-#~| msgid "None (7-bit text)"
 #~ msgctxt "message encoding type"
 #~ msgid "None (7-bit text)"
 #~ msgstr "Nav (7-bitu teksts)"
 
 #, fuzzy
-#~| msgid "None (8-bit text)"
 #~ msgctxt "message encoding type"
 #~ msgid "None (8-bit text)"
 #~ msgstr "Nav (8-bitu teksts)"
 
 #, fuzzy
-#~| msgid "Quoted Printable"
 #~ msgctxt "message encoding type"
 #~ msgid "Quoted Printable"
 #~ msgstr "Quoted Printable"
 
 #, fuzzy
-#~| msgctxt "Base 64 message encoding."
-#~| msgid "Base 64"
 #~ msgctxt "message encoding type"
 #~ msgid "Base 64"
 #~ msgstr "Base 64"
@@ -8942,7 +8704,6 @@ msgstr "&Atcelt"
 #~ msgstr "Nekad nevajag parakstīt/šifrēt sa&glabājot kā melnrakstu"
 
 #, fuzzy
-#~| msgid "General"
 #~ msgctxt "@title:tab General settings"
 #~ msgid "General"
 #~ msgstr "Pamata"
@@ -8951,17 +8712,14 @@ msgstr "&Atcelt"
 #~ msgstr "Konta &nosaukums:"
 
 #, fuzzy
-#~| msgid "Failed to fetch the list of scripts"
 #~ msgid "Name displayed in the list of accounts"
 #~ msgstr "Neizdevās ielādēt skriptu sarakstu"
 
 #, fuzzy
-#~| msgid "Incoming server:"
 #~ msgid "Incoming mail &server:"
 #~ msgstr "Ienākošais serveris:"
 
 #, fuzzy
-#~| msgid "D&elete mail from server"
 #~ msgid "Address of the mail server"
 #~ msgstr "Dzēst pastu no s&ervera"
 
@@ -9011,7 +8769,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pārbaudes inter&vāls:"
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgctxt "@title:tab"
 #~ msgid "IMAP Settings"
 #~ msgstr "Ie&statījumi"
@@ -9023,7 +8780,6 @@ msgstr "&Atcelt"
 #~ msgstr "&Rādīt slēptās mapes"
 
 #, fuzzy
-#~| msgid "Show only s&ubscribed folders"
 #~ msgid "Show only serverside s&ubscribed folders"
 #~ msgstr "Rādīt tikai pie&rakstītās mapes"
 
@@ -9053,12 +8809,10 @@ msgstr "&Atcelt"
 #~ msgstr "Uzskaitīt tikai atvērtās mapes"
 
 #, fuzzy
-#~| msgid "&Trash folder:"
 #~ msgid "Trash folder:"
 #~ msgstr "Miskas&tes mape:"
 
 #, fuzzy
-#~| msgid "Use &default identity"
 #~ msgid "Use the default identity for this account"
 #~ msgstr "Izmantot noklusēto i&dentitāti"
 
@@ -9089,8 +8843,6 @@ msgstr "&Atcelt"
 #~ msgstr "Personīgās vārdtelpas satur jūsu personīgās mapes."
 
 #, fuzzy
-#~| msgctxt "Personal namespaces for imap account."
-#~| msgid "Personal"
 #~ msgctxt "Personal namespaces for imap account."
 #~ msgid "Personal:"
 #~ msgstr "Personīgas"
@@ -9099,7 +8851,6 @@ msgstr "&Atcelt"
 #~ msgstr "Šīs vārdtelpas satur citu lietotāju mapes."
 
 #, fuzzy
-#~| msgid "Other Users"
 #~ msgid "Other users:"
 #~ msgstr "Citi lietotāji"
 
@@ -9107,7 +8858,6 @@ msgstr "&Atcelt"
 #~ msgstr "Šīs vārdtelpas satur koplietošanas mapes."
 
 #, fuzzy
-#~| msgid "Shared"
 #~ msgid "Shared:"
 #~ msgstr "Koplietošanas"
 
@@ -9204,14 +8954,6 @@ msgstr "&Atcelt"
 #~ "Ieslēdziet, lai jūs brīdinātu, ja sertifikātā nav norādīta e-pasta adrese"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn If Receiver's Email Address Is Not In Certificate</h1>\n"
-#~| "If this option is checked, a warning is issued if the email address of "
-#~| "the receiver is not contained in the certificate used for encrypting.\n"
-#~| "<p>\n"
-#~| "It is recommended to leave this option turned on for maximum security.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn if receiver's email address is not in certificate</h1>\n"
@@ -9238,12 +8980,10 @@ msgstr "&Atcelt"
 #~ "termiņu)"
 
 #, fuzzy
-#~| msgid "For signing"
 #~ msgid "For Signing"
 #~ msgstr "Parakstīšanai"
 
 #, fuzzy
-#~| msgid "For encryption"
 #~ msgid "For Encryption"
 #~ msgstr "Šifrēšana"
 
@@ -9351,14 +9091,6 @@ msgstr "&Atcelt"
 #~ msgstr "Konta tips: POP konts"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this option to have KMail store the password.\n"
-#~| "If KWallet is available the password will be stored there which is "
-#~| "considered safe.\n"
-#~| "However, if KWallet is not available, the password will be stored in "
-#~| "KMail's configuration file. The password is stored in an obfuscated "
-#~| "format, but should not be considered secure from decryption efforts if "
-#~| "access to the configuration file is obtained."
 #~ msgid ""
 #~ "Check this option to have KMail store the password. If KWallet is "
 #~ "available the password will be stored there which is considered safe.\n"
@@ -9383,7 +9115,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pārbaudes inter&vāls:"
 
 #, fuzzy
-#~| msgid "&Settings"
 #~ msgctxt "@title:tab"
 #~ msgid "POP Settings"
 #~ msgstr "Ie&statījumi"
@@ -9642,7 +9373,6 @@ msgstr "&Atcelt"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgid "To:"
 #~ msgctxt "@label:textbox Recipient mail address"
 #~ msgid "To:"
 #~ msgstr "Kam:"
@@ -9687,7 +9417,6 @@ msgstr "&Atcelt"
 #~ msgstr "&Pievienot"
 
 #, fuzzy
-#~| msgid "Template Configuration"
 #~ msgctxt "@title:window"
 #~ msgid "Template Configuration"
 #~ msgstr "Sagatavju konfigurēšana"
@@ -9709,22 +9438,11 @@ msgstr "&Atcelt"
 #~ msgstr "Pārsūtīt vēstuli"
 
 #, fuzzy
-#~| msgid "&Quote indicator:"
 #~ msgctxt "@label:textbox Prefix for quoted message lines"
 #~ msgid "&Quote indicator:"
 #~ msgstr "&Citāta indikators:"
 
 #, fuzzy
-#~| msgid ""
-#~| "\n"
-#~| "             <qt>The following placeholders are supported in the quote "
-#~| "indicator:\n"
-#~| "             <ul>\n"
-#~| "             <li>%f: sender's initials</li>\n"
-#~| "             <li>%%: percent sign</li>\n"
-#~| "             <li>%_: space</li>\n"
-#~| "             </ul></qt>\n"
-#~| "           "
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "\n"
@@ -9975,25 +9693,21 @@ msgstr "&Atcelt"
 #~ msgstr "Grupdarba mapju va&loda:"
 
 #, fuzzy
-#~| msgid "English"
 #~ msgctxt "@item:inlistbox Adjective, language"
 #~ msgid "English"
 #~ msgstr "Angļu"
 
 #, fuzzy
-#~| msgid "German"
 #~ msgctxt "@item:inlistbox Adjective, language"
 #~ msgid "German"
 #~ msgstr "Vācu"
 
 #, fuzzy
-#~| msgid "French"
 #~ msgctxt "@item:inlistbox Adjective, language"
 #~ msgid "French"
 #~ msgstr "Franču"
 
 #, fuzzy
-#~| msgid "Dutch"
 #~ msgctxt "@item:inlistbox Adjective, language"
 #~ msgid "Dutch"
 #~ msgstr "Holandiešu"
@@ -10042,7 +9756,6 @@ msgstr "&Atcelt"
 #~ msgstr "&Pīkstiens"
 
 #, fuzzy
-#~| msgid "Show for each folder the number of newly arrived messages"
 #~ msgid "Show for each  folder the number of newly arrived messages"
 #~ msgstr "Rādīt jauno vēstuļu skaitu katrā mapē"
 
@@ -10050,7 +9763,6 @@ msgstr "&Atcelt"
 #~ msgstr "Detal&izēts jaunu vēstuļu paziņojums"
 
 #, fuzzy
-#~| msgid "Other Actio&ns"
 #~ msgid "Other Actio&ns..."
 #~ msgstr "Citas &darbības"
 
@@ -10105,7 +9817,6 @@ msgstr "&Atcelt"
 #~ msgstr "Ar Exchange savietojami ielūgumu &nosaukumi"
 
 #, fuzzy
-#~| msgid "Outlook-compatible attachment naming"
 #~ msgid "Outlook compatible invitation reply comments"
 #~ msgstr "Ar Outlook savietojami pielikumu nosaukumi"
 
@@ -10120,7 +9831,6 @@ msgstr "&Atcelt"
 #~ msgstr "&Automātiska ielūgumu izstūtīšana"
 
 #, fuzzy
-#~| msgid "&Options"
 #~ msgid "Options"
 #~ msgstr "&Opcijas"
 
@@ -10150,7 +9860,6 @@ msgstr "&Atcelt"
 #~ msgstr "Ciklot pa visām mapēm"
 
 #, fuzzy
-#~| msgid "Loop in All Folders"
 #~ msgid "Loop in All Marked Folders"
 #~ msgstr "Ciklot pa visām mapēm"
 
@@ -10618,22 +10327,18 @@ msgstr "&Atcelt"
 #~ msgstr "Vēstuļu priekšapskates panelis"
 
 #, fuzzy
-#~| msgid "Show the message preview pane belo&w the message list"
 #~ msgid "Show the message preview pane below the message list"
 #~ msgstr "Rādīt vēstules priekšapskates paneli &zem vēstuļu saraksta"
 
 #, fuzzy
-#~| msgid "Show the message preview pane ne&xt to the message list"
 #~ msgid "Show the message preview pane next to the message list"
 #~ msgstr "Rādīt vēstules priekšapskates paneli &blakus vēstuļu sarakstam"
 
 #, fuzzy
-#~| msgid "Lon&g folder list"
 #~ msgid "Long folder list"
 #~ msgstr "&Garš mapju saraksts"
 
 #, fuzzy
-#~| msgid "Shor&t folder list"
 #~ msgid "Short folder list"
 #~ msgstr "Ī&ss mapju saraksts"
 
@@ -10710,12 +10415,10 @@ msgstr "&Atcelt"
 #~ msgstr "Vēstules struktūras skatītāja novietojums"
 
 #, fuzzy
-#~| msgid "Abo&ve the message pane"
 #~ msgid "Above the message pane"
 #~ msgstr "&Virs vēstuļu paneļa"
 
 #, fuzzy
-#~| msgid "&Below the message pane"
 #~ msgid "Below the message pane"
 #~ msgstr "&Zem vēstuļu paneļa"
 
@@ -10723,27 +10426,22 @@ msgstr "&Atcelt"
 #~ msgstr "Vēstules struktūras skatītājs"
 
 #, fuzzy
-#~| msgid "Show &never"
 #~ msgid "Show never"
 #~ msgstr "Nerādīt &nekad"
 
 #, fuzzy
-#~| msgid "Show alway&s"
 #~ msgid "Show always"
 #~ msgstr "Rādīt vie&nmēr"
 
 #, fuzzy
-#~| msgid "Show HTML stat&us bar"
 #~ msgid "Show HTML status bar"
 #~ msgstr "Rādīt HTML stat&usa joslu"
 
 #, fuzzy
-#~| msgid "Show s&pam status in fancy headers"
 #~ msgid "Show spam status in fancy headers"
 #~ msgstr "Rādīt &mēstules statusu izrotātajā galvenē"
 
 #, fuzzy
-#~| msgid "has no attachment"
 #~ msgid "How attachments are shown"
 #~ msgstr "nav pielikuma"
 
@@ -10775,7 +10473,6 @@ msgstr "&Atcelt"
 #~ msgstr "Citēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgid "Allow out-of-office settings to to be changeable by the user."
 #~ msgid "Allow out-of-office settings to be changeable by the user."
 #~ msgstr "Atļaut lietotājam mainīt \"Neesmu birojā\" iestatījumus."
 
@@ -10800,7 +10497,6 @@ msgstr "&Atcelt"
 #~ "Palažot KMail, pārbaudīt vai Neesmu birojā atbildētājs joprojām ir aktīvs."
 
 #, fuzzy
-#~| msgid "Quoted Message"
 #~ msgid "Quoted Message Text"
 #~ msgstr "Citēts teksts"
 
@@ -10865,7 +10561,6 @@ msgstr "&Atcelt"
 #~ msgstr "Sūtītāja lauka uzvārds"
 
 #, fuzzy
-#~| msgid "All Recipients"
 #~ msgid "Addresses of all recipients"
 #~ msgstr "Visi saņēmēji"
 
@@ -10909,7 +10604,6 @@ msgstr "&Atcelt"
 #~ msgstr "Izlaist vēstules tekstu caur programmu un aizvietot ar rezultātu"
 
 #, fuzzy
-#~| msgid "Signature"
 #~ msgctxt "Inserts user signature, also known as footer, into message"
 #~ msgid "Signature"
 #~ msgstr "Paraksts"
@@ -11176,7 +10870,6 @@ msgstr "&Atcelt"
 #~ "izdzēst arī no severa?</p></qt>"
 
 #, fuzzy
-#~| msgid "C&ancel"
 #~ msgid "Canceled"
 #~ msgstr "&Atcelt"
 
@@ -11281,17 +10974,12 @@ msgstr "&Atcelt"
 #~ msgstr "Neizdevās pabeigt LIST operāciju."
 
 #, fuzzy
-#~| msgid "Only check for new mail"
 #~ msgid ""
 #~ "Error while checking account %1 for new mail:\n"
 #~ "%2"
 #~ msgstr "Tikai pārbaudīt pienākušo pastu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Your server does not support the TOP command. Therefore it is not "
-#~| "possible to fetch the headers of large emails first, before downloading "
-#~| "them."
 #~ msgid ""
 #~ "Your POP3 server (Account: %1) does not support the TOP command. "
 #~ "Therefore it is not possible to fetch the headers of large emails first, "
@@ -11695,7 +11383,6 @@ msgstr "&Atcelt"
 #~ msgstr "Saglabāt saiti kā..."
 
 #, fuzzy
-#~| msgid "Message Structure Viewer"
 #~ msgid "Show Message Structure"
 #~ msgstr "Vēstules struktūras skatītājs"
 
@@ -12434,7 +12121,6 @@ msgstr "&Atcelt"
 #~ "Jūš mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tiešām nosūtīt?"
 
 #, fuzzy
-#~| msgid "Too many receipients"
 #~ msgid "Too many recipients"
 #~ msgstr "Pārāk daudz saņēmēju"
 
@@ -12442,7 +12128,6 @@ msgstr "&Atcelt"
 #~ msgstr "R&ediģēt saņēmējus"
 
 #, fuzzy
-#~| msgid "Login Information"
 #~ msgid "Lose Formatting"
 #~ msgstr "Pieteikšanās informācija"
 
@@ -12637,7 +12322,6 @@ msgstr "&Atcelt"
 #~ msgstr "Konts nosaukums"
 
 #, fuzzy
-#~| msgid "Apply this filter to &sent messages"
 #~ msgid "Apply this filter &before sending messages"
 #~ msgstr "Piemērot šo filtru no&sūtītajām vēstulēm"
 
@@ -12688,9 +12372,6 @@ msgstr "&Atcelt"
 #~ "il."
 
 #, fuzzy
-#~| msgid ""
-#~| "The following filters have not been saved because they were invalid (e."
-#~| "g. containing no actions or no search rules)."
 #~ msgid ""
 #~ "The following filters are invalid (e.g. containing no actions or no "
 #~ "search rules). Discard or edit invalid filters?"
@@ -12699,8 +12380,6 @@ msgstr "&Atcelt"
 #~ "nav meklēšanas kritēriju)."
 
 #, fuzzy
-#~| msgctxt "MDN type"
-#~| msgid "Displayed"
 #~ msgid "Discard"
 #~ msgstr "Parādīta"
 
@@ -12764,8 +12443,6 @@ msgstr "&Atcelt"
 #~ msgstr "Izlasītās vēstules noveco pēc"
 
 #, fuzzy
-#~| msgid " day"
-#~| msgid_plural " days"
 #~ msgctxt "Expire messages after %1"
 #~ msgid " day"
 #~ msgid_plural " days"
@@ -12832,16 +12509,6 @@ msgstr "&Atcelt"
 #~ "mēģināt ieslēgt šo iespēju un paskatīties kas notiek."
 
 #, fuzzy
-#~| msgid ""
-#~| "Please note that this feature can cause some POP3 servers that do not "
-#~| "support pipelining to send corrupted mail;\n"
-#~| "this is configurable, though, because some servers support pipelining "
-#~| "but do not announce their capabilities. To check whether your POP3 "
-#~| "server announces pipelining support use the \"Check What the Server "
-#~| "Supports\" button at the bottom of the dialog;\n"
-#~| "if your server does not announce it, but you want more speed, then you "
-#~| "should do some testing first by sending yourself a batch of mail and "
-#~| "downloading it."
 #~ msgid ""
 #~ "Please note that this feature can cause some POP3 servers that do not "
 #~ "support pipelining to send corrupted mail;\n"
@@ -13249,8 +12916,6 @@ msgstr "&Atcelt"
 #~ msgstr "R&ediģēt vēstuli"
 
 #, fuzzy
-#~| msgctxt "Message->Forward->"
-#~| msgid "As &Attachment..."
 #~ msgctxt "@action:inmenu Message->Forward->"
 #~ msgid "As &Attachment..."
 #~ msgstr "kā &pielikumu..."
@@ -13303,9 +12968,6 @@ msgstr "&Atcelt"
 #~ msgstr "%1 no %2 ierindotajām vēstulēm veiksmīgi nosūtītas."
 
 #, fuzzy
-#~| msgid ""
-#~| "Critical error: Unable to process sent mail (out of space?)Moving "
-#~| "failing message to \"sent-mail\" folder."
 #~ msgid ""
 #~ "Critical error: Unable to execute filters before sending message (out of "
 #~ "space?)"
@@ -13409,43 +13071,36 @@ msgstr "&Atcelt"
 #~ msgstr "Izvēlētais fails nav lasāms. Varbūt jums nav atļauju to lasīt."
 
 #, fuzzy
-#~| msgid "%1's %2"
 #~ msgctxt "calendar|tasks|contacts=%2 belonging to %1"
 #~ msgid "%1's %2"
 #~ msgstr "%1 %2"
 
 #, fuzzy
-#~| msgid "My %1 (%2)"
 #~ msgctxt "folder name (folder storage name)"
 #~ msgid "%1 (%2)"
 #~ msgstr "Mans %1 (%2)"
 
 #, fuzzy
-#~| msgid "My %1"
 #~ msgctxt "My Calendar"
 #~ msgid "My %1"
 #~ msgstr "Mans %1"
 
 #, fuzzy
-#~| msgid "My %1"
 #~ msgctxt "My Contacts"
 #~ msgid "My %1"
 #~ msgstr "Mans %1"
 
 #, fuzzy
-#~| msgid "My %1"
 #~ msgctxt "My Journal"
 #~ msgid "My %1"
 #~ msgstr "Mans %1"
 
 #, fuzzy
-#~| msgid "My %1"
 #~ msgctxt "My Notes"
 #~ msgid "My %1"
 #~ msgstr "Mans %1"
 
 #, fuzzy
-#~| msgid "My %1"
 #~ msgctxt "My Tasks"
 #~ msgid "My %1"
 #~ msgstr "Mans %1"
@@ -13510,7 +13165,6 @@ msgstr "&Atcelt"
 #~ msgstr "Vēstules statuss"
 
 #, fuzzy
-#~| msgid "Message Tags"
 #~ msgid "Message Tag"
 #~ msgstr "Vēstules tagi"
 
@@ -14006,7 +13660,6 @@ msgstr "&Atcelt"
 #~ msgstr "Mainīt kodējumu"
 
 #, fuzzy
-#~| msgid "From"
 #~ msgid "Form"
 #~ msgstr "No"
 
@@ -14028,7 +13681,6 @@ msgstr "&Atcelt"
 #~ msgstr "Vēstuļu saraksts - datuma lauks"
 
 #, fuzzy
-#~| msgid "Select View Appearance (Theme)"
 #~ msgid "Appearance (Theme)"
 #~ msgstr "Izvēlēties izskatu (tēmu)"
 
@@ -14061,23 +13713,6 @@ msgstr "&Atcelt"
 #~ msgstr "Nederīga atbilde no servera."
 
 #, fuzzy
-#~| msgctxt ""
-#~| "Default template for forwarded messages.%1: forward phrase, e.g. "
-#~| "\"Forwarded Message\", %2: subject of original message, %3: date of "
-#~| "original message, %4: mail address of sender of original message, %5: "
-#~| "mail address of receiver of original message, %6: text of original "
-#~| "message"
-#~| msgid ""
-#~| "\n"
-#~| "----------  %1  ----------\n"
-#~| "\n"
-#~| "Subject: %2\n"
-#~| "Date: %3\n"
-#~| "From: %4\n"
-#~| "To: %5\n"
-#~| "\n"
-#~| "%6\n"
-#~| "-------------------------------------------------------\n"
 #~ msgctxt ""
 #~ "Default template for forwarded messages.%1: forward phrase, e.g. "
 #~ "\"Forwarded Message\", %2: subject of original message, %3: date of "
@@ -14106,7 +13741,6 @@ msgstr "&Atcelt"
 #~ "%6-------------------------------------------------------\n"
 
 #, fuzzy
-#~| msgid "Phrases has been converted to templates"
 #~ msgid "Phrases have been converted to templates"
 #~ msgstr "Frāzes ir pārveidotas par sagatavēm"
 
@@ -14117,19 +13751,16 @@ msgstr "&Atcelt"
 #~ msgstr "Rādīt kolonas:"
 
 #, fuzzy
-#~| msgid "Name"
 #~ msgctxt "@title:column Mail account name"
 #~ msgid "Name"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgid "Type"
 #~ msgctxt "@title:column Mail account type (eg. POP3)"
 #~ msgid "Type"
 #~ msgstr "Tips"
 
 #, fuzzy
-#~| msgid "Folder"
 #~ msgctxt "@title:column Mail account destination folder"
 #~ msgid "Folder"
 #~ msgstr "Mape"
@@ -14170,7 +13801,6 @@ msgstr "&Atcelt"
 #~ msgstr "Pārtraukts"
 
 #, fuzzy
-#~| msgid "Advanced"
 #~ msgctxt "@title:tab Advanced settings"
 #~ msgid "Advanced"
 #~ msgstr "Paplašināti"
@@ -14222,7 +13852,6 @@ msgstr "&Atcelt"
 #~ msgstr "Uzstādīt kursora pozīciju"
 
 #, fuzzy
-#~| msgid "%"
 #~ msgid "%1"
 #~ msgstr "%"
 

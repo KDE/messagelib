@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-24 00:51+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -869,7 +869,7 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni jaunām e-pasta vēstulēm. Vairāk informācijas "
-"par veidnes izveidi varat iegūt, šajā lodziņā nospiežot saiti „Kā tas "
+"par veidnes izveidi varat iegūt, šajā dialoglodziņā nospiežot saiti „Kā tas "
 "darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_reply)
@@ -896,8 +896,8 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni, lai atbildētu uz saņemtajām vēstulēm. "
-"Vairāk informācijas par veidnes izveidi varat iegūt, šajā lodziņā nospiežot "
-"saiti „Kā tas darbojas?“."
+"Vairāk informācijas par veidnes izveidi varat iegūt, šajā dialoglodziņā "
+"nospiežot saiti „Kā tas darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_reply_all)
 #: ui/templatesconfiguration_base.ui:165
@@ -923,8 +923,8 @@ msgid ""
 "press the \"How does this work?\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni, lai atbildētu visiem vai atbildētu "
-"vēstkopai. Vairāk informācijas par veidnes izveidi varat iegūt, šajā lodziņā "
-"nospiežot saiti „Kā tas darbojas?“."
+"vēstkopai. Vairāk informācijas par veidnes izveidi varat iegūt, šajā "
+"dialoglodziņā nospiežot saiti „Kā tas darbojas?“."
 
 #. i18n: ectx: attribute (label), widget (QWidget, page_forward)
 #: ui/templatesconfiguration_base.ui:222
@@ -950,7 +950,7 @@ msgid ""
 "\" link on this dialog."
 msgstr ""
 "Šajā zonā varat izveidot veidni vēstuļu pārsūtīšanai. Vairāk informācijas "
-"par veidnes izveidi varat iegūt, šajā lodziņā nospiežot saiti „Kā tas "
+"par veidnes izveidi varat iegūt, šajā dialoglodziņā nospiežot saiti „Kā tas "
 "darbojas?“."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
