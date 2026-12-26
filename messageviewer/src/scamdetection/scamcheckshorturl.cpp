@@ -19,7 +19,7 @@
 
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageViewer;
-QStringList ScamCheckShortUrl::sSupportedServices = QStringList();
+QStringList ScamCheckShortUrl::sSupportedServices;
 
 ScamCheckShortUrl::ScamCheckShortUrl(QObject *parent)
     : QObject(parent)
