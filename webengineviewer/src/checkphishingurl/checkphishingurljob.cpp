@@ -83,7 +83,11 @@ void CheckPhishingUrlJob::parse(const QByteArray &replyStr)
 
 void CheckPhishingUrlJob::slotCheckUrlFinished(QNetworkReply *reply)
 {
-    parse(reply->readAll());
+    if (reply->error() == QNetworkReply::NoError) {
+        parse(reply->readAll());
+    } else {
+        Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::Unknown, d->mUrl);
+    }
     reply->deleteLater();
     deleteLater();
 }
@@ -155,8 +159,6 @@ void CheckPhishingUrlJob::slotError(QNetworkReply::NetworkError error)
 {
     auto reply = qobject_cast<QNetworkReply *>(sender());
     qCWarning(WEBENGINEVIEWER_LOG) << " error " << error << " error string : " << reply->errorString();
-    reply->deleteLater();
-    deleteLater();
 }
 
 bool CheckPhishingUrlJob::canStart() const

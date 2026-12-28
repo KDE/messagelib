@@ -23,7 +23,6 @@ class WebEngineViewer::SearchFullHashJobPrivate
 public:
     SearchFullHashJobPrivate() = default;
 
-    [[nodiscard]] bool foundExactHash(const QList<QByteArray> &listLongHash);
     QHash<QByteArray, QByteArray> mHashs;
     QUrl mUrl;
     QStringList mDatabaseHashes;
@@ -91,61 +90,42 @@ void SearchFullHashJob::parse(const QByteArray &replyStr)
             // TODO
             // const QString minimumWaitDuration = answer.value(u"minimumWaitDuration"_s).toString();
             // const QString negativeCacheDuration = answer.value(u"negativeCacheDuration"_s).toString();
-            // Implement multi match ?
-            const auto numberOfInfo{info.count()};
-            if (numberOfInfo == 1) {
-                const QVariantMap map = info.at(0).toMap();
-                const QString threatTypeStr = map[u"threatType"_s].toString();
-
-                // const QString cacheDuration = map[u"cacheDuration"_s].toString();
-
-                if (threatTypeStr == "MALWARE"_L1) {
-                    const QVariantMap urlMap = map[u"threat"_s].toMap();
-                    QList<QByteArray> hashList;
-                    QMap<QString, QVariant>::const_iterator urlMapIt = urlMap.cbegin();
-                    const QMap<QString, QVariant>::const_iterator urlMapItEnd = urlMap.cend();
-                    hashList.reserve(urlMap.count());
-                    for (; urlMapIt != urlMapItEnd; ++urlMapIt) {
-                        hashList << urlMapIt.value().toByteArray();
-                    }
-
-                    if (d->foundExactHash(hashList)) {
-                        Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::MalWare, d->mUrl);
-                    } else {
-                        Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::Unknown, d->mUrl);
-                    }
-                    const QVariantMap threatEntryMetadataMap = map[u"threatEntryMetadata"_s].toMap();
-                    if (!threatEntryMetadataMap.isEmpty()) {
-                        // TODO
-                    }
-                } else {
-                    qCWarning(WEBENGINEVIEWER_LOG) << " SearchFullHashJob::parse threatTypeStr : " << threatTypeStr;
-                }
-            } else if (numberOfInfo == 0) {
+            if (info.isEmpty()) {
                 Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::Ok, d->mUrl);
             } else {
-                qCWarning(WEBENGINEVIEWER_LOG) << " SearchFullHashJob::parse matches multi element : " << info.count();
-                Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::Unknown, d->mUrl);
+                auto status = WebEngineViewer::CheckPhishingUrlUtil::Unknown;
+                for (const QVariant &match : info) {
+                    const QVariantMap map = match.toMap();
+                    const QString threatTypeStr = map[u"threatType"_s].toString();
+
+                    // const QString cacheDuration = map[u"cacheDuration"_s].toString();
+
+                    if (threatTypeStr != "MALWARE"_L1) {
+                        qCWarning(WEBENGINEVIEWER_LOG) << " SearchFullHashJob::parse threatTypeStr : " << threatTypeStr;
+                        continue;
+                    }
+                    // TODO use threatEntryMetadata
+                    const QByteArray hash = map[u"threat"_s].toMap().value(u"hash"_s).toByteArray();
+                    if (d->mHashs.contains(hash)) {
+                        status = WebEngineViewer::CheckPhishingUrlUtil::MalWare;
+                        break;
+                    }
+                }
+                Q_EMIT result(status, d->mUrl);
             }
         }
     }
     deleteLater();
 }
 
-bool SearchFullHashJobPrivate::foundExactHash(const QList<QByteArray> &listLongHash)
-{
-    const QList<QByteArray> lstLongHash = mHashs.keys();
-    for (const QByteArray &ba : lstLongHash) {
-        if (listLongHash.contains(ba)) {
-            return true;
-        }
-    }
-    return false;
-}
-
 void SearchFullHashJob::slotCheckUrlFinished(QNetworkReply *reply)
 {
-    parse(reply->readAll());
+    if (reply->error() == QNetworkReply::NoError) {
+        parse(reply->readAll());
+    } else {
+        Q_EMIT result(WebEngineViewer::CheckPhishingUrlUtil::Unknown, d->mUrl);
+        deleteLater();
+    }
     reply->deleteLater();
 }
 
@@ -206,11 +186,10 @@ QByteArray SearchFullHashJob::jsonRequest() const
 
     QVariantList threatEntriesList;
 
-    QVariantMap hashUrlMap;
+    threatEntriesList.reserve(d->mHashs.count());
     for (auto i = d->mHashs.cbegin(), end = d->mHashs.cend(); i != end; ++i) {
-        hashUrlMap.insert(u"hash"_s, i.value());
+        threatEntriesList.append(QVariantMap{{u"hash"_s, i.value()}});
     }
-    threatEntriesList.append(hashUrlMap);
 
     threatMap.insert(u"threatEntries"_s, threatEntriesList);
 
@@ -249,8 +228,6 @@ void SearchFullHashJob::slotError(QNetworkReply::NetworkError error)
 {
     auto reply = qobject_cast<QNetworkReply *>(sender());
     qCWarning(WEBENGINEVIEWER_LOG) << " error " << error << " error string : " << reply->errorString();
-    reply->deleteLater();
-    deleteLater();
 }
 
 bool SearchFullHashJob::canStart() const

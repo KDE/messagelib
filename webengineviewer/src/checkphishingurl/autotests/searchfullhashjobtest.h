@@ -19,4 +19,7 @@ private Q_SLOTS:
     void shouldNotBeAbleToStartWithEmptyUrl();
     void shouldCreateRequest_data();
     void shouldCreateRequest();
+    void shouldSendAllHashPrefixes();
+    void shouldParseMatches_data();
+    void shouldParseMatches();
 };

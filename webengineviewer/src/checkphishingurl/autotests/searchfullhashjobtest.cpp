@@ -8,6 +8,10 @@
 
 #include "../checkphishingurlutil.h"
 #include "../searchfullhashjob.h"
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QSignalSpy>
 #include <QTest>
 
 using namespace Qt::Literals::StringLiterals;
@@ -68,6 +72,68 @@ void SearchFullHashJobTest::shouldCreateRequest()
     if (canStart) {
         QCOMPARE(job.jsonRequest(), request.toLatin1());
     }
+}
+
+void SearchFullHashJobTest::shouldSendAllHashPrefixes()
+{
+    // GIVEN
+    WebEngineViewer::SearchFullHashJob job;
+    job.setSearchHashs({{"long1"_ba, "short1"_ba}, {"long2"_ba, "short2"_ba}, {"long3"_ba, "short3"_ba}});
+
+    // WHEN
+    const QJsonObject request = QJsonDocument::fromJson(job.jsonRequest()).object();
+
+    // THEN
+    const QJsonArray entries = request["threatInfo"_L1]["threatEntries"_L1].toArray();
+    QStringList prefixes;
+    for (const auto &entry : entries) {
+        prefixes.append(entry["hash"_L1].toString());
+    }
+    prefixes.sort();
+    QCOMPARE(prefixes, (QStringList{u"short1"_s, u"short2"_s, u"short3"_s}));
+}
+
+void SearchFullHashJobTest::shouldParseMatches_data()
+{
+    using WebEngineViewer::CheckPhishingUrlUtil::UrlStatus;
+    QTest::addColumn<QByteArray>("reply");
+    QTest::addColumn<UrlStatus>("status");
+
+    const QByteArray exact = R"({"threatType":"MALWARE","threat":{"hash":"long2"}})"_ba;
+    const QByteArray other = R"({"threatType":"MALWARE","threat":{"hash":"other"}})"_ba;
+    const QByteArray otherType = R"({"threatType":"SOCIAL_ENGINEERING","threat":{"hash":"long1"}})"_ba;
+    const auto reply = [](const QByteArrayList &matches) {
+        return QByteArray(R"({"matches":[)" + matches.join(',') + "]}");
+    };
+
+    QTest::newRow("invalid json") << "foo"_ba << UrlStatus::Unknown;
+    QTest::newRow("empty answer") << "{}"_ba << UrlStatus::Ok;
+    QTest::newRow("one exact match") << reply({exact}) << UrlStatus::MalWare;
+    QTest::newRow("one other hash") << reply({other}) << UrlStatus::Unknown;
+    QTest::newRow("one other threat type") << reply({otherType}) << UrlStatus::Unknown;
+    QTest::newRow("exact match first") << reply({exact, other}) << UrlStatus::MalWare;
+    QTest::newRow("exact match last") << reply({otherType, other, exact}) << UrlStatus::MalWare;
+    QTest::newRow("several other hashes") << reply({other, other}) << UrlStatus::Unknown;
+}
+
+void SearchFullHashJobTest::shouldParseMatches()
+{
+    // GIVEN
+    QFETCH(QByteArray, reply);
+    QFETCH(WebEngineViewer::CheckPhishingUrlUtil::UrlStatus, status);
+    const QUrl url(u"http://www.kde.org"_s);
+    WebEngineViewer::SearchFullHashJob job;
+    job.setSearchFullHashForUrl(url);
+    job.setSearchHashs({{"long1"_ba, "short1"_ba}, {"long2"_ba, "short2"_ba}});
+    QSignalSpy spy(&job, &WebEngineViewer::SearchFullHashJob::result);
+
+    // WHEN
+    job.parse(reply);
+
+    // THEN
+    QCOMPARE(spy.count(), 1);
+    QCOMPARE(spy.at(0).at(0).value<WebEngineViewer::CheckPhishingUrlUtil::UrlStatus>(), status);
+    QCOMPARE(spy.at(0).at(1).toUrl(), url);
 }
 
 QTEST_GUILESS_MAIN(SearchFullHashJobTest)
