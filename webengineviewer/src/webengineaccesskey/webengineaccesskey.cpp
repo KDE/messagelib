@@ -64,7 +64,12 @@ public:
     WebEngineAccessKey *const q = nullptr;
 };
 
-static QString linkElementKey(const WebEngineViewer::WebEngineAccessKeyAnchor &element, const QUrl &baseUrl)
+struct UrlElement {
+    QString urlResolved;
+    QString unDuplicatedUrl;
+};
+
+static UrlElement linkElementKey(const WebEngineViewer::WebEngineAccessKeyAnchor &element, const QUrl &baseUrl)
 {
     // qDebug()<<" element.href()"<<element.href();
     if (!element.href().isEmpty()) {
@@ -75,7 +80,7 @@ static QString linkElementKey(const WebEngineViewer::WebEngineAccessKeyAnchor &e
             linkKey += u'+';
             linkKey += element.target();
         }
-        return linkKey;
+        return {url.toString(), linkKey};
     }
     return {};
 }
@@ -84,15 +89,16 @@ static void
 handleDuplicateLinkElements(const WebEngineViewer::WebEngineAccessKeyAnchor &element, QHash<QString, QChar> *dupLinkList, QChar *accessKey, const QUrl &baseUrl)
 {
     if (element.tagName().compare("A"_L1, Qt::CaseInsensitive) == 0) {
-        const QString linkKey(linkElementKey(element, baseUrl));
+        const UrlElement linkKey(linkElementKey(element, baseUrl));
+        const QString unDuplicatedUrl = linkKey.unDuplicatedUrl;
         // qDebug() << "LINK KEY:" << linkKey;
-        if (dupLinkList->contains(linkKey)) {
+        if (dupLinkList->contains(unDuplicatedUrl)) {
             // qDebug() << "***** Found duplicate link element:" << linkKey;
-            *accessKey = dupLinkList->value(linkKey);
-        } else if (!linkKey.isEmpty()) {
-            dupLinkList->insert(linkKey, *accessKey);
+            *accessKey = dupLinkList->value(unDuplicatedUrl);
+        } else if (!unDuplicatedUrl.isEmpty()) {
+            dupLinkList->insert(unDuplicatedUrl, *accessKey);
         }
-        if (linkKey.isEmpty()) {
+        if (unDuplicatedUrl.isEmpty()) {
             *accessKey = QChar();
         }
     }
@@ -134,10 +140,11 @@ bool WebEngineAccessKeyPrivate::checkForAccessKey(QKeyEvent *event)
     if (it != mAccessKeyNodes.constEnd()) {
         const WebEngineViewer::WebEngineAccessKeyAnchor element = *it;
         if (element.tagName().compare("A"_L1, Qt::CaseInsensitive) == 0) {
-            const QString linkKey(linkElementKey(element, mWebEngine->url()));
-            if (!linkKey.isEmpty()) {
+            const UrlElement linkKey(linkElementKey(element, mWebEngine->url()));
+            const QString unDuplicatedUrl = linkKey.urlResolved;
+            if (!unDuplicatedUrl.isEmpty()) {
                 // qDebug()<<" WebEngineAccessKey::checkForAccessKey****"<<linkKey;
-                Q_EMIT q->openUrl(QUrl(linkKey));
+                Q_EMIT q->openUrl(QUrl(unDuplicatedUrl));
                 handled = true;
             }
         }
