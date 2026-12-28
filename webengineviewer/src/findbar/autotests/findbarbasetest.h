@@ -20,4 +20,6 @@ private Q_SLOTS:
     void shouldClearLineWhenClose();
     void shouldEnableDisableNextPreviousButton();
     void shouldClearAllWhenShowBar();
+    void shouldSearchOnceWhenPressingReturn_data();
+    void shouldSearchOnceWhenPressingReturn();
 };

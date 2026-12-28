@@ -40,6 +40,7 @@ repos:
    rev: v2.4.3
    hooks:
     - id: codespell
+      exclude: (webengineviewer/src/findbar/autotests/findbarbasetest.cpp)
  - repo: https://github.com/BlankSpruce/gersemi
    rev: 0.25.4
    hooks:

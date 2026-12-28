@@ -85,7 +85,16 @@ FindBarBase::FindBarBase(QWidget *parent)
     connect(mFindPrevBtn, &QPushButton::clicked, this, &FindBarBase::findPrev);
     connect(mCaseSensitiveAct, &QAction::toggled, this, &FindBarBase::caseSensitivityChanged);
     connect(mSearch, &QLineEdit::textChanged, this, &FindBarBase::autoSearch);
-    connect(mSearch, &QLineEdit::returnPressed, this, &FindBarBase::findNext);
+    connect(mSearch, &QLineEdit::returnPressed, this, [this]() {
+        if (mSearch->text().isEmpty()) {
+            return;
+        }
+        if (QGuiApplication::keyboardModifiers() & Qt::ShiftModifier) {
+            findPrev();
+        } else {
+            findNext();
+        }
+    });
 
     mStatus = new QLabel(this);
     mStatus->setObjectName("status"_L1);
@@ -257,7 +266,8 @@ bool FindBarBase::event(QEvent *e)
             if (shortCutOverride) {
                 return true;
             }
-            if (mSearch->text().isEmpty()) {
+            // QLineEdit propagates Return after emitting returnPressed, which already searched
+            if (mSearch->hasFocus() || mSearch->text().isEmpty()) {
                 return true;
             }
             if (kev->modifiers() & Qt::ShiftModifier) {
