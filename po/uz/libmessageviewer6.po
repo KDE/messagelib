@@ -412,7 +412,7 @@ msgstr "List-Id:"
 #: dkim-verify/dkimrulewidget.cpp:48 header/grantleeheaderformatter.cpp:278
 #, kde-format
 msgid "From:"
-msgstr "Dan:"
+msgstr "Kimdan:"
 
 #: dkim-verify/dkimrulewidget.cpp:49
 #, kde-format
@@ -761,7 +761,7 @@ msgstr "Spam filtri bali raqam emas"
 #: header/headerstyle_util.cpp:172
 #, kde-format
 msgid "Threshold not a valid number"
-msgstr "Çegara qiymati haqiqiy raqam emas"
+msgstr "Çegara qiymati yaroqli raqam emas"
 
 #: header/headerstyle_util.cpp:175
 #, kde-format
@@ -826,12 +826,12 @@ msgstr "Kimga: "
 #: header/plainheaderstyle.cpp:126
 #, kde-format
 msgid "CC: "
-msgstr "CC: "
+msgstr "Nusxa: "
 
 #: header/plainheaderstyle.cpp:133
 #, kde-format
 msgid "BCC: "
-msgstr "BCC: "
+msgstr "Yaşirin nusxa: "
 
 #: header/plainheaderstyle.cpp:138
 #, kde-format
@@ -1927,7 +1927,7 @@ msgstr ""
 #, kde-format
 msgctxt "to view something"
 msgid "View"
-msgstr "Köriniş"
+msgstr "Köriş"
 
 #: viewer/viewer_p.cpp:503
 #, kde-format

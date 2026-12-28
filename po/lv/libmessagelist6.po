@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 01:04+0000\n"
-"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -134,7 +134,7 @@ msgstr "Priekšroka ātrumam"
 #: core/aggregation.cpp:233
 #, kde-format
 msgid "Batch Job (No Interactivity)"
-msgstr "Masveida darbs (bez interaktivitātes)"
+msgstr "Pakešdarbs (bez interaktivitātes)"
 
 #: core/item.cpp:253 core/messageitem.cpp:490
 #, kde-format

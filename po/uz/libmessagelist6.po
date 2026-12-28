@@ -436,7 +436,7 @@ msgstr "Teglar röyxati"
 #: core/manager.cpp:678
 #, kde-format
 msgid "Smart"
-msgstr "Ixçam"
+msgstr "Aqlli"
 
 #: core/manager.cpp:678
 #, kde-format
@@ -1298,7 +1298,7 @@ msgstr "Xat harakat bandi"
 #: core/widgets/searchlinecommand.cpp:218
 #, kde-format
 msgid "AND"
-msgstr "AND"
+msgstr "VA"
 
 #: core/widgets/searchlinecommandbuttonswidget.cpp:51
 #, kde-format

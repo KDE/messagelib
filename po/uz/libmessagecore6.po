@@ -107,8 +107,8 @@ msgid ""
 "actual size of the file.</p>"
 msgstr ""
 "<p>Ilovaning taxminiy ölçami:</p><p>Şuni yodda tutingki, elektron xatda "
-"base64 bilan kodlangan ikkilik fayl faylning haqiqiy ölçamidan tört uçdan "
-"bir qism köproq joy egallaydi.</p>"
+"base64 bilan kodlangan ikkilik fayl faylning haqiqiy ölçamining üçdan tört "
+"qismiga teng joy egallaydi.</p>"
 
 #: attachment/attachmentpropertiesdialog.cpp:149
 #, kde-format
