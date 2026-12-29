@@ -1233,8 +1233,8 @@ void ViewerPrivate::setMessagePart(KMime::Content *node)
 
     if (node) {
         mMessagePartNode = node;
-        if (node->bodyIsMessage()) {
-            if (const auto subject = node->bodyAsMessage()->subject(KMime::CreatePolicy::DontCreate)) {
+        if (const auto message = node->bodyAsMessage()) {
+            if (const auto subject = message->subject(KMime::CreatePolicy::DontCreate)) {
                 mMainWindow->setWindowTitle(subject->asUnicodeString());
             }
         } else {
@@ -2213,6 +2213,12 @@ void ViewerPrivate::attachmentView(KMime::Content *atmNode)
         const bool isEncapsulatedMessage = atmNode->parent() && atmNode->parent()->bodyIsMessage();
         if (isEncapsulatedMessage) {
             attachmentViewMessage(atmNode->parent()->bodyAsMessage());
+        } else if (atmNode->bodyIsMessage() && !atmNode->bodyAsMessage()) {
+            // The type was guessed from the data after parsing, see NodeHelper::magicSetType(), so there is no parsed message yet.
+            std::shared_ptr<KMime::Message> message(new KMime::Message);
+            message->setContent(KMime::CRLFtoLF(atmNode->decodedBody()));
+            message->parse();
+            attachmentViewMessage(message);
         } else if (const auto ct = atmNode->contentType(KMime::CreatePolicy::DontCreate); ct && (qstricmp(ct->mediaType().constData(), "text") == 0)
                    && ((qstricmp(ct->subType().constData(), "x-vcard") == 0) || (qstricmp(ct->subType().constData(), "directory") == 0))) {
             setMessagePart(atmNode);
