@@ -2242,8 +2242,8 @@ void ViewerPrivate::slotDelayPrintPreview()
     auto printMessage = new PrintMessage(this);
     printMessage->setParentWidget(q);
     printMessage->setView(mViewer);
-    printMessage->printPreview();
     connect(printMessage, &PrintMessage::printingFinished, this, &ViewerPrivate::printingFinished);
+    printMessage->printPreview();
 }
 
 void ViewerPrivate::exportToPdf(const QString &fileName)
