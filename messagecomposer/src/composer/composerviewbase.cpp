@@ -2212,6 +2212,7 @@ bool ComposerViewBase::determineWhetherToEncrypt(bool doEncryptCompletely,
                                                KGuiItem(i18nc("@action:button", "Send &Unencrypted")))
             == KMessageBox::Cancel) {
             result = false;
+            canceled = true;
             return false;
         } else {
             markAllAttachmentsForEncryption(false);
