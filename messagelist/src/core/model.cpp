@@ -3343,7 +3343,7 @@ ModelPrivate::ViewItemJobResult ModelPrivate::viewItemJobStepInternalForJobPass1
         if (prevUnreadStatus != (!message->status().isRead())) {
             propertyChangeMask |= UnreadStatusChanged;
         }
-        if (prevImportantStatus != (!message->status().isImportant())) {
+        if (prevImportantStatus != message->status().isImportant()) {
             propertyChangeMask |= ImportantStatusChanged;
         }
 
