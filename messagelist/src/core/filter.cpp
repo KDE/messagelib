@@ -83,20 +83,17 @@ bool Filter::match(const MessageItem *item) const
             }
         }
     }
-
     if (!mSearchString.isEmpty()) {
-        if (mMatchingItemIds.contains(item->itemId())) {
-            return true;
-        }
-
-        bool searchMatches = false;
-        bool searchEveryWhere = (mOptions & SearchMessageByButtons::SearchEveryWhere);
-        if (containString(item->subject()) && ((mOptions & SearchMessageByButtons::SearchAgainstSubject) || searchEveryWhere)) {
-            searchMatches = true;
-        } else if (containString(item->sender()) && ((mOptions & SearchMessageByButtons::SearchAgainstFrom) || searchEveryWhere)) {
-            searchMatches = true;
-        } else if (containString(item->receiver()) && ((mOptions & SearchMessageByButtons::SearchAgainstTo) || searchEveryWhere)) {
-            searchMatches = true;
+        bool searchMatches = mMatchingItemIds.contains(item->itemId());
+        if (!searchMatches) {
+            const bool searchEveryWhere = (mOptions & SearchMessageByButtons::SearchEveryWhere);
+            if (containString(item->subject()) && ((mOptions & SearchMessageByButtons::SearchAgainstSubject) || searchEveryWhere)) {
+                searchMatches = true;
+            } else if (containString(item->sender()) && ((mOptions & SearchMessageByButtons::SearchAgainstFrom) || searchEveryWhere)) {
+                searchMatches = true;
+            } else if (containString(item->receiver()) && ((mOptions & SearchMessageByButtons::SearchAgainstTo) || searchEveryWhere)) {
+                searchMatches = true;
+            }
         }
         if (!searchMatches) {
             return false;
