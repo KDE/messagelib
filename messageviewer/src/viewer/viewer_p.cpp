@@ -2466,6 +2466,9 @@ void ViewerPrivate::slotAttachmentSaveAs()
 
 void ViewerPrivate::slotAttachmentSaveAll()
 {
+    if (!mMessage) {
+        return;
+    }
     const auto contents = mMessage->attachments();
     QList<QUrl> urlList;
     if (Util::saveAttachments(contents, mMainWindow, urlList)) {
