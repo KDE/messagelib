@@ -250,6 +250,8 @@ bool MessageList::StorageModel::initializeMessageItem(MessageList::Core::Message
         if (subject.isEmpty()) {
             subject = u'(' + noSubject + u')';
         }
+    } else {
+        subject = u'(' + noSubject + u')';
     }
 
     mi->setSubject(subject);
