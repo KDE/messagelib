@@ -15,6 +15,7 @@
 #include <QGpgME/SignEncryptJob>
 
 #include "messagecomposer_debug.h"
+#include <KLocalizedString>
 #include <KMime/Content>
 #include <KMime/Headers>
 #include <KMime/Message>
@@ -207,6 +208,9 @@ void SignEncryptJob::process()
     } else if (d->format & Kleo::AnySMIME) {
         proto = QGpgME::smime();
     } else {
+        setError(BugError);
+        setErrorText(i18n("Unsupported cryptographic message format."));
+        emitResult();
         return;
     }
     Q_ASSERT(proto);
