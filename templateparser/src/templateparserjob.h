@@ -275,7 +275,7 @@ private:
     /// Returns the contents of the template
     [[nodiscard]] TEMPLATEPARSER_NO_EXPORT QString findCustomTemplate(const QString &tmpl);
 
-    [[nodiscard]] TEMPLATEPARSER_NO_EXPORT QString pipe(const QString &cmd, const QString &buf);
+    [[nodiscard]] TEMPLATEPARSER_NO_EXPORT QString pipe(const QString &cmd, const QByteArray &buf);
 
     /*!
      * Called by processWithTemplate(). This adds the completely processed body to

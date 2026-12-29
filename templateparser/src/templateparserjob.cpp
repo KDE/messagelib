@@ -340,7 +340,7 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 const int len = parseQuotes(u"SYSTEM="_s, cmd, q);
                 i += len;
                 const QString pipe_cmd = q;
-                const QString str = pipe(pipe_cmd, QString());
+                const QString str = pipe(pipe_cmd, QByteArray());
                 plainBody.append(str);
                 const QString body = plainTextToHtml(str);
                 htmlBody.append(body);
@@ -352,14 +352,14 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 i += len;
                 const QString pipe_cmd = q;
                 if (d->mOrigMsg) {
-                    const QString plainStr = pipe(pipe_cmd, plainMessageText(shouldStripSignature(), NoSelectionAllowed));
+                    const QString plainStr = pipe(pipe_cmd, plainMessageText(shouldStripSignature(), NoSelectionAllowed).toUtf8());
                     QString plainQuote = quotedPlainText(plainStr);
                     if (plainQuote.endsWith(u'\n')) {
                         plainQuote.chop(1);
                     }
                     plainBody.append(plainQuote);
 
-                    const QString htmlStr = pipe(pipe_cmd, htmlMessageText(shouldStripSignature(), NoSelectionAllowed));
+                    const QString htmlStr = pipe(pipe_cmd, htmlMessageText(shouldStripSignature(), NoSelectionAllowed).toUtf8());
                     const QString htmlQuote = quotedHtmlText(htmlStr);
                     htmlBody.append(htmlQuote);
                 }
@@ -416,10 +416,10 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 i += len;
                 const QString pipe_cmd = q;
                 if (d->mOrigMsg) {
-                    const QString plainStr = pipe(pipe_cmd, plainMessageText(shouldStripSignature(), NoSelectionAllowed));
+                    const QString plainStr = pipe(pipe_cmd, plainMessageText(shouldStripSignature(), NoSelectionAllowed).toUtf8());
                     plainBody.append(plainStr);
 
-                    const QString htmlStr = pipe(pipe_cmd, htmlMessageText(shouldStripSignature(), NoSelectionAllowed));
+                    const QString htmlStr = pipe(pipe_cmd, htmlMessageText(shouldStripSignature(), NoSelectionAllowed).toUtf8());
                     htmlBody.append(htmlStr);
                 }
             } else if (cmd.startsWith("MSGPIPE="_L1)) {
@@ -429,7 +429,7 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 const int len = parseQuotes(u"MSGPIPE="_s, cmd, q);
                 i += len;
                 if (d->mOrigMsg) {
-                    const QString str = pipe(q, QString::fromLatin1(d->mOrigMsg->encodedContent()));
+                    const QString str = pipe(q, d->mOrigMsg->encodedContent());
                     plainBody.append(str);
 
                     const QString body = plainTextToHtml(str);
@@ -442,10 +442,10 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 const int len = parseQuotes(u"BODYPIPE="_s, cmd, q);
                 i += len;
                 const QString pipe_cmd = q;
-                const QString plainStr = pipe(q, plainBody);
+                const QString plainStr = pipe(q, plainBody.toUtf8());
                 plainBody.append(plainStr);
 
-                const QString htmlStr = pipe(pipe_cmd, htmlBody);
+                const QString htmlStr = pipe(pipe_cmd, htmlBody.toUtf8());
                 const QString body = plainTextToHtml(htmlStr);
                 htmlBody.append(body);
             } else if (cmd.startsWith("CLEARPIPE="_L1)) {
@@ -456,10 +456,10 @@ void TemplateParserJob::slotExtractInfoDone(const TemplateParserExtractHtmlInfoR
                 const int len = parseQuotes(u"CLEARPIPE="_s, cmd, q);
                 i += len;
                 const QString pipe_cmd = q;
-                const QString plainStr = pipe(pipe_cmd, plainBody);
+                const QString plainStr = pipe(pipe_cmd, plainBody.toUtf8());
                 plainBody = plainStr;
 
-                const QString htmlStr = pipe(pipe_cmd, htmlBody);
+                const QString htmlStr = pipe(pipe_cmd, htmlBody.toUtf8());
                 htmlBody = htmlStr;
 
                 auto header = std::make_unique<KMime::Headers::Generic>("X-KMail-CursorPos");
@@ -1338,7 +1338,7 @@ QString TemplateParserJob::findTemplate()
     return tmpl;
 }
 
-QString TemplateParserJob::pipe(const QString &cmd, const QString &buf)
+QString TemplateParserJob::pipe(const QString &cmd, const QByteArray &buf)
 {
     KProcess process;
     bool success;
@@ -1349,7 +1349,7 @@ QString TemplateParserJob::pipe(const QString &cmd, const QString &buf)
     if (process.waitForStarted(pipeTimeout())) {
         bool finished = false;
         if (!buf.isEmpty()) {
-            process.write(buf.toLatin1());
+            process.write(buf);
         }
         if (buf.isEmpty() || process.waitForBytesWritten(pipeTimeout())) {
             if (!buf.isEmpty()) {
