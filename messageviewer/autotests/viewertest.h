@@ -16,4 +16,6 @@ private Q_SLOTS:
     void shouldHaveDefaultValuesOnCreation();
     void shouldDisplayMessage();
     void shouldSwitchToAnotherMessage();
+    void shouldViewMailSentAsOctetStream();
+    void shouldShowPartOfMailSentAsOctetStream();
 };
