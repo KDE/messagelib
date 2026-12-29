@@ -83,11 +83,10 @@ bool AkonadiSender::doSend(const std::shared_ptr<KMime::Message> &aMsg, short se
         sendNow = MessageComposer::MessageComposerSettings::self()->sendImmediate(); // -1 == use default setting
     }
     if (sendNow) {
-        sendOrQueueMessage(aMsg, MessageComposer::MessageSender::SendImmediate);
+        return sendOrQueueMessage(aMsg, MessageComposer::MessageSender::SendImmediate);
     } else {
-        sendOrQueueMessage(aMsg, MessageComposer::MessageSender::SendLater);
+        return sendOrQueueMessage(aMsg, MessageComposer::MessageSender::SendLater);
     }
-    return true;
 }
 
 bool AkonadiSender::doSendQueued(int customTransportId)
@@ -109,7 +108,7 @@ bool AkonadiSender::doSendQueued(int customTransportId)
     return true;
 }
 
-void AkonadiSender::sendOrQueueMessage(const std::shared_ptr<KMime::Message> &message, MessageComposer::MessageSender::SendMethod method)
+bool AkonadiSender::sendOrQueueMessage(const std::shared_ptr<KMime::Message> &message, MessageComposer::MessageSender::SendMethod method)
 {
     Q_ASSERT(message);
     qCDebug(MESSAGECOMPOSER_LOG) << "KMime::Message: \n[\n" << message->encodedContent().left(1000) << "\n]\n";
@@ -155,12 +154,12 @@ void AkonadiSender::sendOrQueueMessage(const std::shared_ptr<KMime::Message> &me
     if (!transport) {
         qCDebug(MESSAGECOMPOSER_LOG) << " No transport defined. Need to create it";
         qjob->deleteLater();
-        return;
+        return false;
     }
 
     if ((method == MessageComposer::MessageSender::SendImmediate) && !MessageComposer::Util::sendMailDispatcherIsOnline()) {
         qjob->deleteLater();
-        return;
+        return false;
     }
 
     qCDebug(MESSAGECOMPOSER_LOG) << "Using transport (" << transport->name() << "," << transport->id() << ")";
@@ -185,7 +184,7 @@ void AkonadiSender::sendOrQueueMessage(const std::shared_ptr<KMime::Message> &me
     if (qjob->addressAttribute().to().isEmpty()) {
         qCWarning(MESSAGECOMPOSER_LOG) << " Impossible to specify TO! It's a bug";
         qjob->deleteLater();
-        return;
+        return false;
     }
 
     // Envelope addresses stay UTF-8; the transport (ksmtp) decides on a-label
@@ -214,6 +213,7 @@ void AkonadiSender::sendOrQueueMessage(const std::shared_ptr<KMime::Message> &me
     // The MDA finishes sending a message before I queue the next one, and
     // thinking it is finished, the progress item deletes itself.
     // Turn the MDA offline until everything is queued?
+    return true;
 }
 
 void AkonadiSender::queueJobResult(KJob *job)

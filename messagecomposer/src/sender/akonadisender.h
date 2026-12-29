@@ -58,8 +58,9 @@ private:
     /*!
     Queue or send immediately one message using MailTransport::MessageQueueJob.
     */
-    MESSAGECOMPOSER_NO_EXPORT void sendOrQueueMessage(const std::shared_ptr<KMime::Message> &msg,
-                                                      MessageComposer::MessageSender::SendMethod method = MessageComposer::MessageSender::SendDefault);
+    [[nodiscard]] MESSAGECOMPOSER_NO_EXPORT bool
+    sendOrQueueMessage(const std::shared_ptr<KMime::Message> &msg,
+                       MessageComposer::MessageSender::SendMethod method = MessageComposer::MessageSender::SendDefault);
 
     MESSAGECOMPOSER_NO_EXPORT void queueJobResult(KJob *job);
     std::unique_ptr<AkonadiSenderPrivate> const d;
