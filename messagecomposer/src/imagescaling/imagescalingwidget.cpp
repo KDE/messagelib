@@ -230,7 +230,7 @@ void ImageScalingWidget::updateSettings()
     d->ui->CBMinimumHeight->setCurrentIndex(index);
     d->ui->customMinimumHeight->setEnabled(d->ui->CBMinimumHeight->itemData(index) == -1);
 
-    index = d->ui->WriteToImageFormat->findData(MessageComposer::MessageComposerSettings::self()->writeFormat());
+    index = d->ui->WriteToImageFormat->findText(MessageComposer::MessageComposerSettings::self()->writeFormat());
     if (index == -1) {
         d->ui->WriteToImageFormat->setCurrentIndex(0);
     } else {
