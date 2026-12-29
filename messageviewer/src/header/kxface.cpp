@@ -158,7 +158,7 @@ QString KXFace::fromImage(const QImage &image)
 
 QImage KXFace::toImage(const QString &xface)
 {
-    if (xface.length() > MAX_XFACE_LENGTH) {
+    if (xface.length() >= MAX_XFACE_LENGTH) {
         return {};
     }
 
