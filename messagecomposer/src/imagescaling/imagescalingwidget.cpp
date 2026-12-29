@@ -17,6 +17,7 @@
 #include <QCursor>
 #include <QList>
 #include <QWhatsThis>
+#include <memory>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace MessageComposer;
@@ -28,15 +29,11 @@ public:
     {
     }
 
-    ~ImageScalingWidgetPrivate()
-    {
-        delete ui;
-    }
+    ~ImageScalingWidgetPrivate() = default;
 
-    Ui::ImageScalingWidget *const ui;
+    const std::unique_ptr<Ui::ImageScalingWidget> ui;
     QButtonGroup *mSourceFilenameFilterGroup = nullptr;
     QButtonGroup *mRecipientFilterGroup = nullptr;
-    bool mWasChanged = false;
 };
 
 ImageScalingWidget::ImageScalingWidget(QWidget *parent)
@@ -260,7 +257,6 @@ void ImageScalingWidget::updateSettings()
 void ImageScalingWidget::loadConfig()
 {
     updateSettings();
-    d->mWasChanged = false;
 }
 
 void ImageScalingWidget::updateFilterSourceTypeSettings()
@@ -352,7 +348,6 @@ void ImageScalingWidget::writeConfig()
 
     MessageComposer::MessageComposerSettings::self()->setResizeImagesWithFormats(d->ui->resizeImageWithFormats->isChecked());
     MessageComposer::MessageComposerSettings::self()->setResizeImagesWithFormatsType(d->ui->resizeImageWithFormatsType->format());
-    d->mWasChanged = false;
 }
 
 void ImageScalingWidget::resetToDefault()
