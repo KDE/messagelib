@@ -37,11 +37,11 @@ void PrintMessage::setDocumentName(const QString &name)
 void PrintMessage::print()
 {
     QPrintDialog dialog(&mPrinter, mView);
-    if (dialog.exec() != QDialog::Accepted) {
-        deleteLater();
-        return;
+    if (dialog.exec() == QDialog::Accepted) {
+        printDocument(&mPrinter, dialog.printer()->pageLayout());
     }
-    printDocument(&mPrinter, dialog.printer()->pageLayout());
+    Q_EMIT printingFinished();
+    deleteLater();
 }
 
 void PrintMessage::printPreviewDocument(QPrinter *printer)
@@ -70,7 +70,6 @@ void PrintMessage::printFinished(bool success)
         }
     }
     mWaitForResult.quit();
-    Q_EMIT printingFinished();
 }
 
 QWidget *PrintMessage::parentWidget() const
@@ -105,6 +104,7 @@ void PrintMessage::printPreview()
     preview.resize(800, 750);
     connect(&preview, &QPrintPreviewDialog::paintRequested, this, &PrintMessage::printPreviewDocument);
     preview.exec();
+    Q_EMIT printingFinished();
     mInPrintPreview = false;
     deleteLater();
 }
