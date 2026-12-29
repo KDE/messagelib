@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 19:25+0000\n"
+"POT-Creation-Date: 2026-12-28 20:29+0000\n"
 "PO-Revision-Date: 2024-10-20 16:16+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -86,7 +86,7 @@ msgstr "தேடல் நடத்தையை மாற்ற விடும
 msgid "Case sensitive"
 msgstr "எழுத்து வகையை (பெரிது/சிறிது) பொருட்படுத்து"
 
-#: findbar/findbarbase.cpp:94
+#: findbar/findbarbase.cpp:103
 #, kde-format
 msgid "Phrase not found"
 msgstr "சொற்றொடர் கண்டுபிடிக்கப்படவில்லை"

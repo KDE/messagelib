@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 19:25+0000\n"
+"POT-Creation-Date: 2026-12-28 20:29+0000\n"
 "PO-Revision-Date: 2026-11-16 15:01+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -86,7 +86,7 @@ msgstr "Zoekgedrag aanpassen"
 msgid "Case sensitive"
 msgstr "Hoofdlettergevoelig"
 
-#: findbar/findbarbase.cpp:94
+#: findbar/findbarbase.cpp:103
 #, kde-format
 msgid "Phrase not found"
 msgstr "Uitdrukking niet gevonden"

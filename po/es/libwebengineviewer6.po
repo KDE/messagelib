@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libwebengineviewer6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 19:25+0000\n"
+"POT-Creation-Date: 2026-12-28 20:29+0000\n"
 "PO-Revision-Date: 2026-11-17 20:45+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -88,7 +88,7 @@ msgstr "Modificar comportamiento de búsqueda"
 msgid "Case sensitive"
 msgstr "Sensible a mayúsculas"
 
-#: findbar/findbarbase.cpp:94
+#: findbar/findbarbase.cpp:103
 #, kde-format
 msgid "Phrase not found"
 msgstr "Frase no encontrada"

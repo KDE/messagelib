@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libwebengineviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 19:25+0000\n"
+"POT-Creation-Date: 2026-12-28 20:29+0000\n"
 "PO-Revision-Date: 2026-11-13 09:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -89,7 +89,7 @@ msgstr "Змінити поведінку пошуку"
 msgid "Case sensitive"
 msgstr "З урахуванням регістру"
 
-#: findbar/findbarbase.cpp:94
+#: findbar/findbarbase.cpp:103
 #, kde-format
 msgid "Phrase not found"
 msgstr "Фразу не знайдено"

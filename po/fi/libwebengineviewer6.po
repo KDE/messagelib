@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-12 19:25+0000\n"
+"POT-Creation-Date: 2026-12-28 20:29+0000\n"
 "PO-Revision-Date: 2024-10-17 13:00+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -87,7 +87,7 @@ msgstr "Muuta hakuvalintoja"
 msgid "Case sensitive"
 msgstr "Erota pien- ja suuraakkoset"
 
-#: findbar/findbarbase.cpp:94
+#: findbar/findbarbase.cpp:103
 #, kde-format
 msgid "Phrase not found"
 msgstr "Lauseketta ei löytynyt"
