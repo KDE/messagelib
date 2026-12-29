@@ -14,6 +14,7 @@
 #include <QGpgME/EncryptJob>
 #include <QGpgME/Protocol>
 
+#include <KLocalizedString>
 #include <Libkleo/Formatting>
 
 #include "messagecomposer_debug.h"
@@ -157,6 +158,9 @@ void EncryptJob::doStart()
 
     if (d->keys.size() == 0) { // should not happen---resolver should have dealt with it earlier
         qCDebug(MESSAGECOMPOSER_LOG) << "HELP! Encrypt job but have no keys to encrypt with.";
+        setError(BugError);
+        setErrorText(i18n("No encryption keys available."));
+        emitResult();
         return;
     }
 
@@ -226,6 +230,9 @@ void EncryptJob::process()
         proto = QGpgME::smime();
     } else {
         qCDebug(MESSAGECOMPOSER_LOG) << "HELP! Encrypt job but have protocol to encrypt with.";
+        setError(BugError);
+        setErrorText(i18n("Unsupported cryptographic message format."));
+        emitResult();
         return;
     }
 
