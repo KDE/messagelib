@@ -423,7 +423,7 @@ bool Util::saveContent(QWidget *parent, const KMime::Content *content, const QUr
         // QTemporaryFile::fileName() is only defined while the file is open
         QString tfName = tf.fileName();
         tf.close();
-        auto job = KIO::file_copy(QUrl::fromLocalFile(tfName), url);
+        auto job = KIO::file_copy(QUrl::fromLocalFile(tfName), url, -1, KIO::Overwrite);
         KJobWidgets::setWindow(job, parent);
         if (!job->exec()) {
             KMessageBox::error(parent,
@@ -546,13 +546,14 @@ bool Util::saveMessageInMboxAndGetUrl(QUrl &url, const Akonadi::Item::List &retr
             // QTemporaryFile::fileName() is only defined while the file is open
             QString tfName = tf.fileName();
             tf.close();
-            auto job = KIO::file_copy(QUrl::fromLocalFile(tfName), dirUrl);
+            // The temporary file only contains the new messages: never replace an existing mbox when appending
+            auto job = KIO::file_copy(QUrl::fromLocalFile(tfName), dirUrl, -1, appendMessages ? KIO::DefaultFlags : KIO::Overwrite);
             KJobWidgets::setWindow(job, parent);
             if (!job->exec()) {
                 KMessageBox::error(parent,
                                    xi18nc("1 = file name, 2 = error string",
                                           "<qt>Could not write to the file<br /><filename>%1</filename><br /><br />%2</qt>",
-                                          url.toDisplayString(),
+                                          dirUrl.toDisplayString(),
                                           job->errorString()),
                                    i18nc("@title:window", "Error saving message"));
                 return false;
