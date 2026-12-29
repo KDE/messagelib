@@ -6,10 +6,7 @@
 
 #pragma once
 
-#include "interfaces/htmlwriter.h"
-
 #include <MessageViewer/CSSHelper>
-#include <MessageViewer/CSSHelperBase>
 
 #include <KMime/Message>
 

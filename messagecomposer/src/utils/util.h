@@ -12,7 +12,6 @@
 #include <Akonadi/Item>
 #include <Akonadi/MessageStatus>
 #include <KMime/Message>
-#include <Libkleo/Enum>
 
 class QTextDocument;
 class QWidget;

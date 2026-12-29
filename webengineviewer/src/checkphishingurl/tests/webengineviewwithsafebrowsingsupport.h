@@ -6,9 +6,8 @@
 
 #pragma once
 
-#include "../searchfullhashjob.h"
+#include "../checkphishingurlutil.h"
 #include <QWidget>
-#include <WebEngineViewer/LocalDataBaseManager>
 class QPlainTextEdit;
 namespace WebEngineViewer
 {

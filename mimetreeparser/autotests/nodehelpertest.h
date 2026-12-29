@@ -6,8 +6,6 @@
 
 #include <QObject>
 
-#include <KMime/Message>
-
 namespace MimeTreeParser
 {
 class NodeHelperTest : public QObject

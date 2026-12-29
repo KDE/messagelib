@@ -6,7 +6,6 @@
 
 #pragma once
 #include "messagelist_export.h"
-#include <Akonadi/MessageStatus>
 #include <QWidget>
 class QHBoxLayout;
 class QButtonGroup;
