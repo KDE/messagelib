@@ -1,7 +1,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2009, 2010, 2024 Stefan Asserhäll <stefan.asserhall@gmail.com>
+# SPDX-FileCopyrightText: 2009-2010, 2024, 2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
 # Stefan Asserhall <stefan.asserhall@gmail.com>, 2010, 2011, 2013, 2014, 2015, 2016, 2018, 2019.
 # Arve Eriksson <031299870@telia.com>, 2011.
 msgid ""
@@ -9,14 +9,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:59+0000\n"
-"PO-Revision-Date: 2024-08-02 08:06+0200\n"
+"PO-Revision-Date: 2026-12-29 18:38+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.05.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -65,12 +65,10 @@ msgid "Could not open %1 for reading."
 msgstr "Kunde inte öppna %1 för läsning."
 
 #: attachment/attachmentfromurljob.cpp:69
-#, fuzzy, kde-format
-#| msgctxt "a file called 'unknown.ext'"
-#| msgid "unknown%1"
+#, kde-format
 msgctxt "a file called 'unknown.ext'"
 msgid "unknown.%1"
-msgstr "okänd%1"
+msgstr "okänd.%1"
 
 #: attachment/attachmentfromurljob.cpp:71
 #, kde-format
@@ -266,27 +264,27 @@ msgstr "Signera bilagan"
 #: dkim-verify/dkimmanagerkeymodel.cpp:84
 #, kde-format
 msgid "DKIM Key"
-msgstr ""
+msgstr "DKIM-nyckel"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:86
 #, kde-format
 msgid "Selector"
-msgstr ""
+msgstr "Väljare"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:88
 #, kde-format
 msgid "SDID"
-msgstr ""
+msgstr "SDID"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:90
 #, kde-format
 msgid "Inserted"
-msgstr ""
+msgstr "Infogad"
 
 #: dkim-verify/dkimmanagerkeymodel.cpp:92
 #, kde-format
 msgid "Last Used"
-msgstr ""
+msgstr "Senast använd"
 
 #. i18n: ectx: whatsthis, entry (OverrideCharacterEncoding), group (Reader)
 #: settings/messagecore.kcfg:25

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:59+0000\n"
-"PO-Revision-Date: 2026-10-24 21:30+0300\n"
+"PO-Revision-Date: 2026-12-29 22:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413111292.000000\n"
 
 #: attachment/attachmentcontrollerbase.cpp:161
@@ -1260,7 +1260,7 @@ msgstr "Boyutlandırmadan önce sor"
 #: imagescaling/ui/imagescalingwidget.ui:50
 #, kde-format
 msgid "Fallback to format:"
-msgstr "Biçimlendirmeye geri dön:"
+msgstr "Geri dönülecek biçim:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: imagescaling/ui/imagescalingwidget.ui:89
@@ -1272,7 +1272,7 @@ msgstr "Görsel"
 #: imagescaling/ui/imagescalingwidget.ui:95
 #, kde-format
 msgid "Reduce image to maximum dimension:"
-msgstr "Görseli en küçük boyuta sınırlandır:"
+msgstr "Görseli en büyük boyuta sınırlandır:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: imagescaling/ui/imagescalingwidget.ui:109
@@ -1344,13 +1344,13 @@ msgstr "Kaynak süzgeci"
 #: imagescaling/ui/imagescalingwidget.ui:275
 #, kde-format
 msgid "Do not filter (All files are included)"
-msgstr "Süzme (Tüm dosyalar dahil edilir)"
+msgstr "Süzme (Tüm dosyalar dâhil edilir)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, includeFilesWithPattern)
 #: imagescaling/ui/imagescalingwidget.ui:285
 #, kde-format
 msgid "Include all files whose names contains one of the patterns"
-msgstr "Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dahil et"
+msgstr "Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dâhil et"
 
 #. i18n: ectx: property (text), widget (QRadioButton, excludeFilesWithPattern)
 #: imagescaling/ui/imagescalingwidget.ui:292
@@ -1396,7 +1396,7 @@ msgstr "Bu biçimlerden biri olan tüm görselleri boyutlandır"
 #: imagescaling/ui/imagescalingwidget.ui:345
 #, kde-format
 msgid "Resize filename"
-msgstr "Dosya adını yeniden boyutlandır"
+msgstr "Boyutlandırılan dosya adı"
 
 #. i18n: ectx: property (text), widget (QCheckBox, renameResizedImage)
 #: imagescaling/ui/imagescalingwidget.ui:371
@@ -1939,7 +1939,7 @@ msgstr "Geçerli tarihten önce bir tarih seçemezsiniz."
 #: sendlater/ui/sendlaterwidget.ui:29
 #, kde-format
 msgid "Send at:"
-msgstr "Şurada gönder:"
+msgstr "Şu zamanda gönder:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurrence)
 #: sendlater/ui/sendlaterwidget.ui:39
