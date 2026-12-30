@@ -42,9 +42,8 @@ bool DKIMCheckPolicyJob::start()
         job->setEmailAddress(mEmailAddress);
         connect(job, &DMARCPolicyJob::result, this, &DKIMCheckPolicyJob::dmarcPolicyResult);
         if (!job->start()) {
-            qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Impossible to start DKIMCheckPolicyJob" << mEmailAddress;
-            Q_EMIT result(mCheckResult);
-            deleteLater();
+            // result was already emitted by dmarcPolicyResult()
+            qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Impossible to start DMARCPolicyJob" << mEmailAddress;
             return false;
         }
     } else {
@@ -64,27 +63,24 @@ void DKIMCheckPolicyJob::compareWithDefaultRules()
     for (const DKIMRule &rule : rules) {
         if (rule.enabled()) {
             if (rule.from() == mEmailAddress || rule.from() == u'*') {
-                // Check SDID
-                const QStringList signedDomainIdentifier = rule.signedDomainIdentifier();
-                for (const QString &ssid : signedDomainIdentifier) {
-                    if (mCheckResult.sdid == ssid) {
-                        switch (rule.ruleType()) {
-                        case DKIMRule::RuleType::Unknown:
-                            // Invalid rule !
-                            qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Invalid rule found " << rule;
-                            break;
-                        case DKIMRule::RuleType::MustBeSigned:
-                            mCheckResult.status = DKIMCheckSignatureJob::DKIMStatus::NeedToBeSigned;
-                            break;
-                        case DKIMRule::RuleType::CanBeSigned:
-                            // Show a warning ?
-                            break;
-                        case DKIMRule::RuleType::IgnoreEmailNotSigned:
-                            // Nothing !
-                            break;
-                        }
-                        break;
+                switch (rule.ruleType()) {
+                case DKIMRule::RuleType::Unknown:
+                    // Invalid rule !
+                    qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Invalid rule found " << rule;
+                    break;
+                case DKIMRule::RuleType::MustBeSigned:
+                    if (mCheckResult.status == DKIMCheckSignatureJob::DKIMStatus::EmailNotSigned) {
+                        mCheckResult.status = DKIMCheckSignatureJob::DKIMStatus::NeedToBeSigned;
+                        // The mail has no signature, so the expected SDID comes from the rule
+                        mCheckResult.sdid = rule.signedDomainIdentifier().value(0);
                     }
+                    break;
+                case DKIMRule::RuleType::CanBeSigned:
+                    // Show a warning ?
+                    break;
+                case DKIMRule::RuleType::IgnoreEmailNotSigned:
+                    // Nothing !
+                    break;
                 }
             }
         }
@@ -103,7 +99,7 @@ void DKIMCheckPolicyJob::dmarcPolicyResult(const MessageCore::DMARCPolicyJob::DM
             // TODO verify it.
             mCheckResult.sdid = value.mSource;
         }
-    } else {
+    } else if (!value.mLookupFailed) {
         DMARCManager::self()->addNoDMarcServerAddress(emailAddress);
     }
     Q_EMIT result(mCheckResult);

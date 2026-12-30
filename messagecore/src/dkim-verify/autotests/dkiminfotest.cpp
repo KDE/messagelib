@@ -151,10 +151,6 @@ void DKIMInfoTest::shouldTestExtractDkimInfo()
     QFETCH(MessageCore::DKIMInfo, dkiminforesult);
     QFETCH(bool, isValid);
 
-    if (QString::fromLatin1(QTest::currentDataTag()) == u"test1"_s) {
-        QSKIP("FIXME: Failing for too long");
-    }
-
     MessageCore::DKIMInfo info;
     QCOMPARE(info.parseDKIM(dkimstr), isValid);
     if (isValid) {

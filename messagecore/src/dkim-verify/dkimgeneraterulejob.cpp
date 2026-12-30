@@ -6,7 +6,9 @@
 
 #include "dkimgeneraterulejob.h"
 #include "dkimmanagerrules.h"
+#include "dkimutil.h"
 #include "messagecore_debug.h"
+#include <algorithm>
 using namespace MessageCore;
 
 DKIMGenerateRuleJob::DKIMGenerateRuleJob(QObject *parent)
@@ -41,9 +43,18 @@ void DKIMGenerateRuleJob::verifyAndGenerateRule()
     DKIMRule rule;
     rule.setEnabled(true);
     rule.setFrom(mResult.fromEmail);
-    // TODO add Domain when we create a rule from base domain.
+    rule.setDomain(DKIMUtil::emailSubDomain(DKIMUtil::emailDomain(mResult.fromEmail)));
     rule.setSignedDomainIdentifier(QStringList() << mResult.sdid);
     rule.setRuleType(DKIMRule::RuleType::MustBeSigned);
+
+    // Don't add a second rule when the user changed the existing one
+    const QList<DKIMRule> rules = DKIMManagerRules::self()->rules();
+    const bool alreadyExists = std::any_of(rules.cbegin(), rules.cend(), [this](const DKIMRule &existingRule) {
+        return existingRule.from() == mResult.fromEmail && existingRule.signedDomainIdentifier().contains(mResult.sdid);
+    });
+    if (rule.isValid() && !alreadyExists) {
+        DKIMManagerRules::self()->addRule(rule);
+    }
     deleteLater();
 }
 

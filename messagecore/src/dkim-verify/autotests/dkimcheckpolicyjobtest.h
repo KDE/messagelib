@@ -15,5 +15,6 @@ public:
     explicit DKIMCheckPolicyJobTest(QObject *parent = nullptr);
     ~DKIMCheckPolicyJobTest() override = default;
 private Q_SLOTS:
+    void shouldEmitResultOnceWhenDMarcCanNotStart();
     void shouldHaveDefaultValues();
 };

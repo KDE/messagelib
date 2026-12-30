@@ -57,6 +57,7 @@ MessageCore::DKIMHeaderParser::Header DKIMHeaderParser::extractHeader(const QByt
     bool folded = false;
     endOfFieldBody = findHeaderLineEnd(head, startOfFieldBody, &folded);
 
+    header.rawHeader = head.mid(headerStart, endOfFieldBody - headerStart);
     // Store it as lowercase
     header.headerName = QString::fromLatin1(QByteArray::fromRawData(rawType, rawTypeLen)).toLower();
     if (folded) {
@@ -204,14 +205,18 @@ int DKIMHeaderParser::findHeaderLineEnd(const QByteArray &src, int &dataBegin, b
     return end;
 }
 
-QString DKIMHeaderParser::headerType(const QString &str)
+std::optional<DKIMHeaderParser::Header> DKIMHeaderParser::takeHeader(const QString &name)
 {
     for (int i = mListHeaders.count() - 1; i >= 0; --i) {
-        if (mListHeaders.at(i).headerName == str) {
-            const DKIMHeaderParser::Header header = mListHeaders.takeAt(i);
-            const QString headerValue = header.headerValue;
-            return headerValue;
+        if (mListHeaders.at(i).headerName == name) {
+            return mListHeaders.takeAt(i);
         }
     }
-    return {};
+    return std::nullopt;
+}
+
+QString DKIMHeaderParser::headerType(const QString &str)
+{
+    const auto header = takeHeader(str);
+    return header ? header->headerValue : QString();
 }

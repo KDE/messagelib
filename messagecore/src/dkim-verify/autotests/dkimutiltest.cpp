@@ -104,4 +104,23 @@ void DKIMUtilTest::shouldConvertAuthenticationMethodToString()
     QCOMPARE(MessageCore::DKIMUtil::convertAuthenticationMethodStringToEnum(QString()), MessageCore::DKIMCheckSignatureJob::AuthenticationMethod::Unknown);
 }
 
+void DKIMUtilTest::shouldRemoveSignatureValue_data()
+{
+    QTest::addColumn<QString>("value");
+    QTest::addColumn<QString>("expected");
+
+    QTest::addRow("last") << u"v=1; bh=abc=; b=def="_s << u"v=1; bh=abc=; b="_s;
+    QTest::addRow("middle") << u"v=1; b=def=; bh=abc="_s << u"v=1; b=; bh=abc="_s;
+    QTest::addRow("first") << u" b=def; bh=abc"_s << u" b=; bh=abc"_s;
+    QTest::addRow("folded") << u"v=1;\n\tb=de\n\tf;\n\tt=1"_s << u"v=1;\n\tb=;\n\tt=1"_s;
+    QTest::addRow("b= inside another tag") << u"s=web=1; b=def"_s << u"s=web=1; b="_s;
+}
+
+void DKIMUtilTest::shouldRemoveSignatureValue()
+{
+    QFETCH(QString, value);
+    QFETCH(QString, expected);
+    QCOMPARE(MessageCore::DKIMUtil::removeSignatureValue(value), expected);
+}
+
 #include "moc_dkimutiltest.cpp"

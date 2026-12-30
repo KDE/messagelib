@@ -15,6 +15,12 @@ using namespace MessageCore;
 // see https://tools.ietf.org/html/rfc7601
 DKIMAuthenticationStatusInfo::DKIMAuthenticationStatusInfo() = default;
 
+// value_cp() captures a token in group 1 and the content of a quoted-string in group 2
+static QString capturedValue(const QRegularExpressionMatch &match)
+{
+    return match.hasCaptured(1) ? match.captured(1) : match.captured(2);
+}
+
 bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key, bool relaxingParsing)
 {
     QString valueKey = key;
@@ -30,13 +36,13 @@ bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key,
     // 1) extract AuthservId and AuthVersion
     QRegularExpressionMatch match;
     const QString regStr = DKIMAuthenticationStatusInfoUtil::value_cp() + "(?:"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_p() + "([0-9]+)"_L1
-        + DKIMAuthenticationStatusInfoUtil::cfws_op() + " )?"_L1;
+        + DKIMAuthenticationStatusInfoUtil::cfws_op() + ")?"_L1;
     // qDebug() << " regStr" << regStr;
     static const QRegularExpression regular1(regStr);
     int index = valueKey.indexOf(regular1, 0, &match);
     if (index != -1) {
-        mAuthservId = match.captured(1);
-        const QString authVersionStr = match.captured(2);
+        mAuthservId = capturedValue(match);
+        const QString authVersionStr = match.captured(3);
         if (!authVersionStr.isEmpty()) {
             mAuthVersion = authVersionStr.toInt();
         } else {
@@ -49,8 +55,7 @@ bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key,
         return false;
     }
     // check if message authentication was performed
-    const QString authResultStr = DKIMAuthenticationStatusInfoUtil::regexMatchO(DKIMAuthenticationStatusInfoUtil::value_cp() + ";"_L1
-                                                                                + DKIMAuthenticationStatusInfoUtil::cfws_op() + "?none"_L1);
+    const QString authResultStr = DKIMAuthenticationStatusInfoUtil::regexMatchO(u';' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "none"_L1);
     // qDebug() << "authResultStr "<<authResultStr;
     static const QRegularExpression regular2(authResultStr);
     index = valueKey.indexOf(regular2, 0, &match);
@@ -165,7 +170,7 @@ DKIMAuthenticationStatusInfo::AuthStatusInfo DKIMAuthenticationStatusInfo::parse
     index = valueKey.indexOf(reg31, 0, &match);
     if (index != -1) {
         // qDebug() << " reason " << match.capturedTexts();
-        authStatusInfo.reason = match.captured(2);
+        authStatusInfo.reason = capturedValue(match);
         valueKey = valueKey.right(valueKey.length() - (index + match.capturedLength(0))); // Improve it!
     }
     // 4) extract propspec (optional)

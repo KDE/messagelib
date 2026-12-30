@@ -11,6 +11,7 @@
 #include "dkimgeneraterulejob.h"
 #include "dkimmanagerkey.h"
 #include "dkimstoreresultjob.h"
+#include "dkimutil.h"
 #include "messagecore_dkimcheckerdebug.h"
 using namespace MessageCore;
 
@@ -139,6 +140,12 @@ void DKIMCheckFullJob::slotCheckAuthenticationStatusResult(const MessageCore::DK
     checkSignature(lst);
 }
 
+static bool senderInSDID(const DKIMCheckSignatureJob::CheckSignatureResult &checkResult)
+{
+    const QString senderDomain = DKIMUtil::emailDomain(checkResult.fromEmail);
+    return senderDomain.compare(checkResult.sdid, Qt::CaseInsensitive) == 0 || senderDomain.endsWith(u'.' + checkResult.sdid, Qt::CaseInsensitive);
+}
+
 void DKIMCheckFullJob::storeResult(const DKIMCheckSignatureJob::CheckSignatureResult &checkResult)
 {
     if (mCheckPolicy.saveDkimResult()) {
@@ -151,11 +158,7 @@ void DKIMCheckFullJob::storeResult(const DKIMCheckSignatureJob::CheckSignatureRe
         }
     }
     if (mCheckPolicy.autogenerateRule()) {
-        if (mCheckPolicy.autogenerateRuleOnlyIfSenderInSDID()) {
-            // TODO
-            // FIXME Check value SDID !
-            generateRule(checkResult);
-        } else {
+        if (!mCheckPolicy.autogenerateRuleOnlyIfSenderInSDID() || senderInSDID(checkResult)) {
             generateRule(checkResult);
         }
     }
@@ -183,8 +186,10 @@ void DKIMCheckFullJob::slotCheckSignatureResult(const DKIMCheckSignatureJob::Che
         connect(job, &DKIMCheckPolicyJob::result, this, &DKIMCheckFullJob::storeResult);
         job->setCheckResult(checkResult);
         job->setEmailAddress(checkResult.fromEmail);
+        job->setPolicy(mCheckPolicy);
+        // storeResult() is called through the result signal even if the job can't start
         if (!job->start()) {
-            storeResult(checkResult);
+            qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Impossible to check if email should be signed";
         }
     } else {
         storeResult(checkResult);

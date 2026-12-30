@@ -29,25 +29,33 @@ bool DMARCPolicyJob::start()
 {
     if (!canStart()) {
         qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << " Impossible to start DMARCPolicyJob" << mEmailAddress;
-        Q_EMIT result({}, mEmailAddress);
-        deleteLater();
+        emitInvalidResult();
         return false;
     }
 
     auto job = new DMARCRecordJob(this);
     job->setDomainName(emailDomain());
     connect(job, &MessageCore::DMARCRecordJob::success, this, &DMARCPolicyJob::slotCheckDomain);
-    connect(job, &MessageCore::DMARCRecordJob::error, this, [this](const QString &err, const QString &domainName) {
+    connect(job, &MessageCore::DMARCRecordJob::error, this, [this](const QString &err, const QString &domainName, bool notFound) {
         qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "error: " << err << " domain " << domainName;
+        mLookupFailed = mLookupFailed || !notFound;
         // Verify subdomain
         checkSubDomain(domainName);
     });
     if (!job->start()) {
-        Q_EMIT result({}, mEmailAddress);
-        deleteLater();
+        mLookupFailed = true;
+        emitInvalidResult();
         return false;
     }
     return true;
+}
+
+void DMARCPolicyJob::emitInvalidResult()
+{
+    DMARCResult invalidResult;
+    invalidResult.mLookupFailed = mLookupFailed;
+    Q_EMIT result(invalidResult, mEmailAddress);
+    deleteLater();
 }
 
 QByteArray DMARCPolicyJob::generateDMARCFromList(const QList<QByteArray> &lst) const
@@ -70,8 +78,7 @@ void DMARCPolicyJob::slotCheckSubDomain(const QList<QByteArray> &lst, const QStr
     DMARCInfo info;
     if (info.parseDMARC(QString::fromLocal8Bit(ba))) {
         if ((info.version() != "DMARC1"_L1) || info.policy().isEmpty() || (info.percentage() != -1 && (info.percentage() > 100 || info.percentage() < 0))) {
-            Q_EMIT result({}, mEmailAddress);
-            deleteLater();
+            emitInvalidResult();
             return;
         } else {
             const DMARCPolicyJob::DMARCResult val{
@@ -88,8 +95,7 @@ void DMARCPolicyJob::slotCheckSubDomain(const QList<QByteArray> &lst, const QStr
             return;
         }
     }
-    deleteLater();
-    Q_EMIT result({}, mEmailAddress);
+    emitInvalidResult();
 }
 
 void DMARCPolicyJob::checkSubDomain(const QString &domainName)
@@ -99,20 +105,18 @@ void DMARCPolicyJob::checkSubDomain(const QString &domainName)
         auto job = new DMARCRecordJob(this);
         job->setDomainName(subDomain);
         connect(job, &MessageCore::DMARCRecordJob::success, this, &DMARCPolicyJob::slotCheckSubDomain);
-        connect(job, &MessageCore::DMARCRecordJob::error, this, [this](const QString &err, const QString &domainName) {
+        connect(job, &MessageCore::DMARCRecordJob::error, this, [this](const QString &err, const QString &domainName, bool notFound) {
             qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "error: " << err << " domain " << domainName;
-            Q_EMIT result({}, mEmailAddress);
-            deleteLater();
+            mLookupFailed = mLookupFailed || !notFound;
+            emitInvalidResult();
         });
         if (!job->start()) {
-            Q_EMIT result({}, mEmailAddress);
-            deleteLater();
+            emitInvalidResult();
             return;
         }
     } else {
         // Invalid
-        Q_EMIT result({}, mEmailAddress);
-        deleteLater();
+        emitInvalidResult();
         return;
     }
 }

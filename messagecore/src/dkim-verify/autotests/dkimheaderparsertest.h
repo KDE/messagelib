@@ -15,6 +15,7 @@ public:
     explicit DKIMHeaderParserTest(QObject *parent = nullptr);
     ~DKIMHeaderParserTest() override = default;
 private Q_SLOTS:
+    void shouldTakeHeader();
     void shouldHaveDefaultValues();
     void shouldChangeWasAlreadyParsedBoolean();
     void shouldAssignElement();

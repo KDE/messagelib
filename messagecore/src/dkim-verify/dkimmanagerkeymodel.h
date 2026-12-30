@@ -63,10 +63,10 @@ public:
     [[nodiscard]] bool insertKeyInfo(const MessageCore::KeyInfo &keyInfo);
     /*!
      */
-    void removeKeyInfo(const QString &keyValue);
+    void removeKeyInfo(const MessageCore::KeyInfo &keyInfo);
     /*!
      */
-    void removeKeyInfos(const QStringList &keyInfos);
+    void removeKeyInfos(const QList<MessageCore::KeyInfo> &keyInfos);
 
     /*!
      */

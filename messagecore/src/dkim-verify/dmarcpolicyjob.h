@@ -58,6 +58,10 @@ public:
         /*!
          */
         int mPercentage = -1;
+        /*!
+         * True if a DNS lookup failed or could not be started, so the domain may have a DMARC record even though the result is invalid.
+         */
+        bool mLookupFailed = false;
     };
 
     /*!
@@ -93,6 +97,8 @@ private:
     [[nodiscard]] MESSAGECORE_NO_EXPORT QByteArray generateDMARCFromList(const QList<QByteArray> &lst) const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString emailDomain() const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString emailSubDomain(const QString &domainName) const;
+    MESSAGECORE_NO_EXPORT void emitInvalidResult();
     QString mEmailAddress;
+    bool mLookupFailed = false;
 };
 }

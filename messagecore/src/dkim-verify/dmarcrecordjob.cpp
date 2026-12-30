@@ -48,7 +48,7 @@ void DMARCRecordJob::resolvDnsDone()
     // Check the lookup succeeded.
     if (mDnsLookup->error() != QDnsLookup::NoError) {
         qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "Error during resolving: " << mDnsLookup->errorString() << " mDnsLookup->error() " << mDnsLookup->error();
-        Q_EMIT error(mDnsLookup->errorString(), mDomainName);
+        Q_EMIT error(mDnsLookup->errorString(), mDomainName, mDnsLookup->error() == QDnsLookup::NotFoundError);
         deleteLater();
         return;
     }

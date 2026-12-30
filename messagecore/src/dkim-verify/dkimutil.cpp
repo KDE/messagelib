@@ -75,10 +75,17 @@ QByteArray MessageCore::DKIMUtil::generateHash(const QByteArray &body, QCryptogr
     return QCryptographicHash::hash(body, algo).toBase64();
 }
 
-QString MessageCore::DKIMUtil::headerCanonizationSimple(const QString &headerName, const QString &headerValue)
+QString MessageCore::DKIMUtil::headerCanonizationSimple(QString rawHeader)
 {
-    // TODO verify it lower it ?
-    return headerName + u':' + headerValue;
+    rawHeader.replace(u"\n"_s, u"\r\n"_s);
+    return rawHeader;
+}
+
+QString MessageCore::DKIMUtil::removeSignatureValue(QString dkimValue)
+{
+    static const QRegularExpression reg(u"(^|;)(\\s*b\\s*=)[^;]*"_s);
+    dkimValue.replace(reg, u"\\1\\2"_s);
+    return dkimValue;
 }
 
 QString MessageCore::DKIMUtil::headerCanonizationRelaxed(const QString &headerName, const QString &headerValue, bool removeQuoteOnContentType)

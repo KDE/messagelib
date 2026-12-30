@@ -15,6 +15,8 @@ public:
     explicit DKIMUtilTest(QObject *parent = nullptr);
     ~DKIMUtilTest() override = default;
 private Q_SLOTS:
+    void shouldRemoveSignatureValue();
+    void shouldRemoveSignatureValue_data();
     void shouldTestBodyCanonizationRelaxed();
     void shouldVerifyEmailDomain();
     void shouldVerifySubEmailDomain();

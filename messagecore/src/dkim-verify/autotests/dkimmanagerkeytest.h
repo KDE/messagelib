@@ -14,4 +14,7 @@ class DKIMManagerKeyTest : public QObject
 public:
     explicit DKIMManagerKeyTest(QObject *parent = nullptr);
     ~DKIMManagerKeyTest() override = default;
+
+private Q_SLOTS:
+    void shouldRemoveOnlySelectedKey();
 };

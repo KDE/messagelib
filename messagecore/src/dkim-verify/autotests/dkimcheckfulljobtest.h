@@ -15,5 +15,7 @@ public:
     explicit DKIMCheckFullJobTest(QObject *parent = nullptr);
     ~DKIMCheckFullJobTest() override = default;
 private Q_SLOTS:
+    void shouldApplyRulesToUnsignedMail();
+    void shouldApplyRulesToUnsignedMail_data();
     void shouldHaveDefaultValues();
 };

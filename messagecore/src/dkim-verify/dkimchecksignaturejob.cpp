@@ -20,11 +20,9 @@
 
 #include <optional>
 
-#include <openssl/bn.h>
 #ifdef LIBRESSL_VERSION_NUMBER
 #include <openssl/x509.h>
 #else
-#include <openssl/core_names.h>
 #include <openssl/decoder.h>
 #endif
 #include <openssl/err.h>
@@ -140,9 +138,6 @@ void DKIMCheckSignatureJob::start()
         // truncated body to the length specified in the "l=" tag
         mBodyCanonizationResult = mBodyCanonizationResult.left(mDkimInfo.bodyLengthCount());
     }
-    if (mBodyCanonizationResult.startsWith("\r\n"_L1)) { // Remove it from start
-        mBodyCanonizationResult = mBodyCanonizationResult.right(mBodyCanonizationResult.length() - 2);
-    }
     // It seems that kmail add a space before this line => it breaks check
     if (mBodyCanonizationResult.startsWith(" This is a multi-part message in MIME format"_L1)) { // Remove it from start
         mBodyCanonizationResult.replace(u" This is a multi-part message in MIME format"_s, u"This is a multi-part message in MIME format"_s);
@@ -214,7 +209,7 @@ void DKIMCheckSignatureJob::start()
             downloadKey(mDkimInfo);
         } else {
             parseDKIMKeyRecord(keyValue, mDkimInfo.domain(), mDkimInfo.selector(), false);
-            MessageCore::DKIMManagerKey::self()->updateLastUsed(mDkimInfo.domain(), mDkimInfo.selector());
+            MessageCore::DKIMManagerKey::self()->updateLastUsed(mDkimInfo.selector(), mDkimInfo.domain());
         }
     } else {
         downloadKey(mDkimInfo);
@@ -252,18 +247,18 @@ void DKIMCheckSignatureJob::computeHeaderCanonization(bool removeQuoteOnContentT
     // add DKIM-Signature header to the hash input
     // with the value of the "b=" tag (including all surrounding whitespace) deleted
 
-    // Add dkim-signature as lowercase
-
-    QString dkimValue = mDkimValue;
-    dkimValue = dkimValue.left(dkimValue.indexOf("b="_L1) + 2);
     switch (mDkimInfo.headerCanonization()) {
     case MessageCore::DKIMInfo::CanonicalizationType::Unknown:
         return;
     case MessageCore::DKIMInfo::CanonicalizationType::Simple:
-        mHeaderCanonizationResult += "\r\n"_L1 + MessageCore::DKIMUtil::headerCanonizationSimple(u"dkim-signature"_s, dkimValue);
+        mHeaderCanonizationResult += "\r\n"_L1 + dkimSignatureCanonizationSimple();
         break;
     case MessageCore::DKIMInfo::CanonicalizationType::Relaxed:
-        mHeaderCanonizationResult += "\r\n"_L1 + MessageCore::DKIMUtil::headerCanonizationRelaxed(u"dkim-signature"_s, dkimValue, removeQuoteOnContentType);
+        // Add dkim-signature as lowercase
+        mHeaderCanonizationResult += "\r\n"_L1
+            + MessageCore::DKIMUtil::headerCanonizationRelaxed(u"dkim-signature"_s,
+                                                               MessageCore::DKIMUtil::removeSignatureValue(mDkimValue),
+                                                               removeQuoteOnContentType);
         break;
     }
 #ifdef DEBUG_SIGNATURE_DKIM
@@ -286,6 +281,30 @@ void DKIMCheckSignatureJob::setCheckSignatureAuthenticationResult(const QList<DK
     mCheckSignatureAuthenticationResult = lst;
 }
 
+QString DKIMCheckSignatureJob::messageBody() const
+{
+    QByteArray body = mMessage->encodedBody();
+    // KMime adds a line break in front of a body starting with an empty line or a multipart boundary
+    if (body.startsWith('\n')) {
+        body.remove(0, 1);
+    }
+    return QString::fromLatin1(body);
+}
+
+QString DKIMCheckSignatureJob::dkimSignatureCanonizationSimple() const
+{
+    const auto headers = mHeaderParser.listHeaders();
+    for (const auto &header : headers) {
+        if (header.headerName == "dkim-signature"_L1) {
+            const QString rawHeader = QString::fromLatin1(header.rawHeader);
+            const qsizetype valueStart = rawHeader.indexOf(u':') + 1;
+            return MessageCore::DKIMUtil::headerCanonizationSimple(rawHeader.left(valueStart)
+                                                                   + MessageCore::DKIMUtil::removeSignatureValue(rawHeader.mid(valueStart)));
+        }
+    }
+    return {};
+}
+
 QString DKIMCheckSignatureJob::bodyCanonizationSimple() const
 {
     /*
@@ -303,7 +322,7 @@ QString DKIMCheckSignatureJob::bodyCanonizationSimple() const
     //       Note that a completely empty or missing body is canonicalized as a
     //       single "CRLF"; that is, the canonicalized length will be 2 octets.
 
-    return MessageCore::DKIMUtil::bodyCanonizationSimple(QString::fromLatin1(mMessage->encodedBody()));
+    return MessageCore::DKIMUtil::bodyCanonizationSimple(messageBody());
 }
 
 QString DKIMCheckSignatureJob::bodyCanonizationRelaxed() const
@@ -327,7 +346,7 @@ QString DKIMCheckSignatureJob::bodyCanonizationRelaxed() const
             only possible when using extensions to SMTP or non-SMTP transport
             mechanisms.)
         */
-    const QString returnValue = MessageCore::DKIMUtil::bodyCanonizationRelaxed(QString::fromLatin1(mMessage->encodedBody()));
+    const QString returnValue = MessageCore::DKIMUtil::bodyCanonizationRelaxed(messageBody());
     return returnValue;
 }
 
@@ -339,12 +358,12 @@ QString DKIMCheckSignatureJob::headerCanonizationSimple() const
 
     const auto listSignedHeader{mDkimInfo.listSignedHeader()};
     for (const QString &header : listSignedHeader) {
-        const QString str = parser.headerType(header.toLower());
-        if (!str.isEmpty()) {
+        // A header listed in "h=" but absent from the mail is ignored, an empty one is not
+        if (const auto signedHeader = parser.takeHeader(header.toLower())) {
             if (!headers.isEmpty()) {
                 headers += "\r\n"_L1;
             }
-            headers += MessageCore::DKIMUtil::headerCanonizationSimple(header, str);
+            headers += MessageCore::DKIMUtil::headerCanonizationSimple(QString::fromLatin1(signedHeader->rawHeader));
         }
     }
     return headers;
@@ -379,12 +398,12 @@ QString DKIMCheckSignatureJob::headerCanonizationRelaxed(bool removeQuoteOnConte
     DKIMHeaderParser parser = mHeaderParser;
     const auto listSignedHeader = mDkimInfo.listSignedHeader();
     for (const QString &header : listSignedHeader) {
-        const QString str = parser.headerType(header.toLower());
-        if (!str.isEmpty()) {
+        // A header listed in "h=" but absent from the mail is ignored, an empty one is not
+        if (const auto signedHeader = parser.takeHeader(header.toLower())) {
             if (!headers.isEmpty()) {
                 headers += "\r\n"_L1;
             }
-            headers += MessageCore::DKIMUtil::headerCanonizationRelaxed(header, str, removeQuoteOnContentType);
+            headers += MessageCore::DKIMUtil::headerCanonizationRelaxed(header, signedHeader->headerValue, removeQuoteOnContentType);
         }
     }
     return headers;
@@ -590,20 +609,6 @@ static std::optional<bool> doVerifySignature(EVP_PKEY *key, const EVP_MD *md, co
     return true;
 }
 
-static uint64_t getKeyE(EVP_PKEY *key)
-{
-#ifdef LIBRESSL_VERSION_NUMBER
-    const RSA *rsa = EVP_PKEY_get0_RSA(key);
-    return BN_get_word(RSA_get0_e(rsa));
-#else
-    BIGNUM *bne = nullptr;
-    EVP_PKEY_get_bn_param(key, OSSL_PKEY_PARAM_RSA_E, &bne);
-    const uint64_t size = BN_get_word(bne);
-    BN_free(bne);
-    return size;
-#endif
-}
-
 void DKIMCheckSignatureJob::verifyRSASignature()
 {
     // We need an SSA public key, the message and a signature to verify.
@@ -617,7 +622,7 @@ void DKIMCheckSignatureJob::verifyRSASignature()
     qCDebug(MESSAGECORE_DKIMCHECKER_LOG) << "Success loading public key";
 
     // Check minimum key strength
-    if (const auto keyE = getKeyE(publicKey.get()); keyE * 4 < 1024) {
+    if (const int keySize = EVP_PKEY_bits(publicKey.get()); keySize < 1024) {
         const int publicRsaTooSmallPolicyValue = mPolicy.publicRsaTooSmallPolicy();
         if (publicRsaTooSmallPolicyValue == DKIMCheckPolicy::Nothing) {
             // Nothing
@@ -630,7 +635,7 @@ void DKIMCheckSignatureJob::verifyRSASignature()
             deleteLater();
             return;
         }
-    } else if (keyE * 4 < 2048) {
+    } else if (keySize < 2048) {
         // TODO
     }
 
@@ -755,7 +760,7 @@ MessageCore::DKIMCheckSignatureJob::DKIMStatus DKIMCheckSignatureJob::checkSigna
     }
 
     // qDebug() << "info.agentOrUserIdentifier() " << info.agentOrUserIdentifier() << " info.iDomain() " << info.iDomain();
-    if (!info.agentOrUserIdentifier().endsWith(info.iDomain())) {
+    if (info.iDomain().compare(info.domain(), Qt::CaseInsensitive) != 0 && !info.iDomain().endsWith(u'.' + info.domain(), Qt::CaseInsensitive)) {
         qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << "AUID is not in a subdomain of SDID";
         mError = MessageCore::DKIMCheckSignatureJob::DKIMError::IDomainError;
         return MessageCore::DKIMCheckSignatureJob::DKIMStatus::Invalid;

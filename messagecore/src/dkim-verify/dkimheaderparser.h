@@ -11,6 +11,8 @@
 #include <QByteArray>
 #include <QList>
 #include <QString>
+
+#include <optional>
 namespace MessageCore
 {
 /*!
@@ -27,6 +29,7 @@ private:
         QString headerName;
         QString headerValue;
         QByteArray codec;
+        QByteArray rawHeader;
         [[nodiscard]] bool isValid() const
         {
             return !headerName.isEmpty();
@@ -59,6 +62,11 @@ public:
     /*!
      */
     [[nodiscard]] QString headerType(const QString &str);
+    /*!
+     * Removes the last remaining header named \a name (in lowercase) and returns it,
+     * or std::nullopt if there is none.
+     */
+    [[nodiscard]] std::optional<DKIMHeaderParser::Header> takeHeader(const QString &name);
     /*!
      */
     [[nodiscard]] bool wasAlreadyParsed() const;

@@ -43,4 +43,22 @@ void DKIMHeaderParserTest::shouldAssignElement()
     QCOMPARE(parser2, parser);
 }
 
+void DKIMHeaderParserTest::shouldTakeHeader()
+{
+    // GIVEN
+    MessageCore::DKIMHeaderParser parser;
+    parser.setHead("Subject: \nTo:  foo\n bar\nTo: second\n");
+    parser.parse();
+
+    // WHEN/THEN
+    const auto subject = parser.takeHeader(u"subject"_s);
+    QVERIFY(subject.has_value());
+    QVERIFY(subject->headerValue.isEmpty());
+    QCOMPARE(subject->rawHeader, "Subject: ");
+    QVERIFY(!parser.takeHeader(u"subject"_s).has_value());
+
+    QCOMPARE(parser.takeHeader(u"to"_s)->rawHeader, "To: second");
+    QCOMPARE(parser.takeHeader(u"to"_s)->rawHeader, "To:  foo\n bar");
+}
+
 #include "moc_dkimheaderparsertest.cpp"

@@ -82,10 +82,9 @@ bool DKIMInfo::parseDKIM(const QString &header)
         mAgentOrUserIdentifier = u'@' + mDomain;
         mIDomain = mDomain;
     } else {
-        const QStringList lst = mAgentOrUserIdentifier.split(u'@');
-        if (lst.count() == 2) {
-            mAgentOrUserIdentifier = u'@' + mDomain;
-            mIDomain = lst.at(1);
+        const qsizetype index = mAgentOrUserIdentifier.lastIndexOf(u'@');
+        if (index != -1) {
+            mIDomain = mAgentOrUserIdentifier.mid(index + 1);
         }
     }
     return true;

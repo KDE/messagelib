@@ -15,6 +15,8 @@ public:
     explicit DKIMCheckSignatureJobTest(QObject *parent = nullptr);
     ~DKIMCheckSignatureJobTest() override = default;
 private Q_SLOTS:
+    void shouldVerifySignatureWithStoredKey();
+    void shouldVerifySignatureWithStoredKey_data();
     void shouldHaveDefaultValues();
     void shouldTestMail();
     void shouldTestMail_data();

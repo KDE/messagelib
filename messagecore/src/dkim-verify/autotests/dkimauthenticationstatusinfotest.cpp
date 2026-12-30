@@ -289,4 +289,33 @@ void DKIMAuthenticationStatusInfoTest::shouldParseKey_data()
     }
 }
 
+void DKIMAuthenticationStatusInfoTest::shouldParseTokenAndQuotedString_data()
+{
+    QTest::addColumn<QString>("header");
+    QTest::addColumn<int>("authVersion");
+
+    QTest::addRow("token") << u"example.com; dkim=pass reason=good header.d=example.com"_s << 1;
+    QTest::addRow("quoted-string") << u"\"example.com\"; dkim=pass reason=\"good\" header.d=example.com"_s << 1;
+    QTest::addRow("version") << u"example.com 2; dkim=pass reason=good header.d=example.com"_s << 2;
+}
+
+void DKIMAuthenticationStatusInfoTest::shouldParseTokenAndQuotedString()
+{
+    QFETCH(QString, header);
+    QFETCH(int, authVersion);
+
+    // GIVEN
+    MessageCore::DKIMAuthenticationStatusInfo info;
+
+    // WHEN
+    QVERIFY(info.parseAuthenticationStatus(header, false));
+
+    // THEN
+    QCOMPARE(info.authservId(), u"example.com"_s);
+    QCOMPARE(info.authVersion(), authVersion);
+    QCOMPARE(info.listAuthStatusInfo().count(), 1);
+    QCOMPARE(info.listAuthStatusInfo().at(0).reason, u"good"_s);
+    QCOMPARE(info.listAuthStatusInfo().at(0).header.count(), 1);
+}
+
 #include "moc_dkimauthenticationstatusinfotest.cpp"

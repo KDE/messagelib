@@ -15,5 +15,6 @@ public:
     explicit DKIMGenerateRuleJobTest(QObject *parent = nullptr);
     ~DKIMGenerateRuleJobTest() override = default;
 private Q_SLOTS:
+    void shouldGenerateRuleOnce();
     void shouldHaveDefaultValues();
 };

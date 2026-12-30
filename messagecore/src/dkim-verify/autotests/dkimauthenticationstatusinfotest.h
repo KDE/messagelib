@@ -16,6 +16,8 @@ public:
     ~DKIMAuthenticationStatusInfoTest() override = default;
 
 private Q_SLOTS:
+    void shouldParseTokenAndQuotedString();
+    void shouldParseTokenAndQuotedString_data();
     void shouldHaveDefaultValue();
     void shouldParseKey();
     void shouldParseKey_data();

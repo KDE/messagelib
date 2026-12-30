@@ -245,6 +245,8 @@ private:
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString headerCanonizationSimple() const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString headerCanonizationRelaxed(bool removeQuoteOnContentType) const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString bodyCanonizationRelaxed() const;
+    [[nodiscard]] MESSAGECORE_NO_EXPORT QString messageBody() const;
+    [[nodiscard]] MESSAGECORE_NO_EXPORT QString dkimSignatureCanonizationSimple() const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT QString bodyCanonizationSimple() const;
     [[nodiscard]] MESSAGECORE_NO_EXPORT MessageCore::DKIMCheckSignatureJob::CheckSignatureResult createCheckResult() const;
     MESSAGECORE_NO_EXPORT void verifySignature();

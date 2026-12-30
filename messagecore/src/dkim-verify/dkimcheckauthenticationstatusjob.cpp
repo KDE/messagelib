@@ -32,7 +32,7 @@ void DKIMCheckAuthenticationStatusJob::start()
     DKIMAuthenticationStatusInfo info;
     while (!str.isEmpty()) {
         if (!info.parseAuthenticationStatus(str, mUseRelaxedParsing)) {
-            break;
+            qCDebug(MESSAGECORE_DKIMCHECKER_LOG) << "No authentication result in" << str;
         }
         str = mHeaderParser.headerType(strAuthenticationHeader);
     }

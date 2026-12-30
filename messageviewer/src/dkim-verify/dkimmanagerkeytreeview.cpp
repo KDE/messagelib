@@ -113,11 +113,11 @@ void DKIMManagerKeyTreeView::deleteSelectedItems()
     if (selectedIndexes.isEmpty()) {
         return;
     }
-    QStringList lst;
+    const QList<MessageCore::KeyInfo> keyInfos = mManagerKeyModel->keyInfos();
+    QList<MessageCore::KeyInfo> lst;
     lst.reserve(selectedIndexes.count());
     for (const auto &index : selectedIndexes) {
-        const auto info = mManagerKeyProxyModel->mapToSource(mManagerKeyProxyModel->index(index.row(), MessageCore::DKIMManagerKeyModel::KeyRole));
-        lst.append(info.data().toString());
+        lst.append(keyInfos.at(mManagerKeyProxyModel->mapToSource(index).row()));
     }
     mManagerKeyModel->removeKeyInfos(lst);
 }

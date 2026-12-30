@@ -123,11 +123,9 @@ bool DKIMManagerKeyModel::insertKeyInfo(const KeyInfo &keyInfo)
     return found;
 }
 
-void DKIMManagerKeyModel::removeKeyInfo(const QString &keyValue)
+void DKIMManagerKeyModel::removeKeyInfo(const KeyInfo &keyInfo)
 {
-    auto it = std::find_if(mKeyInfos.cbegin(), mKeyInfos.cend(), [&keyValue](const KeyInfo &key) {
-        return key.keyValue == keyValue;
-    });
+    const auto it = std::find(mKeyInfos.cbegin(), mKeyInfos.cend(), keyInfo);
     if (it != mKeyInfos.cend()) {
         const int row = static_cast<int>(std::distance(mKeyInfos.cbegin(), it));
         beginRemoveRows(QModelIndex(), row, row);
@@ -136,19 +134,14 @@ void DKIMManagerKeyModel::removeKeyInfo(const QString &keyValue)
     }
 }
 
-void DKIMManagerKeyModel::removeKeyInfos(const QStringList &keyInfos)
+void DKIMManagerKeyModel::removeKeyInfos(const QList<KeyInfo> &keyInfos)
 {
     if (keyInfos.isEmpty()) {
         return;
     }
     beginResetModel();
     for (const auto &keyInfo : keyInfos) {
-        auto it = std::find_if(mKeyInfos.cbegin(), mKeyInfos.cend(), [&keyInfo](const KeyInfo &key) {
-            return key.keyValue == keyInfo;
-        });
-        if (it != mKeyInfos.cend()) {
-            mKeyInfos.removeAll(*it);
-        }
+        mKeyInfos.removeAll(keyInfo);
     }
     endResetModel();
 }

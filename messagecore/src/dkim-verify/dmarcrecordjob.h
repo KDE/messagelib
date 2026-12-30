@@ -27,7 +27,7 @@ public:
 
 Q_SIGNALS:
     void success(const QList<QByteArray> &lst, const QString &domainName);
-    void error(const QString &err, const QString &domainName);
+    void error(const QString &err, const QString &domainName, bool notFound);
 
 private:
     MESSAGECORE_NO_EXPORT void resolvDnsDone();
