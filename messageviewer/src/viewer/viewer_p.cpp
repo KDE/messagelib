@@ -2927,7 +2927,9 @@ void ViewerPrivate::slotMessageRendered()
 
 void ViewerPrivate::setZoomFactor(qreal zoomFactor)
 {
-    mZoomActionMenu->setWebViewerZoomFactor(zoomFactor);
+    if (mZoomActionMenu) {
+        mZoomActionMenu->setWebViewerZoomFactor(zoomFactor);
+    }
 }
 
 void ViewerPrivate::goOnline()

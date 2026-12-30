@@ -579,25 +579,33 @@ void Viewer::copySelectionToClipboard()
 void Viewer::setZoomFactor(qreal zoomFactor)
 {
     Q_D(Viewer);
-    d->mZoomActionMenu->setZoomFactor(zoomFactor);
+    if (d->mZoomActionMenu) {
+        d->mZoomActionMenu->setZoomFactor(zoomFactor);
+    }
 }
 
 void Viewer::slotZoomReset()
 {
     Q_D(Viewer);
-    d->mZoomActionMenu->slotZoomReset();
+    if (d->mZoomActionMenu) {
+        d->mZoomActionMenu->slotZoomReset();
+    }
 }
 
 void Viewer::slotZoomIn()
 {
     Q_D(Viewer);
-    d->mZoomActionMenu->slotZoomIn();
+    if (d->mZoomActionMenu) {
+        d->mZoomActionMenu->slotZoomIn();
+    }
 }
 
 void Viewer::slotZoomOut()
 {
     Q_D(Viewer);
-    d->mZoomActionMenu->slotZoomOut();
+    if (d->mZoomActionMenu) {
+        d->mZoomActionMenu->slotZoomOut();
+    }
 }
 
 QAction *Viewer::findInMessageAction() const
