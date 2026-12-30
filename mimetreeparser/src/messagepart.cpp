@@ -899,7 +899,7 @@ void SignedMessagePart::setVerificationResult(const CompositeMemento *m, KMime::
 
         if (!mVerifiedText.isEmpty()) {
             auto tempNode = std::make_unique<KMime::Content>();
-            tempNode->setContent(KMime::CRLFtoLF(mVerifiedText.constData()));
+            tempNode->setContent(KMime::CRLFtoLF(mVerifiedText));
             tempNode->parse();
 
             if (!tempNode->head().isEmpty()) {
@@ -1243,7 +1243,7 @@ void EncryptedMessagePart::startDecryption(KMime::Content *data)
 
         if (decryptMessage()) {
             auto tempNode = std::make_unique<KMime::Content>();
-            tempNode->setContent(KMime::CRLFtoLF(mDecryptedData.constData()));
+            tempNode->setContent(KMime::CRLFtoLF(mDecryptedData));
             tempNode->parse();
 
             if (!tempNode->head().isEmpty()) {
