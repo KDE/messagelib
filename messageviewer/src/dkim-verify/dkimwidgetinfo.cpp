@@ -309,7 +309,10 @@ void DKIMWidgetInfo::updateToolTip()
             tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + tooltipList.join(u'\n');
         }
         if (mResult.listSignatureAuthenticationResult.isEmpty()) {
-            tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Not Signed");
+            if (!tooltip.isEmpty()) {
+                tooltip += u'\n';
+            }
+            tooltip += i18n("Not Signed");
         }
     }
     qCDebug(MESSAGEVIEWER_DKIMCHECKER_LOG) << "mResult.authentication " << mResult.listSignatureAuthenticationResult;
