@@ -646,7 +646,7 @@ void NodeHelper::setNodeDisplayedHidden(const KMime::Content *node, bool display
     if (displayedHidden) {
         mDisplayHiddenNodes.insert(node);
     } else {
-        mDisplayEmbeddedNodes.remove(node);
+        mDisplayHiddenNodes.remove(node);
     }
 }
 
