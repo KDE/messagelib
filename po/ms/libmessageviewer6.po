@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Mimos\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2005-11-23 18:09+0800\n"
 "Last-Translator: MIMOS <opensource@mimos.my>\n"
 "Language-Team: Malay <kedidiemas@yahoogroups.com>\n"
@@ -1687,7 +1687,7 @@ msgid "Keep Signature"
 msgstr "Tandatangan"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, fuzzy, kde-kuit-format
 #| msgctxt "%2 is detailed error description"
 #| msgid ""
@@ -1744,7 +1744,7 @@ msgstr[0] "_n: 1 mesej, %2."
 msgstr[1] "_n: 1 mesej, %2."
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, fuzzy, kde-format
 #| msgid "Moving messages"
 msgctxt "@title:window"
@@ -1788,14 +1788,14 @@ msgstr "Mengalihkan mesej"
 msgid "We cannot save message."
 msgstr "Penghujung mesej bertandatangan"
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, fuzzy, kde-format
 #| msgid " Line: %1 "
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr "Baris: %1 "
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1828,7 +1828,7 @@ msgstr "Saiz"
 msgid "Could not generate print preview."
 msgstr "Tidak dapat menulis fail %1"
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, fuzzy, kde-format
 #| msgid "Documentation"
 msgctxt "@title:window"
@@ -1929,7 +1929,7 @@ msgstr "Buka dalam Buku Alamat"
 msgid "&Copy Email Address"
 msgstr "Alamat E-mel"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Alamat telah disalin ke klipbod."
@@ -2353,18 +2353,18 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Mesej sebagai Teks Biasa"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL telah disalin ke klipbod."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Mesej ditandatangani oleh %1."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."

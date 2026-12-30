@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessageviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -1506,7 +1506,7 @@ msgid "Keep Signature"
 msgstr ""
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, kde-kuit-format
 msgctxt "1 = file name, 2 = error string"
 msgid ""
@@ -1553,7 +1553,7 @@ msgid_plural "Save Messages"
 msgstr[0] "ئۇچۇر ساقلا"
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving message"
@@ -1590,13 +1590,13 @@ msgstr ""
 msgid "We cannot save message."
 msgstr ""
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, kde-format
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr ""
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1628,7 +1628,7 @@ msgstr "چوڭلۇقى"
 msgid "Could not generate print preview."
 msgstr ""
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Document"
@@ -1719,7 +1719,7 @@ msgstr "ئادرېس دەپتىرىدە ئاچ(&O)"
 msgid "&Copy Email Address"
 msgstr "ئېلخەت ئادرېسىنى كۆچۈر(&C)"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr ""
@@ -2114,17 +2114,17 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr ""
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr ""
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr ""
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, kde-format
 msgid "Message not found."
 msgstr ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-10-24 08:09+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -694,17 +694,17 @@ msgstr "დავშიფრო შეტყობინება?"
 msgid "Sign && &Encrypt"
 msgstr "დაშიფვრა და ხელმოწერა"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt"
 msgstr "&დაშიფვრა"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Sign Only"
 msgstr "&მხოლოდ ხელმოწერა"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&გაგზავნა, როგორც არის"
@@ -753,7 +753,7 @@ msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&დაუშიფრავად გაგზავნა"
 
-#: composer/composerviewbase.cpp:2227
+#: composer/composerviewbase.cpp:2228
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -766,7 +766,7 @@ msgstr ""
 "მოხდეს ინფორმაციის გაჟონვა.\n"
 "დავშიფრო მთლიანად?"
 
-#: composer/composerviewbase.cpp:2232
+#: composer/composerviewbase.cpp:2233
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -779,12 +779,12 @@ msgstr ""
 "კონფიდენციალური ინფორმაცია.\n"
 "დავშიფრო შეტყობინება?"
 
-#: composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&ყველა ნაწილის დაშიფვრა"
 
-#: composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2240
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
@@ -1195,12 +1195,12 @@ msgctxt "@action:button"
 msgid "Select Format..."
 msgstr "აირჩიეთ ფორმატი..."
 
-#: imagescaling/imagescalingwidget.cpp:109
+#: imagescaling/imagescalingwidget.cpp:106
 #, kde-format
 msgid "<a href=\"whatsthis\">How does this work?</a>"
 msgstr "<a href=\"whatsthis\">როგორ მუშაობს?</a>"
 
-#: imagescaling/imagescalingwidget.cpp:119
+#: imagescaling/imagescalingwidget.cpp:116
 #, kde-format
 msgid ""
 "<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
@@ -1212,17 +1212,17 @@ msgstr ""
 "ფაილის სახელი</li><li>%e ორიგინალი გაფართოება</li><li>%x ახალი გაფართოება</"
 "li></ul></qt>"
 
-#: imagescaling/imagescalingwidget.cpp:189
+#: imagescaling/imagescalingwidget.cpp:186
 #, kde-format
 msgid "Custom"
 msgstr "ხელით მითითებული"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgid "Please verify minimum and maximum values."
 msgstr "შემოწმეთ მინიმალური და მაქსიმალური მნიშვნელობები."
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Error in minimum Maximum value"
@@ -1508,6 +1508,16 @@ msgstr ""
 #, kde-format
 msgid "No key data for recipients found."
 msgstr "მიმღებებისთვის საჭირო მონაცემები ვერ ვიპოვე."
+
+#: job/encryptjob.cpp:162
+#, kde-format
+msgid "No encryption keys available."
+msgstr ""
+
+#: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
+#, kde-format
+msgid "Unsupported cryptographic message format."
+msgstr ""
 
 #: job/maintextjob.cpp:56
 #, kde-format

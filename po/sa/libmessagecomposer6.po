@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2024-12-20 21:53+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -693,17 +693,17 @@ msgstr "सन्देशं एन्क्रिप्ट् कुर्व�
 msgid "Sign && &Encrypt"
 msgstr "हस्ताक्षरं && &Encrypt"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt"
 msgstr "&गुप्तीकरण"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Sign Only"
 msgstr "&केवलं हस्ताक्षरं कुर्वन्तु"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&यथावत् प्रेषयतु"
@@ -752,7 +752,7 @@ msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "प्रेषयतु &अगुप्तम्"
 
-#: composer/composerviewbase.cpp:2227
+#: composer/composerviewbase.cpp:2228
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -765,7 +765,7 @@ msgstr ""
 "संवेदनशीलसूचनाः लीकं कर्तुं शक्नुवन्ति ।\n"
 "तस्य स्थाने सर्वान् भागान् एन्क्रिप्ट् कुर्वन्तु?"
 
-#: composer/composerviewbase.cpp:2232
+#: composer/composerviewbase.cpp:2233
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -778,12 +778,12 @@ msgstr ""
 "अर्हन्ति ।\n"
 "तस्य स्थाने सन्देशान् एन्क्रिप्ट् कुर्वन्तु?"
 
-#: composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&सर्वभागाः एन्क्रिप्ट् कुर्वन्तु"
 
-#: composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2240
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
@@ -1186,12 +1186,12 @@ msgctxt "@action:button"
 msgid "Select Format..."
 msgstr "Format इति चयनं कुर्वन्तु..."
 
-#: imagescaling/imagescalingwidget.cpp:109
+#: imagescaling/imagescalingwidget.cpp:106
 #, kde-format
 msgid "<a href=\"whatsthis\">How does this work?</a>"
 msgstr "<a href=\"whatsthis\">एतत् कथं कार्यं करोति ?</a>"
 
-#: imagescaling/imagescalingwidget.cpp:119
+#: imagescaling/imagescalingwidget.cpp:116
 #, kde-format
 msgid ""
 "<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
@@ -1202,17 +1202,17 @@ msgstr ""
 "p><ul><li> %t वर्तमानसमयं सेट् कुर्वन्तु</li><li> %d वर्तमानतिथिं सेट् कुर्वन्तु</li><li> %n "
 "मूलसञ्चिकानाम</li><li> %e मूलविस्तारः</li><li> %x नूतनविस्तारः</li></ul></qt>"
 
-#: imagescaling/imagescalingwidget.cpp:189
+#: imagescaling/imagescalingwidget.cpp:186
 #, kde-format
 msgid "Custom"
 msgstr "आचारः"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgid "Please verify minimum and maximum values."
 msgstr "कृपया न्यूनतमं अधिकतमं च मूल्यं सत्यापयन्तु।"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Error in minimum Maximum value"
@@ -1492,6 +1492,16 @@ msgstr ""
 #, kde-format
 msgid "No key data for recipients found."
 msgstr "प्राप्तकर्तानां कृते कोऽपि प्रमुखदत्तांशः न प्राप्तः ।"
+
+#: job/encryptjob.cpp:162
+#, kde-format
+msgid "No encryption keys available."
+msgstr ""
+
+#: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
+#, kde-format
+msgid "Unsupported cryptographic message format."
+msgstr ""
 
 #: job/maintextjob.cpp:56
 #, kde-format

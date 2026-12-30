@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2025-07-08 22:12+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -1595,7 +1595,7 @@ msgid "Keep Signature"
 msgstr "Aláírás megőrzése"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, kde-kuit-format
 msgctxt "1 = file name, 2 = error string"
 msgid ""
@@ -1645,7 +1645,7 @@ msgstr[0] "Üzenet mentése"
 msgstr[1] "Üzenetek mentése"
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving message"
@@ -1683,13 +1683,13 @@ msgstr "Hiba az üzenet mentése közben"
 msgid "We cannot save message."
 msgstr "Nem tudjuk elmenteni az üzenetet."
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, kde-format
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr "Törölve: %1"
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1723,7 +1723,7 @@ msgstr "Méret"
 msgid "Could not generate print preview."
 msgstr "Nem sikerült nyomtatási előnézetet generálni."
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Document"
@@ -1816,7 +1816,7 @@ msgstr "Megny&itás a címjegyzékben"
 msgid "&Copy Email Address"
 msgstr "Az e-mail cím &másolása"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "A címet a vágólapra másoltam."
@@ -2219,17 +2219,17 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Az üzenet egyszerű szövegként"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "Az URL-t a vágólapra másoltam."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr "Az üzenet betöltése sikertelen: %1."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, kde-format
 msgid "Message not found."
 msgstr "Az üzenet nem található."

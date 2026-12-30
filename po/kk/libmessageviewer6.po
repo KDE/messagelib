@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2013-11-06 03:17+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -1675,7 +1675,7 @@ msgid "Keep Signature"
 msgstr "Қолтаңбалауды сақтау"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, fuzzy, kde-kuit-format
 #| msgctxt "1 = file name, 2 = error string"
 #| msgid "<qt>Could not write to the file<br><filename>%1</filename><br><br>%2"
@@ -1731,7 +1731,7 @@ msgid_plural "Save Messages"
 msgstr[0] "Хаттарды &сақтау"
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, fuzzy, kde-format
 #| msgid "Error saving message"
 msgctxt "@title:window"
@@ -1771,14 +1771,14 @@ msgstr "Хат сақтау қатесі"
 msgid "We cannot save message."
 msgstr "Хат сақталмады."
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, fuzzy, kde-format
 #| msgid " Line: %1 "
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr " %1-жол "
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1811,7 +1811,7 @@ msgstr "Өлшемі"
 msgid "Could not generate print preview."
 msgstr "%1 деген файл жазылмады."
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, fuzzy, kde-format
 #| msgid "Documentation"
 msgctxt "@title:window"
@@ -1906,7 +1906,7 @@ msgstr "Адрестік кітапшасында а&шу"
 msgid "&Copy Email Address"
 msgstr "Эл.пошта адресін &көшіріп алу"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Адрес алмасу буферіне көшірімеленді."
@@ -2326,17 +2326,17 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Жай мәтін түріндегі хат"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL алмасу буферіне көшірімеленді."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr "Хаттың жүктеу жаңылысы: %1."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, kde-format
 msgid "Message not found."
 msgstr "Хат табылмады."

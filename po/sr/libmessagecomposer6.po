@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2017-12-15 12:38+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -752,17 +752,17 @@ msgstr "Шифровати поруку?"
 msgid "Sign && &Encrypt"
 msgstr "Потпиши &и шифруј"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt"
 msgstr "Ши&фруј"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Sign Only"
 msgstr "Само &потпиши"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Send As-Is"
 msgstr "Пошаљи &како јесте"
@@ -816,7 +816,7 @@ msgid "Send &Unencrypted"
 msgstr "Пошаљи &нешифровано"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2227
+#: composer/composerviewbase.cpp:2228
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -830,7 +830,7 @@ msgstr ""
 "Радије шифровати све делове?"
 
 # skip-rule: t-website
-#: composer/composerviewbase.cpp:2232
+#: composer/composerviewbase.cpp:2233
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -843,12 +843,12 @@ msgstr ""
 "осетљиве информације.\n"
 "Радије шифровати поруку?"
 
-#: composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "Шифруј &све делове"
 
-#: composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2240
 #, fuzzy, kde-format
 #| msgid "Unencrypted Message Warning"
 msgctxt "@title:window"
@@ -1273,12 +1273,12 @@ msgctxt "@action:button"
 msgid "Select Format..."
 msgstr "Изабери формат..."
 
-#: imagescaling/imagescalingwidget.cpp:109
+#: imagescaling/imagescalingwidget.cpp:106
 #, kde-format
 msgid "<a href=\"whatsthis\">How does this work?</a>"
 msgstr "<a href=\"whatsthis\">Како ово ради?</a>"
 
-#: imagescaling/imagescalingwidget.cpp:119
+#: imagescaling/imagescalingwidget.cpp:116
 #, kde-format
 msgid ""
 "<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
@@ -1291,18 +1291,18 @@ msgstr ""
 "<tt>%x</tt>, нови наставак</li></ul></qt>"
 
 # >> custom image size
-#: imagescaling/imagescalingwidget.cpp:189
+#: imagescaling/imagescalingwidget.cpp:186
 #, kde-format
 msgid "Custom"
 msgstr "посебна"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgid "Please verify minimum and maximum values."
 msgstr "Проверите најмању и највећу вредност."
 
 # >> @title:window
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, fuzzy, kde-format
 #| msgid "Error in minimum Maximum value"
 msgctxt "@title:window"
@@ -1588,6 +1588,16 @@ msgstr "<p>Грешка у покушају извожења кључа из п�
 #, kde-format
 msgid "No key data for recipients found."
 msgstr "Нема података о кључу примаоца."
+
+#: job/encryptjob.cpp:162
+#, kde-format
+msgid "No encryption keys available."
+msgstr ""
+
+#: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
+#, kde-format
+msgid "Unsupported cryptographic message format."
+msgstr ""
 
 #: job/maintextjob.cpp:56
 #, kde-format

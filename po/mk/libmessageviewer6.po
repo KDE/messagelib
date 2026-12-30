@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2007-02-28 14:08+0100\n"
 "Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -1672,7 +1672,7 @@ msgid "Keep Signature"
 msgstr "Задржи го потписот"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, fuzzy, kde-kuit-format
 #| msgctxt "%2 is detailed error description"
 #| msgid ""
@@ -1732,7 +1732,7 @@ msgstr[1] " порака"
 msgstr[2] " порака"
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, fuzzy, kde-format
 #| msgid "Moving messages"
 msgctxt "@title:window"
@@ -1776,14 +1776,14 @@ msgstr "Преместување на пораки"
 msgid "We cannot save message."
 msgstr "Крај на потпишаната порака"
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, fuzzy, kde-format
 #| msgid " Line: %1 "
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr " Линија: %1 "
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1816,7 +1816,7 @@ msgstr "Големина"
 msgid "Could not generate print preview."
 msgstr "Не можев да ја запишам датотеката %1."
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, fuzzy, kde-format
 #| msgid "Documentation"
 msgctxt "@title:window"
@@ -1921,7 +1921,7 @@ msgstr "Отвори во адресарот"
 msgid "&Copy Email Address"
 msgstr "Е-поштенска адреса"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Адресата е копирана на таблата со исечоци."
@@ -2348,18 +2348,18 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Пораката како обичен текст"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL е копиран на таблата со исечоци."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Пораката е потпишана од %1."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."

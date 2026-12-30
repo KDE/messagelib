@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2019-09-29 12:28+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -1668,7 +1668,7 @@ msgid "Keep Signature"
 msgstr "Имзоот"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, fuzzy, kde-kuit-format
 #| msgctxt "%2 is detailed error description"
 #| msgid ""
@@ -1724,7 +1724,7 @@ msgstr[0] "%1 иттилоот, %2."
 msgstr[1] "%1 иттилоот, %2."
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, fuzzy, kde-format
 #| msgid "Moving messages"
 msgctxt "@title:window"
@@ -1768,14 +1768,14 @@ msgstr "Гузаронидани иттилоот"
 msgid "We cannot save message."
 msgstr "Поёни иттилооти имзошуда"
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, fuzzy, kde-format
 #| msgid " Line: %1 "
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr " Сатр: %1 "
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -1808,7 +1808,7 @@ msgstr "Андоза"
 msgid "Could not generate print preview."
 msgstr "Наметавонам ба файли %1 қайд кунам."
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, fuzzy, kde-format
 #| msgid "Documentation"
 msgctxt "@title:window"
@@ -1912,7 +1912,7 @@ msgstr "Дар китоби адресӣ боз кардан"
 msgid "&Copy Email Address"
 msgstr "Адреси e-mail"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Адрес дар буфери тағйирот копӣ карда шудааст."
@@ -2340,18 +2340,18 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Иттилоот ба намуди матни оддӣ"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL дар буфери тағйирот копӣ карда шудааст."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Иттилоот бо %1 имзо шудааст."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
-"PO-Revision-Date: 2026-10-24 21:30+0300\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"PO-Revision-Date: 2026-12-29 22:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413111292.000000\n"
 
 #: attachment/attachmentcontrollerbase.cpp:162
@@ -697,17 +697,17 @@ msgstr "İletiyi şifrelensin mi?"
 msgid "Sign && &Encrypt"
 msgstr "İmzala ve Şifrele"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Şifrele"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Sign Only"
 msgstr "&Yalnızca İmzala"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&Olduğu Gibi Gönder"
@@ -756,7 +756,7 @@ msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&Şifrelemeden Gönder"
 
-#: composer/composerviewbase.cpp:2227
+#: composer/composerviewbase.cpp:2228
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -769,7 +769,7 @@ msgstr ""
 "bilgileri sızdırabilir.\n"
 "Tüm bölümler şifrelensin mi?"
 
-#: composer/composerviewbase.cpp:2232
+#: composer/composerviewbase.cpp:2233
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -782,12 +782,12 @@ msgstr ""
 "sızdırabilir.\n"
 "İleti şifrelensin mi?"
 
-#: composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&Tüm Parçaları Şifrele"
 
-#: composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2240
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
@@ -1199,12 +1199,12 @@ msgctxt "@action:button"
 msgid "Select Format..."
 msgstr "Biçim Seç…"
 
-#: imagescaling/imagescalingwidget.cpp:109
+#: imagescaling/imagescalingwidget.cpp:106
 #, kde-format
 msgid "<a href=\"whatsthis\">How does this work?</a>"
 msgstr "<a href=\"whatsthis\">Bu nasıl çalışır?</a>"
 
-#: imagescaling/imagescalingwidget.cpp:119
+#: imagescaling/imagescalingwidget.cpp:116
 #, kde-format
 msgid ""
 "<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
@@ -1216,17 +1216,17 @@ msgstr ""
 "%n özgün dosya adı</li><li>%e özgün uzantı </li><li>%x yeni uzantı</li></"
 "ul></qt>"
 
-#: imagescaling/imagescalingwidget.cpp:189
+#: imagescaling/imagescalingwidget.cpp:186
 #, kde-format
 msgid "Custom"
 msgstr "Özel"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgid "Please verify minimum and maximum values."
 msgstr "Lütfen en küçük ve en büyük değerleri doğrulayın."
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Error in minimum Maximum value"
@@ -1260,7 +1260,7 @@ msgstr "Boyutlandırmadan önce sor"
 #: imagescaling/ui/imagescalingwidget.ui:50
 #, kde-format
 msgid "Fallback to format:"
-msgstr "Biçimlendirmeye geri dön:"
+msgstr "Geri dönülecek biçim:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #: imagescaling/ui/imagescalingwidget.ui:89
@@ -1272,7 +1272,7 @@ msgstr "Görsel"
 #: imagescaling/ui/imagescalingwidget.ui:95
 #, kde-format
 msgid "Reduce image to maximum dimension:"
-msgstr "Görseli en küçük boyuta sınırlandır:"
+msgstr "Görseli en büyük boyuta sınırlandır:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: imagescaling/ui/imagescalingwidget.ui:109
@@ -1344,13 +1344,13 @@ msgstr "Kaynak süzgeci"
 #: imagescaling/ui/imagescalingwidget.ui:275
 #, kde-format
 msgid "Do not filter (All files are included)"
-msgstr "Süzme (Tüm dosyalar dahil edilir)"
+msgstr "Süzme (Tüm dosyalar dâhil edilir)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, includeFilesWithPattern)
 #: imagescaling/ui/imagescalingwidget.ui:285
 #, kde-format
 msgid "Include all files whose names contains one of the patterns"
-msgstr "Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dahil et"
+msgstr "Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dâhil et"
 
 #. i18n: ectx: property (text), widget (QRadioButton, excludeFilesWithPattern)
 #: imagescaling/ui/imagescalingwidget.ui:292
@@ -1396,7 +1396,7 @@ msgstr "Bu biçimlerden biri olan tüm görselleri boyutlandır"
 #: imagescaling/ui/imagescalingwidget.ui:345
 #, kde-format
 msgid "Resize filename"
-msgstr "Dosya adını yeniden boyutlandır"
+msgstr "Boyutlandırılan dosya adı"
 
 #. i18n: ectx: property (text), widget (QCheckBox, renameResizedImage)
 #: imagescaling/ui/imagescalingwidget.ui:371
@@ -1508,6 +1508,16 @@ msgstr ""
 #, kde-format
 msgid "No key data for recipients found."
 msgstr "Alıcıların anahtar verileri bulunamadı."
+
+#: job/encryptjob.cpp:162
+#, kde-format
+msgid "No encryption keys available."
+msgstr ""
+
+#: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
+#, kde-format
+msgid "Unsupported cryptographic message format."
+msgstr ""
 
 #: job/maintextjob.cpp:56
 #, kde-format
@@ -1939,7 +1949,7 @@ msgstr "Geçerli tarihten önce bir tarih seçemezsiniz."
 #: sendlater/ui/sendlaterwidget.ui:29
 #, kde-format
 msgid "Send at:"
-msgstr "Şurada gönder:"
+msgstr "Şu zamanda gönder:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mRecurrence)
 #: sendlater/ui/sendlaterwidget.ui:39

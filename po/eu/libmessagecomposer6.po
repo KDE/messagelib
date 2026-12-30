@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:15+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-08-19 21:32+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -698,17 +698,17 @@ msgstr "Mezua zifratu?"
 msgid "Sign && &Encrypt"
 msgstr "Sinatu eta &zifratu"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Zifratu"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Sign Only"
 msgstr "&Sinatu bakarrik"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2242
 #, kde-format
 msgid "&Send As-Is"
 msgstr "&Bidali dagoen bezala"
@@ -758,7 +758,7 @@ msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "Bidali zifratu &gabe"
 
-#: composer/composerviewbase.cpp:2227
+#: composer/composerviewbase.cpp:2228
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -771,7 +771,7 @@ msgstr ""
 "leak sensitive information.\n"
 "Encrypt all parts instead?"
 
-#: composer/composerviewbase.cpp:2232
+#: composer/composerviewbase.cpp:2233
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -784,12 +784,12 @@ msgstr ""
 "bereziko informazioaren ihesa eragin dezake.\n"
 "Hori ekiditeko, mezuak zifratu?"
 
-#: composer/composerviewbase.cpp:2236
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&Zifratu atal guztiak"
 
-#: composer/composerviewbase.cpp:2239
+#: composer/composerviewbase.cpp:2240
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
@@ -1202,12 +1202,12 @@ msgctxt "@action:button"
 msgid "Select Format..."
 msgstr "Hautatu formatua..."
 
-#: imagescaling/imagescalingwidget.cpp:109
+#: imagescaling/imagescalingwidget.cpp:106
 #, kde-format
 msgid "<a href=\"whatsthis\">How does this work?</a>"
 msgstr "<a href=\"whatsthis\">Hori nola dabil?</a>"
 
-#: imagescaling/imagescalingwidget.cpp:119
+#: imagescaling/imagescalingwidget.cpp:116
 #, kde-format
 msgid ""
 "<qt><p>Here you can define image filename. You can use:</p><ul><li>%t set "
@@ -1219,17 +1219,17 @@ msgstr ""
 "jatorrizko fitxategi-izena</li><li>%e jatorrizko hedapena</li><li>%x hedapen "
 "berria</li></ul></qt>"
 
-#: imagescaling/imagescalingwidget.cpp:189
+#: imagescaling/imagescalingwidget.cpp:186
 #, kde-format
 msgid "Custom"
 msgstr "Neurrira"
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgid "Please verify minimum and maximum values."
 msgstr "Mesedez, egiaztatu gutxieneko eta gehieneko balioak."
 
-#: imagescaling/imagescalingwidget.cpp:317
+#: imagescaling/imagescalingwidget.cpp:313
 #, kde-format
 msgctxt "@title:window"
 msgid "Error in minimum Maximum value"
@@ -1514,6 +1514,16 @@ msgstr ""
 #, kde-format
 msgid "No key data for recipients found."
 msgstr "Ez da hartzaileentzako gako-daturik aurkitu."
+
+#: job/encryptjob.cpp:162
+#, kde-format
+msgid "No encryption keys available."
+msgstr ""
+
+#: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
+#, kde-format
+msgid "Unsupported cryptographic message format."
+msgstr ""
 
 #: job/maintextjob.cpp:56
 #, kde-format

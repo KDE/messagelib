@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessageviewer6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-13 01:16+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -1072,7 +1072,7 @@ msgid ""
 "Respect expand/collapse quote mark which is defined in settings during "
 "printing."
 msgstr ""
-"Çop etiş vaqtida sozlamalarda belgilangan iqtibosni yoyiş/yigiş belgisini "
+"Çop etiş vaqtida sozlamalarda belgilangan iqtibosni yoyiş/yiğiş belgisini "
 "inobatga oliş."
 
 #. i18n: ectx: label, entry (PrintBackgroundColorImages), group (Print)
@@ -1126,7 +1126,7 @@ msgstr "Javob berilgandan yoki yönaltirilgandan söng xabar oynasini yopiş"
 #: settings/messageviewer.kcfg:62
 #, kde-format
 msgid "Show expand/collapse quote marks"
-msgstr "Iqtibosni yoyiş/yigiş belgilarini körsatiş"
+msgstr "Iqtibosni yoyiş/yiğiş belgilarini körsatiş"
 
 #. i18n: ectx: whatsthis, entry (ShowExpandQuotesMark), group (Reader)
 #: settings/messageviewer.kcfg:63
@@ -1142,7 +1142,7 @@ msgstr ""
 #: settings/messageviewer.kcfg:66
 #, kde-format
 msgid "Automatic collapse level:"
-msgstr "Avtomatik yigiş darajasi:"
+msgstr "Avtomatik yiğiş darajasi:"
 
 #. i18n: ectx: label, entry (ShrinkQuotes), group (Reader)
 #: settings/messageviewer.kcfg:73
@@ -1469,7 +1469,7 @@ msgstr "Faqat tanlangan matnni çop etiş"
 #: ui/printingsettings.ui:24
 #, kde-format
 msgid "Respect &expand/collapse quote marks settings"
-msgstr "Iqtibosni &yoyiş/yigiş belgilari sozlamalarini inobatga oliş"
+msgstr "Iqtibosni &yoyiş/yiğiş belgilari sozlamalarini inobatga oliş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, printBackgroundColorAndImages)
 #: ui/printingsettings.ui:31
@@ -1511,13 +1511,13 @@ msgstr "&Iqtibos keltirilgan matn şrift ölçamini kiçraytiriş"
 #: ui/settings.ui:93
 #, kde-format
 msgid "Show &expand/collapse quote marks"
-msgstr "Iqtibosni &yoyiş/yigiş belgilarini körsatiş"
+msgstr "Iqtibosni &yoyiş/yiğiş belgilarini körsatiş"
 
 #. i18n: ectx: property (text), widget (QLabel, collapseQuoteLevelLabel)
 #: ui/settings.ui:121
 #, kde-format
 msgid "Automatic collapse &level:"
-msgstr "Avtomatik yigiş &darajasi:"
+msgstr "Avtomatik yiğiş &darajasi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: ui/settings.ui:190
@@ -1602,7 +1602,7 @@ msgid "Keep Signature"
 msgstr "Imzoni saqlaş"
 
 #: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:554
+#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
 #, kde-kuit-format
 msgctxt "1 = file name, 2 = error string"
 msgid ""
@@ -1651,7 +1651,7 @@ msgstr[0] "Xabarni saqlaş"
 msgstr[1] "Xabarlarni saqlaş"
 
 #: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:557
+#: utils/messageviewerutil.cpp:558
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving message"
@@ -1688,20 +1688,20 @@ msgstr "Xabarni saqlaşda xatolik"
 msgid "We cannot save message."
 msgstr "Xabarni saqlay olmaymiz."
 
-#: utils/messageviewerutil.cpp:603
+#: utils/messageviewerutil.cpp:604
 #, kde-format
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr "Öçirilgan: %1"
 
-#: utils/messageviewerutil.cpp:614
+#: utils/messageviewerutil.cpp:615
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
 "the attachment were:"
 msgstr ""
 "Siz uşbu xabardan ilovani öçirdingiz. Ilovaning asl MIME sarlavhalari "
-"quyidagica edi:"
+"quyidagiça edi:"
 
 #: viewer/mimeparttree/mimetreemodel.cpp:62
 #, kde-format
@@ -1728,7 +1728,7 @@ msgstr "Ölçami"
 msgid "Could not generate print preview."
 msgstr "Çop etişdan oldin körişni yaratib bölmadi."
 
-#: viewer/printmessage.cpp:104
+#: viewer/printmessage.cpp:103
 #, kde-format
 msgctxt "@title:window"
 msgid "Print Document"
@@ -1821,7 +1821,7 @@ msgstr "Manzillar daftarida &oçiş"
 msgid "&Copy Email Address"
 msgstr "E-poçta manzilini &nusxalaş"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2692
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2701
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Manzil almaşiş buferiga nusxalandi."
@@ -2033,7 +2033,7 @@ msgstr "&Yaşiriş"
 #: viewer/viewer_p.cpp:1479
 #, kde-format
 msgid "Do not show attachments in the message viewer"
-msgstr "Xabar körüvçida ilovalarni körsatmaslik"
+msgstr "Xabar köruvçida ilovalarni körsatmaslik"
 
 #: viewer/viewer_p.cpp:1483
 #, kde-format
@@ -2224,17 +2224,17 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Oddiy matn sifatidagi xabar"
 
-#: viewer/viewer_p.cpp:2698
+#: viewer/viewer_p.cpp:2707
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL almaşiş buferiga nusxalandi."
 
-#: viewer/viewer_p.cpp:2860
+#: viewer/viewer_p.cpp:2869
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr "Xabarni yuklab bölmadi: %1."
 
-#: viewer/viewer_p.cpp:2865
+#: viewer/viewer_p.cpp:2874
 #, kde-format
 msgid "Message not found."
 msgstr "Xabar topilmadi."
