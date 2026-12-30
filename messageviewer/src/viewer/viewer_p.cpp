@@ -295,7 +295,7 @@ void ViewerPrivate::openAttachment(KMime::Content *node, const QUrl &url)
         }
         if (ct->mimeType() == "message/external-body") {
             if (ct->hasParameter("url")) {
-                auto job = new KIO::OpenUrlJob(url, u"text/html"_s);
+                auto job = new KIO::OpenUrlJob(QUrl(ct->parameter("url")), u"text/html"_s);
                 job->setUiDelegate(KIO::createDefaultJobUiDelegate(KJobUiDelegate::AutoHandlingEnabled, q));
                 job->start();
                 return;
