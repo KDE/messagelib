@@ -57,7 +57,9 @@ QHash<QByteArray, QByteArray> MessageCore::paramsFromAutocryptHeader(const KMime
     const auto &parts = header->as7BitString().split(';');
     for (const auto &part : parts) {
         const auto &i = part.split('=');
-        params[i[0].trimmed()] = i[1].trimmed();
+        if (i.count() >= 2) {
+            params[i[0].trimmed()] = i[1].trimmed();
+        }
     }
     return params;
 }
