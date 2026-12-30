@@ -1854,9 +1854,9 @@ QString ViewerPrivate::renderAttachments(KMime::Content *node, const QColor &bgC
             html += u"<img %1 style=\"vertical-align:middle;\" src=\""_s.arg(imageMaxSize) + info.icon + "\"/>&nbsp;"_L1;
             const int elidedTextSize = headerStylePlugin()->elidedTextSize();
             if (elidedTextSize == -1) {
-                html += info.label;
+                html += info.label.toHtmlEscaped();
             } else {
-                html += fm.elidedText(info.label, Qt::ElideRight, elidedTextSize);
+                html += fm.elidedText(info.label.toHtmlEscaped(), Qt::ElideRight, elidedTextSize);
             }
             html += "</a></span></div> "_L1;
         }
