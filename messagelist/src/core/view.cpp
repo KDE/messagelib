@@ -2395,13 +2395,13 @@ bool View::event(QEvent *e)
         }
 
         if (textIsLeftToRight) {
-            tip += htmlCodeForStandardRow.arg(i18n("Status"), status);
+            tip += htmlCodeForStandardRow.arg(i18n("Status"), status.toHtmlEscaped());
             tip += htmlCodeForStandardRow.arg(i18n("Size"), mi->formattedSize());
-            tip += htmlCodeForStandardRow.arg(i18n("Folder"), mi->folder());
+            tip += htmlCodeForStandardRow.arg(i18n("Folder"), mi->folder().toHtmlEscaped());
         } else {
-            tip += htmlCodeForStandardRow.arg(status, i18n("Status"));
+            tip += htmlCodeForStandardRow.arg(status.toHtmlEscaped(), i18n("Status"));
             tip += htmlCodeForStandardRow.arg(mi->formattedSize(), i18n("Size"));
-            tip += htmlCodeForStandardRow.arg(mi->folder(), i18n("Folder"));
+            tip += htmlCodeForStandardRow.arg(mi->folder().toHtmlEscaped(), i18n("Folder"));
         }
 
         QString content = MessageList::Util::contentSummary(mi->akonadiItem());
