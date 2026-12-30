@@ -240,6 +240,8 @@ QUrl NodeHelper::tempFileUrlFromNode(const KMime::Content *node)
         int left = path.lastIndexOf(".index."_L1, right);
         if (left != -1) {
             left += 7;
+        } else {
+            continue;
         }
         const QStringView strView(path);
         const QStringView storedIndex = strView.sliced(left, right - left);
