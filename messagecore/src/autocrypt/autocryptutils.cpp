@@ -74,7 +74,7 @@ void MessageCore::processAutocryptfromMail(const HeaderMixupNodeHelper &mixup)
     }
 
     const auto fromAddr = mixup.mailHeaderAsAddressList("from");
-    if (fromAddr->addresses().size() != 1) {
+    if (!fromAddr || fromAddr->addresses().size() != 1) {
         qInfo(AUTOCRYPT_LOG) << "Don't update Autocrypt storage, none or multiple From headers found in " << messageid;
         return;
     }
