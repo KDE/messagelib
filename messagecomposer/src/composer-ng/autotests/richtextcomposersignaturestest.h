@@ -17,4 +17,6 @@ public:
 private Q_SLOTS:
     void shouldCleanSignature();
     void shouldReplaceSignatureWhenText();
+    void shouldCleanWhitespace_data();
+    void shouldCleanWhitespace();
 };

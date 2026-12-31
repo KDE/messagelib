@@ -11,6 +11,9 @@
 
 #include <QRegularExpression>
 #include <QTextBlock>
+
+#include <algorithm>
+
 using namespace MessageComposer;
 using namespace Qt::Literals::StringLiterals;
 
@@ -39,43 +42,42 @@ void RichTextComposerSignatures::RichTextComposerSignaturesPrivate::cleanWhitesp
                                                                                           const QString &newText,
                                                                                           const KIdentityManagementCore::Signature &sig)
 {
-    int currentSearchPosition = 0;
+    const QString text = richTextComposer->document()->toPlainText();
+    auto matchIt = regExp.globalMatch(text);
+    if (!matchIt.hasNext()) {
+        return;
+    }
+    const QList<std::pair<int, int>> sigPositions = signaturePositions(sig);
 
-    for (;;) {
-        // Find the text
-        const QString text = richTextComposer->document()->toPlainText();
-        const auto currentMatch = regExp.match(text, currentSearchPosition);
-        if (!currentMatch.hasMatch()) {
-            break;
-        }
-        currentSearchPosition = currentMatch.capturedStart();
-
+    QTextCursor cursor(richTextComposer->document());
+    // Difference between the positions in the document and in text, due to the replacements
+    qsizetype offset = 0;
+    while (matchIt.hasNext()) {
+        const QRegularExpressionMatch match = matchIt.next();
         // Select the text
-        QTextCursor cursor(richTextComposer->document());
-        cursor.setPosition(currentSearchPosition);
-        cursor.movePosition(QTextCursor::NextCharacter, QTextCursor::KeepAnchor, currentMatch.capturedLength());
+        cursor.setPosition(match.capturedStart() + offset);
+        cursor.setPosition(match.capturedEnd() + offset, QTextCursor::KeepAnchor);
+        // toPlainText() converts non-breaking spaces, so compare with the real text
+        if (cursor.selectedText() == newText) {
+            continue;
+        }
         // Skip quoted text
         if (richTextComposer->isLineQuoted(cursor.block().text())) {
-            currentSearchPosition += currentMatch.capturedLength();
             continue;
         }
         // Skip text inside signatures
-        bool insideSignature = false;
-        const QList<std::pair<int, int>> sigPositions = signaturePositions(sig);
-        for (const std::pair<int, int> &position : sigPositions) {
-            if (cursor.position() >= position.first && cursor.position() <= position.second) {
-                insideSignature = true;
-            }
-        }
+        const qsizetype position = match.capturedEnd();
+        const bool insideSignature = std::any_of(sigPositions.cbegin(), sigPositions.cend(), [position](const std::pair<int, int> &sigPosition) {
+            return position >= sigPosition.first && position <= sigPosition.second;
+        });
         if (insideSignature) {
-            currentSearchPosition += currentMatch.capturedLength();
             continue;
         }
 
         // Replace the text
         cursor.removeSelectedText();
         cursor.insertText(newText);
-        currentSearchPosition += newText.length();
+        offset += newText.length() - match.capturedLength();
     }
 }
 
@@ -108,11 +110,11 @@ RichTextComposerSignatures::RichTextComposerSignaturesPrivate::signaturePosition
     QList<std::pair<int, int>> signaturePositions;
     if (!sig.rawText().isEmpty()) {
         const QString sigText = sig.toPlainText();
+        const QString text = richTextComposer->document()->toPlainText();
 
         int currentSearchPosition = 0;
         for (;;) {
             // Find the next occurrence of the signature text
-            const QString text = richTextComposer->document()->toPlainText();
             const int currentMatch = text.indexOf(sigText, currentSearchPosition);
             if (currentMatch == -1) {
                 break;
@@ -131,7 +133,7 @@ bool RichTextComposerSignatures::replaceSignature(const KIdentityManagementCore:
     if (oldSig == newSig) {
         return false;
     }
-    QString oldSigText = oldSig.toPlainText();
+    const QString oldSigText = oldSig.toPlainText();
     if (oldSigText.isEmpty()) {
         return false;
     }
@@ -163,7 +165,7 @@ bool RichTextComposerSignatures::replaceSignature(const KIdentityManagementCore:
         cursor.movePosition(QTextCursor::NextCharacter, QTextCursor::KeepAnchor, oldSigText.length() + additionalMove);
         // Skip quoted signatures
         if (d->richTextComposer->isLineQuoted(cursor.block().text())) {
-            currentSearchPosition += oldSig.toPlainText().length();
+            currentSearchPosition += oldSigText.length();
             continue;
         }
         // Remove the old and insert the new signature

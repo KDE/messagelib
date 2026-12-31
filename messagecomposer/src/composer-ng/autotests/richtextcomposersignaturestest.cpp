@@ -11,6 +11,7 @@
 #include <KActionCollection>
 #include <QStandardPaths>
 #include <QTest>
+#include <QTextDocument>
 
 QTEST_MAIN(RichTextComposerSignaturesTest)
 using namespace Qt::Literals::StringLiterals;
@@ -81,6 +82,42 @@ void RichTextComposerSignaturesTest::shouldReplaceSignatureWhenText()
         QVERIFY(!composerSignature->replaceSignature(signature1, signature2));
     }
     QCOMPARE(richtextComposerNg.toPlainText(), result);
+}
+
+void RichTextComposerSignaturesTest::shouldCleanWhitespace_data()
+{
+    QTest::addColumn<QString>("text");
+    QTest::addColumn<QString>("expected");
+
+    QTest::newRow("empty") << QString() << QString();
+    QTest::newRow("clean") << u"foo bar\nbla"_s << u"foo bar\nbla"_s;
+    QTest::newRow("several-replacements") << u"a  b\t\tc   d \ne"_s << u"a b c d\ne"_s;
+    QTest::newRow("non-breaking-space") << u"a\u00a0b"_s << u"a b"_s;
+    QTest::newRow("empty-lines") << u"a\n\n\n\nb\n\n\nc"_s << u"a\n\nb\n\nc"_s;
+    QTest::newRow("quoted") << u"a  b\n> c  d\ne  f"_s << u"a b\n> c  d\ne f"_s;
+    QTest::newRow("signature") << u"a  b\n-- \nFoo  Bar"_s << u"a b\n-- \nFoo  Bar"_s;
+    QTest::newRow("text-around-signature") << u"a  b\nFoo  Bar\nc  d"_s << u"a b\nFoo  Bar\nc d"_s;
+}
+
+void RichTextComposerSignaturesTest::shouldCleanWhitespace()
+{
+    QFETCH(QString, text);
+    QFETCH(QString, expected);
+
+    // GIVEN
+    MessageComposer::RichTextComposerNg richtextComposerNg;
+    richtextComposerNg.createActions(new KActionCollection(this));
+    richtextComposerNg.setPlainText(text);
+    KIdentityManagementCore::Signature signature;
+    signature.setText(u"Foo  Bar"_s);
+    signature.setEnabledSignature(true);
+
+    // WHEN
+    richtextComposerNg.composerSignature()->cleanWhitespace(signature);
+
+    // THEN
+    // toPlainText() would hide the non-breaking spaces
+    QCOMPARE(richtextComposerNg.document()->toRawText().replace(QChar::ParagraphSeparator, u'\n'), expected);
 }
 
 #include "moc_richtextcomposersignaturestest.cpp"
