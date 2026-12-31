@@ -194,23 +194,30 @@ void DKIMWidgetInfo::updateToolTip()
         }
     }
 
+    const auto appendLine = [&tooltip](const QString &str) {
+        if (!tooltip.isEmpty()) {
+            tooltip += u'\n';
+        }
+        tooltip += str;
+    };
+
     switch (mResult.warning) {
     case DKIMCheckSignatureJob::DKIMWarning::Any:
         break;
     case DKIMCheckSignatureJob::DKIMWarning::SignatureExpired:
-        tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Signature expired");
+        appendLine(i18n("Signature expired"));
         break;
     case DKIMCheckSignatureJob::DKIMWarning::SignatureCreatedInFuture:
-        tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Signature created in the future");
+        appendLine(i18n("Signature created in the future"));
         break;
     case DKIMCheckSignatureJob::DKIMWarning::SignatureTooSmall:
-        tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Signature too small");
+        appendLine(i18n("Signature too small"));
         break;
     case DKIMCheckSignatureJob::DKIMWarning::HashAlgorithmUnsafe:
-        tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Hash Algorithm unsafe (sha1)");
+        appendLine(i18n("Hash Algorithm unsafe (sha1)"));
         break;
     case DKIMCheckSignatureJob::DKIMWarning::PublicRsaKeyTooSmall:
-        tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + i18n("Public Key too small");
+        appendLine(i18n("Public Key too small"));
         break;
     }
 
@@ -306,13 +313,10 @@ void DKIMWidgetInfo::updateToolTip()
             }
         }
         if (!tooltipList.isEmpty()) {
-            tooltip += (tooltip.isEmpty() ? QChar() : u'\n') + tooltipList.join(u'\n');
+            appendLine(tooltipList.join(u'\n'));
         }
         if (mResult.listSignatureAuthenticationResult.isEmpty()) {
-            if (!tooltip.isEmpty()) {
-                tooltip += u'\n';
-            }
-            tooltip += i18n("Not Signed");
+            appendLine(i18n("Not Signed"));
         }
     }
     qCDebug(MESSAGEVIEWER_DKIMCHECKER_LOG) << "mResult.authentication " << mResult.listSignatureAuthenticationResult;
