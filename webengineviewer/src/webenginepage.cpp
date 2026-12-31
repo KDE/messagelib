@@ -83,8 +83,8 @@ bool WebEnginePage::eventFilter(QObject *obj, QEvent *event)
         auto cssVariablesScript = refreshCssVariablesScript();
         runJavaScript(cssVariablesScript, WebEngineViewer::WebEngineManageScript::scriptWordId());
 
-        d->refreshScript.setSourceCode(cssVariablesScript);
         scripts().remove(d->refreshScript);
+        d->refreshScript.setSourceCode(cssVariablesScript);
         scripts().insert(d->refreshScript);
     }
     return QObject::eventFilter(obj, event);
