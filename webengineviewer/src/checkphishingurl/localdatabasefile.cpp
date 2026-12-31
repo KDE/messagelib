@@ -170,7 +170,9 @@ bool LocalDataBaseFile::checkFileChanged()
     QFileInfo fileInfo(d->mFile);
     if (!fileInfo.exists() || fileInfo.lastModified() > d->mMtime) {
         // But the user could use rm -rf :-)
-        reload(); // will mark itself as invalid on failure
+        if (!reload()) { // will mark itself as invalid on failure
+            qCWarning(WEBENGINEVIEWER_LOG) << "Impossible to reload file";
+        }
         somethingChanged = true;
     }
     if (somethingChanged) {

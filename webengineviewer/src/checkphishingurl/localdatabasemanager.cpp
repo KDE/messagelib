@@ -73,11 +73,7 @@ void LocalDataBaseManager::checkUrl(const QUrl &url)
         qCWarning(WEBENGINEVIEWER_LOG) << "Database not ok";
         Q_EMIT checkUrlFinished(url, WebEngineViewer::CheckPhishingUrlUtil::Unknown);
     }
-    if (d->mFile.checkFileChanged()) {
-        if (!d->mFile.reload()) {
-            qCWarning(WEBENGINEVIEWER_LOG) << "Impossible to reload file";
-        }
-    }
+    std::ignore = d->mFile.checkFileChanged();
 }
 
 #include "moc_localdatabasemanager.cpp"
