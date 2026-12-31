@@ -75,31 +75,14 @@ bool Util::containsExternalReferences(const QString &str, const QString &extraHe
             httpsPos = str.indexOf("\"https:"_L1, httpsPos + 7, Qt::CaseInsensitive);
         }
     }
-    QRegularExpressionMatch rmatch;
 
-    const int startImgIndex = str.indexOf("<img "_L1);
-    QString newStringImg;
+    const auto startImgIndex = str.indexOf("<img "_L1);
     if (startImgIndex != -1) {
-        for (int i = startImgIndex, total = str.length(); i < total; ++i) {
-            const QChar charStr = str.at(i);
-            if (charStr == u'>') {
-                newStringImg += charStr;
-                break;
-            } else {
-                newStringImg += charStr;
-            }
-        }
-        if (!newStringImg.isEmpty()) {
-            static QRegularExpression image1RegularExpression = QRegularExpression(u"<img.*src=\"https?:/.*\".*>"_s, QRegularExpression::CaseInsensitiveOption);
-            const bool containsReg2 = newStringImg.contains(image1RegularExpression, &rmatch);
-            if (!containsReg2) {
-                static QRegularExpression image2RegularExpression = QRegularExpression(u"<img.*src=https?:/.*>"_s, QRegularExpression::CaseInsensitiveOption);
-                const bool containsReg = newStringImg.contains(image2RegularExpression, &rmatch);
-                return containsReg;
-            } else {
-                return true;
-            }
-        }
+        const auto endImgIndex = str.indexOf(u'>', startImgIndex);
+        const QStringView imgTag = QStringView(str).mid(startImgIndex, endImgIndex == -1 ? -1 : endImgIndex - startImgIndex + 1);
+        static const QRegularExpression image1RegularExpression(u"<img.*src=\"https?:/.*\".*>"_s, QRegularExpression::CaseInsensitiveOption);
+        static const QRegularExpression image2RegularExpression(u"<img.*src=https?:/.*>"_s, QRegularExpression::CaseInsensitiveOption);
+        return imgTag.contains(image1RegularExpression) || imgTag.contains(image2RegularExpression);
     }
     return false;
 }

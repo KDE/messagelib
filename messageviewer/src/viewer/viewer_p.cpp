@@ -2816,17 +2816,6 @@ bool ViewerPrivate::showEncryptionDetails() const
     return mShowEncryptionDetails;
 }
 
-[[nodiscard]] static int countNodes(const KMime::Content *node)
-{
-    int count = 1;
-
-    const auto children = node->contents();
-    for (const auto child : children) {
-        count += countNodes(child);
-    }
-    return count;
-}
-
 void ViewerPrivate::scrollToAttachment(const KMime::Content *node)
 {
     const QString indexStr = node->index().toString();
@@ -2834,13 +2823,7 @@ void ViewerPrivate::scrollToAttachment(const KMime::Content *node)
     mViewer->scrollToAnchor("attachmentDiv"_L1 + indexStr);
 
     // Remove any old color markings which might be there
-    const int totalChildCount = countNodes(node->topLevel());
-    for (int i = 0; i < totalChildCount + 1; ++i) {
-        // Not optimal I need to optimize it. But for the moment it removes yellow mark
-        mViewer->removeAttachmentMarking(u"attachmentDiv%1"_s.arg(i + 1));
-        mViewer->removeAttachmentMarking(u"attachmentDiv1.%1"_s.arg(i + 1));
-        mViewer->removeAttachmentMarking(u"attachmentDiv2.%1"_s.arg(i + 1));
-    }
+    mViewer->removeAllAttachmentMarkings();
 
     // Don't mark hidden nodes, that would just produce a strange yellow line
     if (mNodeHelper->isNodeDisplayedHidden(node)) {

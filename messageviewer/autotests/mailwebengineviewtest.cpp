@@ -9,6 +9,7 @@
 #include <QSignalSpy>
 #include <QStandardPaths>
 #include <QTest>
+#include <WebEngineViewer/WebEngineManageScript>
 
 class TestMailWebEngineView : public MessageViewer::MailWebEngineView
 {
@@ -60,6 +61,40 @@ private Q_SLOTS:
         view.forwardMouseReleaseEvent(&release);
         QCOMPARE(opened.count(), 0);
         QVERIFY(!release.isAccepted());
+    }
+
+    void shouldRemoveAllAttachmentMarkings()
+    {
+        // GIVEN
+        KActionCollection actions(this);
+        TestMailWebEngineView view(&actions);
+        QSignalSpy loaded(&view, &QWebEngineView::loadFinished);
+        view.setHtml(QStringLiteral("<div id=\"attachmentDiv1\">a</div><div id=\"attachmentDiv3.1.2\">b</div><div id=\"other\" style=\"color:red\">c</div>"));
+        QTRY_COMPARE(loaded.count(), 1);
+        view.markAttachment(QStringLiteral("attachmentDiv1"), QStringLiteral("border:2px solid red"));
+        view.markAttachment(QStringLiteral("attachmentDiv3.1.2"), QStringLiteral("border:2px solid red"));
+        QCOMPARE(styledElements(view), QStringLiteral("attachmentDiv1,attachmentDiv3.1.2,other"));
+
+        // WHEN
+        view.removeAllAttachmentMarkings();
+
+        // THEN
+        QCOMPARE(styledElements(view), QStringLiteral("other"));
+    }
+
+private:
+    static QString styledElements(const TestMailWebEngineView &view)
+    {
+        QVariant ids;
+        view.page()->runJavaScript(QStringLiteral("Array.from(document.querySelectorAll('div[style]'), element => element.id).join()"),
+                                   WebEngineViewer::WebEngineManageScript::scriptWordId(),
+                                   [&ids](const QVariant &result) {
+                                       ids = result;
+                                   });
+        [[maybe_unused]] const bool done = QTest::qWaitFor([&ids]() {
+            return ids.isValid();
+        });
+        return ids.toString();
     }
 };
 

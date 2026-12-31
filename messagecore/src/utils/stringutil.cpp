@@ -772,18 +772,20 @@ QString stripOffPrefixes(const QString &subject)
 
     const QStringList forwardPrefixes = MessageCoreSettings::self()->forwardPrefixes();
 
-    const QStringList prefixRegExps = replyPrefixes + forwardPrefixes;
-
-    // construct a big regexp that
-    // 1. is anchored to the beginning of str (sans whitespace)
-    // 2. matches at least one of the part regexps in prefixRegExps
-    const QString bigRegExp = u"^(?:\\s+|(?:%1))+\\s*"_s.arg(prefixRegExps.join(u")|(?:"_s));
-
+    static QStringList cachedReplyPrefixes;
+    static QStringList cachedForwardPrefixes;
     static QRegularExpression regex;
 
-    if (regex.pattern() != bigRegExp) {
+    if (regex.pattern().isEmpty() || cachedReplyPrefixes != replyPrefixes || cachedForwardPrefixes != forwardPrefixes) {
         // the prefixes have changed, so update the regexp
-        regex.setPattern(bigRegExp);
+        cachedReplyPrefixes = replyPrefixes;
+        cachedForwardPrefixes = forwardPrefixes;
+        const QStringList prefixRegExps = replyPrefixes + forwardPrefixes;
+
+        // construct a big regexp that
+        // 1. is anchored to the beginning of str (sans whitespace)
+        // 2. matches at least one of the part regexps in prefixRegExps
+        regex.setPattern(u"^(?:\\s+|(?:%1))+\\s*"_s.arg(prefixRegExps.join(u")|(?:"_s)));
         regex.setPatternOptions(QRegularExpression::CaseInsensitiveOption);
     }
 
@@ -793,7 +795,7 @@ QString stripOffPrefixes(const QString &subject)
             return subject.mid(match.capturedEnd(0));
         }
     } else {
-        qCWarning(MESSAGECORE_LOG) << "bigRegExp = \"" << bigRegExp << "\"\n"
+        qCWarning(MESSAGECORE_LOG) << "bigRegExp = \"" << regex.pattern() << "\"\n"
                                    << "prefix regexp is invalid!";
     }
 

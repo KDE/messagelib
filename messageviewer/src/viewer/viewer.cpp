@@ -97,8 +97,8 @@ void Viewer::initialize()
 
 bool Viewer::eventFilter(QObject *obj, QEvent *event)
 {
-    Q_UNUSED(obj);
-    if (event->type() == QEvent::ApplicationPaletteChange) {
+    // The event is also delivered to every window
+    if (obj == qGuiApp && event->type() == QEvent::ApplicationPaletteChange) {
         slotGeneralPaletteChanged();
     }
     return false;

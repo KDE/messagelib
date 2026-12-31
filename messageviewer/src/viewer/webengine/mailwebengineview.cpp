@@ -31,6 +31,7 @@
 #include <WebEngineViewer/WebHitTestResult>
 
 using namespace MessageViewer;
+using namespace Qt::Literals::StringLiterals;
 
 class MessageViewer::MailWebEngineViewPrivate
 {
@@ -284,6 +285,11 @@ void MailWebEngineView::setElementByIdVisible(const QString &id, bool visible)
 void MailWebEngineView::removeAttachmentMarking(const QString &id)
 {
     runJavaScriptInWordId(WebEngineViewer::WebEngineScript::removeStyleToElement(id));
+}
+
+void MailWebEngineView::removeAllAttachmentMarkings()
+{
+    runJavaScriptInWordId(u"document.querySelectorAll('[id^=\"attachmentDiv\"]').forEach(element => element.removeAttribute('style'));"_s);
 }
 
 void MailWebEngineView::markAttachment(const QString &id, const QString &style)

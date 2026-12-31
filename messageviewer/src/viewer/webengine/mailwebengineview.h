@@ -69,6 +69,10 @@ public:
      */
     void removeAttachmentMarking(const QString &id);
     /*!
+     * Removes the marking of all attachments.
+     */
+    void removeAllAttachmentMarkings();
+    /*!
      */
     void markAttachment(const QString &id, const QString &style);
     /*!

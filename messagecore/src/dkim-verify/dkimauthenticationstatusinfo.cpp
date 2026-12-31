@@ -21,6 +21,44 @@ static QString capturedValue(const QRegularExpressionMatch &match)
     return match.hasCaptured(1) ? match.captured(1) : match.captured(2);
 }
 
+static QString methodspecPattern()
+{
+    const QString methodVersionp = DKIMAuthenticationStatusInfoUtil::cfws_op() + u'/' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "([0-9]+)"_L1;
+    const QString method_p = u'(' + DKIMAuthenticationStatusInfoUtil::keyword_p() + ")(?:"_L1 + methodVersionp + ")?"_L1;
+    QString Keyword_result_p = u"none|pass|fail|softfail|policy|neutral|temperror|permerror"_s;
+    // older SPF specs (e.g. RFC 4408) use mixed case
+    Keyword_result_p += "|None|Pass|Fail|SoftFail|Neutral|TempError|PermError"_L1;
+    const QString result_p = u'=' + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + Keyword_result_p + u')';
+    return u';' + DKIMAuthenticationStatusInfoUtil::cfws_op() + method_p + DKIMAuthenticationStatusInfoUtil::cfws_op() + result_p;
+}
+
+static QString propspecPattern(bool relaxingParsing)
+{
+    QString pvalue_p = DKIMAuthenticationStatusInfoUtil::value_p() + "|(?:(?:"_L1 + DKIMAuthenticationStatusInfoUtil::localPart_p() + "?@)?"_L1
+        + DKIMAuthenticationStatusInfoUtil::domainName_p() + u')';
+    if (relaxingParsing) {
+        // Allow "/" in the header.b (or other) property, even if it is not in a quoted-string
+        pvalue_p += u"|[^ \\x00-\\x1F\\x7F()<>@,;:\\\\\"[\\]?=]+"_s;
+    }
+
+    const QString property_p = "mailfrom|rcptto"_L1 + u'|' + DKIMAuthenticationStatusInfoUtil::keyword_p();
+    const QString propspec_p = u'(' + DKIMAuthenticationStatusInfoUtil::keyword_p() + u')' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "\\."_L1
+        + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + property_p + u')' + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'='
+        + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + pvalue_p /*+ u')'*/;
+    // qDebug() << "propspec_p " << propspec_p;
+    return DKIMAuthenticationStatusInfoUtil::regexMatchO(propspec_p);
+}
+
+static const QRegularExpression &propspecRegularExpression(bool relaxingParsing)
+{
+    if (relaxingParsing) {
+        static const QRegularExpression relaxedReg(propspecPattern(true));
+        return relaxedReg;
+    }
+    static const QRegularExpression strictReg(propspecPattern(false));
+    return strictReg;
+}
+
 bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key, bool relaxingParsing)
 {
     QString valueKey = key;
@@ -35,10 +73,9 @@ bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key,
 
     // 1) extract AuthservId and AuthVersion
     QRegularExpressionMatch match;
-    const QString regStr = DKIMAuthenticationStatusInfoUtil::value_cp() + "(?:"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_p() + "([0-9]+)"_L1
-        + DKIMAuthenticationStatusInfoUtil::cfws_op() + ")?"_L1;
-    // qDebug() << " regStr" << regStr;
-    static const QRegularExpression regular1(regStr);
+    static const QRegularExpression regular1(DKIMAuthenticationStatusInfoUtil::value_cp() + "(?:"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_p()
+                                             + "([0-9]+)"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_op() + ")?"_L1);
+    // qDebug() << " regStr" << regular1.pattern();
     int index = valueKey.indexOf(regular1, 0, &match);
     if (index != -1) {
         mAuthservId = capturedValue(match);
@@ -55,9 +92,8 @@ bool DKIMAuthenticationStatusInfo::parseAuthenticationStatus(const QString &key,
         return false;
     }
     // check if message authentication was performed
-    const QString authResultStr = DKIMAuthenticationStatusInfoUtil::regexMatchO(u';' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "none"_L1);
-    // qDebug() << "authResultStr "<<authResultStr;
-    static const QRegularExpression regular2(authResultStr);
+    static const QRegularExpression regular2(DKIMAuthenticationStatusInfoUtil::regexMatchO(u';' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "none"_L1));
+    // qDebug() << "authResultStr "<< regular2.pattern();
     index = valueKey.indexOf(regular2, 0, &match);
     if (index != -1) {
         // no result
@@ -132,17 +168,9 @@ DKIMAuthenticationStatusInfo::AuthStatusInfo DKIMAuthenticationStatusInfo::parse
     // qDebug() << " valueKey *****************" << valueKey;
     DKIMAuthenticationStatusInfo::AuthStatusInfo authStatusInfo;
     // 2) extract methodspec
-    const QString methodVersionp = DKIMAuthenticationStatusInfoUtil::cfws_op() + u'/' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "([0-9]+)"_L1;
-    const QString method_p = u'(' + DKIMAuthenticationStatusInfoUtil::keyword_p() + ")(?:"_L1 + methodVersionp + ")?"_L1;
-    QString Keyword_result_p = u"none|pass|fail|softfail|policy|neutral|temperror|permerror"_s;
-    // older SPF specs (e.g. RFC 4408) use mixed case
-    Keyword_result_p += "|None|Pass|Fail|SoftFail|Neutral|TempError|PermError"_L1;
-    const QString result_p = u'=' + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + Keyword_result_p + u')';
-    const QString methodspec_p = u';' + DKIMAuthenticationStatusInfoUtil::cfws_op() + method_p + DKIMAuthenticationStatusInfoUtil::cfws_op() + result_p;
-
-    // qDebug() << "methodspec_p " << methodspec_p;
     QRegularExpressionMatch match;
-    static const QRegularExpression reg2(methodspec_p);
+    static const QRegularExpression reg2(methodspecPattern());
+    // qDebug() << "methodspec_p " << reg2.pattern();
     int index = valueKey.indexOf(reg2, 0, &match);
     if (index == -1) {
         valueKey = QString(); // remove it !
@@ -163,10 +191,9 @@ DKIMAuthenticationStatusInfo::AuthStatusInfo DKIMAuthenticationStatusInfo::parse
     valueKey = valueKey.right(valueKey.length() - (index + match.capturedLength(0))); // Improve it!
 
     // 3) extract reasonspec (optional)
-    const QString reasonspec_p =
-        DKIMAuthenticationStatusInfoUtil::regexMatchO("reason"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'='
-                                                      + DKIMAuthenticationStatusInfoUtil::cfws_op() + DKIMAuthenticationStatusInfoUtil::value_cp());
-    static const QRegularExpression reg31(reasonspec_p);
+    static const QRegularExpression reg31(DKIMAuthenticationStatusInfoUtil::regexMatchO("reason"_L1 + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'='
+                                                                                        + DKIMAuthenticationStatusInfoUtil::cfws_op()
+                                                                                        + DKIMAuthenticationStatusInfoUtil::value_cp()));
     index = valueKey.indexOf(reg31, 0, &match);
     if (index != -1) {
         // qDebug() << " reason " << match.capturedTexts();
@@ -174,22 +201,7 @@ DKIMAuthenticationStatusInfo::AuthStatusInfo DKIMAuthenticationStatusInfo::parse
         valueKey = valueKey.right(valueKey.length() - (index + match.capturedLength(0))); // Improve it!
     }
     // 4) extract propspec (optional)
-    QString pvalue_p = DKIMAuthenticationStatusInfoUtil::value_p() + "|(?:(?:"_L1 + DKIMAuthenticationStatusInfoUtil::localPart_p() + "?@)?"_L1
-        + DKIMAuthenticationStatusInfoUtil::domainName_p() + u')';
-    if (relaxingParsing) {
-        // Allow "/" in the header.b (or other) property, even if it is not in a quoted-string
-        pvalue_p += u"|[^ \\x00-\\x1F\\x7F()<>@,;:\\\\\"[\\]?=]+"_s;
-    }
-
-    const QString property_p = "mailfrom|rcptto"_L1 + u'|' + DKIMAuthenticationStatusInfoUtil::keyword_p();
-    const QString propspec_p = u'(' + DKIMAuthenticationStatusInfoUtil::keyword_p() + u')' + DKIMAuthenticationStatusInfoUtil::cfws_op() + "\\."_L1
-        + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + property_p + u')' + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'='
-        + DKIMAuthenticationStatusInfoUtil::cfws_op() + u'(' + pvalue_p /*+ u')'*/;
-
-    // qDebug() << "propspec_p " << propspec_p;
-
-    const QString regexp = DKIMAuthenticationStatusInfoUtil::regexMatchO(propspec_p);
-    const QRegularExpression reg(regexp);
+    const QRegularExpression &reg = propspecRegularExpression(relaxingParsing);
     if (!reg.isValid()) {
         qCWarning(MESSAGECORE_DKIMCHECKER_LOG) << " reg error : " << reg.errorString();
     } else {
