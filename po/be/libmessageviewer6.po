@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-31 03:12+0000\n"
 "PO-Revision-Date: 2008-01-31 22:13+0200\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>\n"
 "Language-Team: Belarusian <i18n@mova.org>\n"
@@ -1952,7 +1952,7 @@ msgstr "Адкрыць у адраснай кнізе"
 msgid "&Copy Email Address"
 msgstr "Адрас электроннай пошты"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2688
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2694
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Адрас скапіраваны ў буфер абмену."
@@ -2381,18 +2381,18 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Паведамленне ў выглядзе звычайнага тэксту"
 
-#: viewer/viewer_p.cpp:2694
+#: viewer/viewer_p.cpp:2700
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL скапіраваны ў буфер абмену."
 
-#: viewer/viewer_p.cpp:2856
+#: viewer/viewer_p.cpp:2862
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Паведамленне падпісана %1."
 
-#: viewer/viewer_p.cpp:2861
+#: viewer/viewer_p.cpp:2867
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."

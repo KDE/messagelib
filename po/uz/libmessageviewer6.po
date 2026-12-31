@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-31 03:12+0000\n"
 "PO-Revision-Date: 2006-12-17 13:32+0000\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -1820,7 +1820,7 @@ msgstr "Manzillar daftarida &oçiş"
 msgid "&Copy Email Address"
 msgstr "E-poçta manzilini &nusxalaş"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2688
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2694
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Elektron poçta manzilidan xotiraga nusxa olindi."
@@ -2224,17 +2224,17 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Oddiy matn sifatidagi xabar"
 
-#: viewer/viewer_p.cpp:2694
+#: viewer/viewer_p.cpp:2700
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL'dan xotiraga nusxa olindi."
 
-#: viewer/viewer_p.cpp:2856
+#: viewer/viewer_p.cpp:2862
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr "Xabarni yuklab bölmadi: %1."
 
-#: viewer/viewer_p.cpp:2861
+#: viewer/viewer_p.cpp:2867
 #, kde-format
 msgid "Message not found."
 msgstr "Xabar topilmadi."

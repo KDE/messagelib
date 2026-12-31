@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"POT-Creation-Date: 2026-12-31 03:12+0000\n"
 "PO-Revision-Date: 2002-11-04 10:19SAST\n"
 "Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -1853,7 +1853,7 @@ msgstr "Vula kwi Ncwadi Yedilesi"
 msgid "&Copy Email Address"
 msgstr "Idilesi ye Email"
 
-#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2688
+#: viewer/urlhandlermanager.cpp:585 viewer/viewer_p.cpp:2694
 #, kde-format
 msgid "Address copied to clipboard."
 msgstr "Yazisa okukhutshelweyo kwibhodi eqhotyoshwayo."
@@ -2273,18 +2273,18 @@ msgctxt "@title:window"
 msgid "Message as Plain Text"
 msgstr "Umyalezo njengo Mbhalo Ocacileyo"
 
-#: viewer/viewer_p.cpp:2694
+#: viewer/viewer_p.cpp:2700
 #, kde-format
 msgid "URL copied to clipboard."
 msgstr "URL ikhutshelwa kwibhodi eqhotyoshwayo."
 
-#: viewer/viewer_p.cpp:2856
+#: viewer/viewer_p.cpp:2862
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message loading failed: %1."
 msgstr "Umyalezo watyikitywa ngu %1."
 
-#: viewer/viewer_p.cpp:2861
+#: viewer/viewer_p.cpp:2867
 #, fuzzy, kde-format
 #| msgid "Message was signed by %1."
 msgid "Message not found."
