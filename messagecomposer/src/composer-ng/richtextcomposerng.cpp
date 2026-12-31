@@ -308,7 +308,7 @@ QString RichTextComposerNgPrivate::toCleanHtml() const
     // Qt inserts various style properties based on the current mode of the editor (underline,
     // bold, etc), but only empty paragraphs *also* have qt-paragraph-type set to 'empty'.
     // Minimal/non-greedy matching
-    static const QString EMPTYLINEREGEX = u"<p style=\"-qt-paragraph-type:empty;(?:.*?)</p>"_s;
+    static const QRegularExpression EMPTYLINEREGEX(u"<p style=\"-qt-paragraph-type:empty;(?:.*?)</p>"_s);
 
     static const QString OLLISTPATTERNQT = u"<ol style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px;"_s;
 
@@ -324,7 +324,7 @@ QString RichTextComposerNgPrivate::toCleanHtml() const
     // if you have three or more empty lines. It's best to replace empty <p> elements with <p>&nbsp;</p>.
 
     // Replace all the matching text with the new line text
-    result.replace(QRegularExpression(EMPTYLINEREGEX), EMPTYLINEHTML);
+    result.replace(EMPTYLINEREGEX, EMPTYLINEHTML);
 
     // fix 2a - ordered lists - MS Outlook treats margin-left:0px; as
     // a non-existing number; e.g: "1. First item" turns into "First Item"
