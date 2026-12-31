@@ -1383,7 +1383,8 @@ void ComposerViewBase::writeAutoSaveToDisk(const std::shared_ptr<KMime::Message>
     if (file.open(QIODevice::WriteOnly)) {
         file.setPermissions(QFile::ReadUser | QFile::WriteUser);
 
-        if (file.write(message->encodedContent()) != static_cast<qint64>(message->encodedContent().size())) {
+        const QByteArray encodedContent = message->encodedContent();
+        if (file.write(encodedContent) != encodedContent.size()) {
             errorMessage = i18n("Could not write all data to file.");
         } else {
             if (!file.commit()) {
