@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2020-07-31 19:58+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -642,7 +642,7 @@ msgstr "%1: Gyldig (signeret af %2)"
 msgid "%1: Valid"
 msgstr "%1: Gyldig"
 
-#: dkim-verify/dkimwidgetinfo.cpp:312
+#: dkim-verify/dkimwidgetinfo.cpp:315
 #, kde-format
 msgid "Not Signed"
 msgstr "Ikke signeret"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: messagelib\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2024-12-20 22:01+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -621,7 +621,7 @@ msgstr "%1: मान्यम् (%2 द्वारा हस्ताक्�
 msgid "%1: Valid"
 msgstr "%1: मान्यम्"
 
-#: dkim-verify/dkimwidgetinfo.cpp:312
+#: dkim-verify/dkimwidgetinfo.cpp:315
 #, kde-format
 msgid "Not Signed"
 msgstr "न हस्ताक्षरितम्"

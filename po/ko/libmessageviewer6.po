@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-09-29 00:32+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -614,7 +614,7 @@ msgstr "%1: 유효함(%2이(가) 서명함)"
 msgid "%1: Valid"
 msgstr "%1: 유효함"
 
-#: dkim-verify/dkimwidgetinfo.cpp:312
+#: dkim-verify/dkimwidgetinfo.cpp:315
 #, kde-format
 msgid "Not Signed"
 msgstr "서명되지 않음"

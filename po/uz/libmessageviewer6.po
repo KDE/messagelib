@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessageviewer6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-30 01:13+0000\n"
+"POT-Creation-Date: 2026-12-31 01:01+0000\n"
 "PO-Revision-Date: 2026-11-20 15:46+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -623,7 +623,7 @@ msgstr "%1: Haqiqiy (%2 tomonidan imzolangan)"
 msgid "%1: Valid"
 msgstr "%1: Haqiqiy"
 
-#: dkim-verify/dkimwidgetinfo.cpp:312
+#: dkim-verify/dkimwidgetinfo.cpp:315
 #, kde-format
 msgid "Not Signed"
 msgstr "Imzolanmagan"

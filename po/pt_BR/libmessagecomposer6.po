@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libmessagecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:13+0000\n"
-"PO-Revision-Date: 2026-10-24 07:54-0300\n"
+"PO-Revision-Date: 2026-12-30 03:30-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: attachment/attachmentcontrollerbase.cpp:162
 #, kde-format
@@ -1525,12 +1525,12 @@ msgstr "Nenhum dados chave para os destinatários foram encontrados."
 #: job/encryptjob.cpp:162
 #, kde-format
 msgid "No encryption keys available."
-msgstr ""
+msgstr "Não há chaves de criptografia disponíveis."
 
 #: job/encryptjob.cpp:234 job/signencryptjob.cpp:212
 #, kde-format
 msgid "Unsupported cryptographic message format."
-msgstr ""
+msgstr "Formato de mensagem criptografada não suportado."
 
 #: job/maintextjob.cpp:56
 #, kde-format
