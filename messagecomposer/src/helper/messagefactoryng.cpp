@@ -630,14 +630,14 @@ std::shared_ptr<KMime::Message> MessageFactoryNG::createMDN(KMime::MDN::ActionMo
     QString special; // fill in case of error, warning or failure
 
     // extract where to send from:
-    QString finalRecipient = mIdentityManager->identityForUoidOrDefault(identityUoid(mOrigMsg)).fullEmailAddr();
+    const uint originalIdentity = identityUoid(mOrigMsg);
+    QString finalRecipient = mIdentityManager->identityForUoidOrDefault(originalIdentity).fullEmailAddr();
 
     //
     // Generate message:
     //
 
     std::shared_ptr<KMime::Message> receipt(new KMime::Message());
-    const uint originalIdentity = identityUoid(mOrigMsg);
     MessageHelper::initFromMessage(receipt, mOrigMsg, mIdentityManager, originalIdentity);
     auto contentType = receipt->contentType(KMime::CreatePolicy::Create); // create it
     contentType->from7BitString("multipart/report");

@@ -131,11 +131,12 @@ void ProtectedHeadersJob::process()
         // headers are in the signature block, this breaks the signature.
         // The simplest workaround is not to sign those headers until this
         // get fixed in KMime.
-        if (header->as7BitString().length() > 70) {
+        const QByteArray headerValue = header->as7BitString();
+        if (headerValue.length() > 70) {
             continue;
         }
         auto copyHeader = KMime::Headers::createHeader(headerType);
-        copyHeader->from7BitString(header->as7BitString());
+        copyHeader->from7BitString(headerValue);
         d->content->appendHeader(std::move(copyHeader));
     }
 
