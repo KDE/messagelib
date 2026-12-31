@@ -29,9 +29,10 @@ bool BlockTrackingUrlInterceptor::interceptRequest(const QUrl &urlRequestUrl)
     if (!mEnabledMailTrackingInterceptor) {
         return false;
     }
-    if (urlRequestUrl.scheme() != "data"_L1) {
-        qCDebug(WEBENGINEVIEWER_BLOCK_TRACKING_URL_LOG) << " Tracking url " << urlRequestUrl;
+    if (urlRequestUrl.scheme() == "data"_L1) {
+        return false;
     }
+    qCDebug(WEBENGINEVIEWER_BLOCK_TRACKING_URL_LOG) << " Tracking url " << urlRequestUrl;
     const QString url = urlRequestUrl.url();
     for (const auto &blackListinfo : std::as_const(mBackList)) {
         if (blackListinfo.mPattern.match(url).hasMatch()) {
