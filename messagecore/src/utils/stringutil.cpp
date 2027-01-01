@@ -360,26 +360,46 @@ void removePrivateHeaderFields(const std::shared_ptr<KMime::Message> &message, b
     }
 }
 
+static bool isPrivateHeader(QByteArrayView name)
+{
+    return name.compare("Bcc", Qt::CaseInsensitive) == 0 || name.compare("Status", Qt::CaseInsensitive) == 0
+        || name.compare("X-Status", Qt::CaseInsensitive) == 0 || name.first(qMin(name.size(), 8)).compare("X-KMail-", Qt::CaseInsensitive) == 0;
+}
+
+// Works on the raw header: parsing and reassembling the message would break the signatures it contains.
+static QByteArray removePrivateHeaders(const QByteArray &head)
+{
+    QByteArray result;
+    result.reserve(head.size());
+    bool skip = false;
+    for (qsizetype start = 0; start < head.size();) {
+        const qsizetype newLine = head.indexOf('\n', start);
+        const qsizetype end = newLine == -1 ? head.size() : newLine + 1;
+        const QByteArrayView line = QByteArrayView(head).sliced(start, end - start);
+        // A folded line belongs to the header above it
+        if (!line.startsWith(' ') && !line.startsWith('\t')) {
+            const qsizetype colon = line.indexOf(':');
+            skip = colon > 0 && isPrivateHeader(line.first(colon).trimmed());
+        }
+        if (!skip) {
+            result += line;
+        }
+        start = end;
+    }
+    return result;
+}
+
 QByteArray asSendableString(const std::shared_ptr<KMime::Message> &originalMessage)
 {
-    std::shared_ptr<KMime::Message> message(new KMime::Message);
-    message->setContent(originalMessage->encodedContent());
-
-    removePrivateHeaderFields(message);
-    message->removeHeader<KMime::Headers::Bcc>();
-
-    return message->encodedContent();
+    KMime::Message message;
+    message.setContent(originalMessage->encodedContent());
+    message.setHead(removePrivateHeaders(message.head()));
+    return message.encodedContent();
 }
 
 QByteArray headerAsSendableString(const std::shared_ptr<KMime::Message> &originalMessage)
 {
-    std::shared_ptr<KMime::Message> message(new KMime::Message);
-    message->setContent(originalMessage->encodedContent());
-
-    removePrivateHeaderFields(message);
-    message->removeHeader<KMime::Headers::Bcc>();
-
-    return message->head();
+    return removePrivateHeaders(originalMessage->head());
 }
 
 QString emailAddrAsAnchor(const QList<KMime::Types::Mailbox> &mailboxList,

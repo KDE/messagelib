@@ -6,6 +6,7 @@
 
 #include "../src/utils/stringutil.h"
 
+#include <KMime/Message>
 #include <KMime/Types>
 
 #include <QTest>
@@ -743,6 +744,43 @@ void StringUtilTest::test_splitAddressField()
         QCOMPARE(list.count(), 1);
         QCOMPARE(list.at(0).mailboxList.at(0).address(), QByteArrayLiteral("foo@kde.org"));
     }
+}
+
+void StringUtilTest::test_sendableStringStripsPrivateHeaders()
+{
+    // GIVEN a message with private headers (folded, duplicated, in any case) and a signed body
+    const QByteArray publicHead(
+        "From: me@kde.org\n"
+        "To: you@kde.org,\n"
+        " other@kde.org\n"
+        "Subject:  Status: Bcc: test\n"
+        "Content-Type: multipart/signed; boundary=\"b\"\n");
+    const QByteArray privateHead(
+        "Bcc: secret1@kde.org,\n"
+        "\tsecret2@kde.org\n"
+        "bcc: secret3@kde.org\n"
+        "Status: RO\n"
+        "X-Status: A\n"
+        "X-KMail-Identity: 42\n"
+        "x-kmail-transport: 7\n"
+        "X-KMail-EncBccRecipients: secret4@kde.org\n");
+    const QByteArray body(
+        "preamble\n"
+        "--b\n"
+        "content-type:   text/plain\n"
+        "\n"
+        "Bcc: this is body text\n"
+        "--b--\n");
+    std::shared_ptr<KMime::Message> message(new KMime::Message);
+    message->setContent(privateHead + publicHead + privateHead + '\n' + body);
+
+    // WHEN
+    const QByteArray full = StringUtil::asSendableString(message);
+    const QByteArray head = StringUtil::headerAsSendableString(message);
+
+    // THEN only the private headers are gone
+    QCOMPARE(head, publicHead);
+    QCOMPARE(full, publicHead + '\n' + body);
 }
 
 #include "moc_stringutiltest.cpp"
