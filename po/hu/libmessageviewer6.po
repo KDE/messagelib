@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:01+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2025-07-08 22:12+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -567,7 +567,7 @@ msgstr "Az aláíró tartomány csak DKIM-et ellenőriz."
 msgid "Impossible to download key."
 msgstr "Lehetetlen letölteni a kulcsot."
 
-#: dkim-verify/dkimwidgetinfo.cpp:186 dkim-verify/dkimwidgetinfo.cpp:210
+#: dkim-verify/dkimwidgetinfo.cpp:186 dkim-verify/dkimwidgetinfo.cpp:217
 #, kde-format
 msgid "Hash Algorithm unsafe (sha1)"
 msgstr "A hash algoritmus nem biztonságos (sha1)"
@@ -582,48 +582,48 @@ msgstr "Az AUID nem az SDID egy résztartománya"
 msgid "Problem during converting public key"
 msgstr "Hiba a nyilvános kulcs átalakításakor"
 
-#: dkim-verify/dkimwidgetinfo.cpp:201
+#: dkim-verify/dkimwidgetinfo.cpp:208
 #, kde-format
 msgid "Signature expired"
 msgstr "Lejárt aláírás"
 
-#: dkim-verify/dkimwidgetinfo.cpp:204
+#: dkim-verify/dkimwidgetinfo.cpp:211
 #, kde-format
 msgid "Signature created in the future"
 msgstr "Jövőben létrehozott aláírás"
 
-#: dkim-verify/dkimwidgetinfo.cpp:207
+#: dkim-verify/dkimwidgetinfo.cpp:214
 #, kde-format
 msgid "Signature too small"
 msgstr "Túl kicsi aláírás"
 
-#: dkim-verify/dkimwidgetinfo.cpp:213
+#: dkim-verify/dkimwidgetinfo.cpp:220
 #, kde-format
 msgid "Public Key too small"
 msgstr "Túl kicsi nyilvános kulcs"
 
-#: dkim-verify/dkimwidgetinfo.cpp:236 dkim-verify/dkimwidgetinfo.cpp:284
+#: dkim-verify/dkimwidgetinfo.cpp:243 dkim-verify/dkimwidgetinfo.cpp:291
 #, kde-format
 msgctxt "method name: info about it from parsing"
 msgid "%1: %2"
 msgstr "%1: %2"
 
-#: dkim-verify/dkimwidgetinfo.cpp:261
+#: dkim-verify/dkimwidgetinfo.cpp:268
 #, kde-format
 msgid "%1: None"
 msgstr "%1: Nincs"
 
-#: dkim-verify/dkimwidgetinfo.cpp:276
+#: dkim-verify/dkimwidgetinfo.cpp:283
 #, kde-format
 msgid "%1: Valid (Signed by %2)"
 msgstr "%1: Érvényes (aláíró: %2)"
 
-#: dkim-verify/dkimwidgetinfo.cpp:298
+#: dkim-verify/dkimwidgetinfo.cpp:305
 #, kde-format
 msgid "%1: Valid"
 msgstr "%1: Érvényes"
 
-#: dkim-verify/dkimwidgetinfo.cpp:315
+#: dkim-verify/dkimwidgetinfo.cpp:319
 #, kde-format
 msgid "Not Signed"
 msgstr "Nincs aláírva"
@@ -1519,42 +1519,42 @@ msgstr "Automatikus összecsukási s&zint:"
 msgid "&Minimum font size:"
 msgstr "&Minimális betűméret:"
 
-#: utils/messageviewerutil.cpp:120
+#: utils/messageviewerutil.cpp:103
 #, kde-format
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr "Már létezik \"%1\" nevű fájl. Felül szeretné írni?"
 
-#: utils/messageviewerutil.cpp:123
+#: utils/messageviewerutil.cpp:106
 #, kde-format
 msgctxt "@title:window"
 msgid "Overwrite File?"
 msgstr "Felülírás?"
 
-#: utils/messageviewerutil.cpp:156
+#: utils/messageviewerutil.cpp:139
 #, kde-format
 msgid "Save Attachments To"
 msgstr "A mellékletek mentése"
 
-#: utils/messageviewerutil.cpp:173
+#: utils/messageviewerutil.cpp:156
 #, kde-format
 msgctxt "filename for an unnamed attachment"
 msgid "attachment.1"
 msgstr "melléklet.1"
 
-#: utils/messageviewerutil.cpp:179
+#: utils/messageviewerutil.cpp:162
 #, kde-format
 msgctxt "@title:window"
 msgid "Save Attachment"
 msgstr "Melléklet mentése"
 
-#: utils/messageviewerutil.cpp:203
+#: utils/messageviewerutil.cpp:186
 #, kde-format
 msgctxt "filename for the %1-th unnamed attachment"
 msgid "attachment.%1"
 msgstr "melléklet.%1"
 
-#: utils/messageviewerutil.cpp:302
+#: utils/messageviewerutil.cpp:285
 #, kde-format
 msgid ""
 "The part %1 of the message is encrypted. Do you want to keep the encryption "
@@ -1562,24 +1562,24 @@ msgid ""
 msgstr ""
 "Az üzenet %1 része titkosított. Meg szeretné tartani a titkosítást mentéskor?"
 
-#: utils/messageviewerutil.cpp:304 utils/messageviewerutil.cpp:317
+#: utils/messageviewerutil.cpp:287 utils/messageviewerutil.cpp:300
 #, kde-format
 msgid "KMail Question"
 msgstr "Kérdés - KMail"
 
-#: utils/messageviewerutil.cpp:304
+#: utils/messageviewerutil.cpp:287
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Encryption"
 msgstr "Titkosítás megőrzése"
 
-#: utils/messageviewerutil.cpp:305 utils/messageviewerutil.cpp:318
+#: utils/messageviewerutil.cpp:288 utils/messageviewerutil.cpp:301
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Keep"
 msgstr "Nem kell megőrizni"
 
-#: utils/messageviewerutil.cpp:315
+#: utils/messageviewerutil.cpp:298
 #, kde-format
 msgid ""
 "The part %1 of the message is signed. Do you want to keep the signature when "
@@ -1588,14 +1588,14 @@ msgstr ""
 "Az üzenet %1 része elektronikusan alá van írva. Meg szeretné tartani az "
 "aláírást mentéskor?"
 
-#: utils/messageviewerutil.cpp:317
+#: utils/messageviewerutil.cpp:300
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep Signature"
 msgstr "Aláírás megőrzése"
 
-#: utils/messageviewerutil.cpp:390 utils/messageviewerutil.cpp:413
-#: utils/messageviewerutil.cpp:431 utils/messageviewerutil.cpp:555
+#: utils/messageviewerutil.cpp:373 utils/messageviewerutil.cpp:396
+#: utils/messageviewerutil.cpp:414 utils/messageviewerutil.cpp:538
 #, kde-kuit-format
 msgctxt "1 = file name, 2 = error string"
 msgid ""
@@ -1605,91 +1605,91 @@ msgstr ""
 "<qt>Nem sikerült írni a következő fájlba<br /><filename>%1</filename><br /"
 "><br />%2<br /></qt>"
 
-#: utils/messageviewerutil.cpp:393 utils/messageviewerutil.cpp:402
+#: utils/messageviewerutil.cpp:376 utils/messageviewerutil.cpp:385
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving attachment"
 msgstr "Hiba a melléklet mentésekor"
 
-#: utils/messageviewerutil.cpp:401 utils/messageviewerutil.cpp:511
+#: utils/messageviewerutil.cpp:384 utils/messageviewerutil.cpp:494
 #, kde-format, kde-kuit-format
 msgctxt "1 = error string"
 msgid "Could not create temporary file: <message>%1</message>"
 msgstr ""
 
-#: utils/messageviewerutil.cpp:416 utils/messageviewerutil.cpp:434
+#: utils/messageviewerutil.cpp:399 utils/messageviewerutil.cpp:417
 #, kde-format
 msgid "Error saving attachment"
 msgstr "Nem sikerült elmenteni a mellékletet"
 
-#: utils/messageviewerutil.cpp:447
+#: utils/messageviewerutil.cpp:430
 #, kde-format
 msgid "Found no attachments to save."
 msgstr "Nincs lementhető melléklet."
 
-#: utils/messageviewerutil.cpp:463
+#: utils/messageviewerutil.cpp:446
 #, kde-format
 msgid "message"
 msgstr "üzenet"
 
-#: utils/messageviewerutil.cpp:485
+#: utils/messageviewerutil.cpp:468
 #, kde-format
 msgid "Mailbox file (*.mbox);;All Files (*)"
 msgstr "Mailbox fájlok (*.mbox);;Minden fájl (*)"
 
-#: utils/messageviewerutil.cpp:495
+#: utils/messageviewerutil.cpp:478
 #, kde-format
 msgid "Save Message"
 msgid_plural "Save Messages"
 msgstr[0] "Üzenet mentése"
 msgstr[1] "Üzenetek mentése"
 
-#: utils/messageviewerutil.cpp:512 utils/messageviewerutil.cpp:523
-#: utils/messageviewerutil.cpp:558
+#: utils/messageviewerutil.cpp:495 utils/messageviewerutil.cpp:506
+#: utils/messageviewerutil.cpp:541
 #, kde-format
 msgctxt "@title:window"
 msgid "Error saving message"
 msgstr "Hiba az üzenet mentése közben"
 
-#: utils/messageviewerutil.cpp:521
+#: utils/messageviewerutil.cpp:504
 #, kde-format
 msgid "File %1 could not be loaded."
 msgstr "A(z) %1 fájlt nem sikerült betölteni."
 
-#: utils/messageviewerutil.cpp:521
+#: utils/messageviewerutil.cpp:504
 #, kde-format
 msgctxt "@title:window"
 msgid "Error loading message"
 msgstr "Hiba az üzenet betöltése közben"
 
-#: utils/messageviewerutil.cpp:523
+#: utils/messageviewerutil.cpp:506
 #, kde-format
 msgid "File %1 could not be created."
 msgstr "A(z) %1 fájlt nem sikerült létrehozni."
 
-#: utils/messageviewerutil.cpp:530
+#: utils/messageviewerutil.cpp:513
 #, fuzzy, kde-format
 #| msgid "We cannot save message."
 msgid "We cannot append message to mbox."
 msgstr "Nem tudjuk elmenteni az üzenetet."
 
-#: utils/messageviewerutil.cpp:530 utils/messageviewerutil.cpp:537
+#: utils/messageviewerutil.cpp:513 utils/messageviewerutil.cpp:520
 #, kde-format
 msgid "Error saving message"
 msgstr "Hiba az üzenet mentése közben"
 
-#: utils/messageviewerutil.cpp:537
+#: utils/messageviewerutil.cpp:520
 #, kde-format
 msgid "We cannot save message."
 msgstr "Nem tudjuk elmenteni az üzenetet."
 
-#: utils/messageviewerutil.cpp:604
+#: utils/messageviewerutil.cpp:587
 #, kde-format
 msgctxt "Argument is the original name of the deleted attachment"
 msgid "Deleted: %1"
 msgstr "Törölve: %1"
 
-#: utils/messageviewerutil.cpp:615
+#: utils/messageviewerutil.cpp:598
 #, kde-format
 msgid ""
 "You deleted an attachment from this message. The original MIME headers for "
@@ -2224,12 +2224,12 @@ msgstr "Az üzenet egyszerű szövegként"
 msgid "URL copied to clipboard."
 msgstr "Az URL-t a vágólapra másoltam."
 
-#: viewer/viewer_p.cpp:2869
+#: viewer/viewer_p.cpp:2852
 #, kde-format
 msgid "Message loading failed: %1."
 msgstr "Az üzenet betöltése sikertelen: %1."
 
-#: viewer/viewer_p.cpp:2874
+#: viewer/viewer_p.cpp:2857
 #, kde-format
 msgid "Message not found."
 msgstr "Az üzenet nem található."
