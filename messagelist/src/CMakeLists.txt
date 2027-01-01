@@ -200,6 +200,18 @@ if(NOT FORCE_DISABLE_AKONADI_SEARCH)
     target_link_libraries(KPim6MessageList PRIVATE KPim6::AkonadiSearchPIM)
 endif()
 
+if(ENABLE_PCH)
+    target_precompile_headers(
+        KPim6MessageList
+        PRIVATE
+            <QList>
+            <QObject>
+            <QWidget>
+            <QDate>
+            <KLocalizedString>
+    )
+endif()
+
 set_target_properties(
     KPim6MessageList
     PROPERTIES
