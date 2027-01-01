@@ -2960,7 +2960,7 @@ void ViewerPrivate::slotMessageMayBeAScam()
         if (mMessageItem.hasPayload<std::shared_ptr<KMime::Message>>()) {
             auto message = mMessageItem.payload<std::shared_ptr<KMime::Message>>();
             const auto from = message->from(KMime::CreatePolicy::DontCreate);
-            const QString email = from ? QString::fromLatin1(KEmailAddress::firstEmailAddress(from->as7BitString())) : QString();
+            const QString email = from ? QString::fromUtf8(KEmailAddress::firstEmailAddress(from->as7BitString())) : QString();
             const QStringList lst = MessageViewer::MessageViewerSettings::self()->scamDetectionWhiteList();
             if (lst.contains(email)) {
                 return;
@@ -3003,7 +3003,7 @@ void ViewerPrivate::slotAddToWhiteList()
         if (mMessageItem.hasPayload<std::shared_ptr<KMime::Message>>()) {
             auto message = mMessageItem.payload<std::shared_ptr<KMime::Message>>();
             const auto from = message->from(KMime::CreatePolicy::DontCreate);
-            const QString email = from ? QString::fromLatin1(KEmailAddress::firstEmailAddress(from->as7BitString())) : QString();
+            const QString email = from ? QString::fromUtf8(KEmailAddress::firstEmailAddress(from->as7BitString())) : QString();
             QStringList lst = MessageViewer::MessageViewerSettings::self()->scamDetectionWhiteList();
             if (lst.contains(email)) {
                 return;
