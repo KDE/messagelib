@@ -362,6 +362,7 @@ void ComposerViewBase::send(MessageComposer::MessageSender::SendMethod method, M
                                                        KGuiItem(yesBtnText),
                                                        KGuiItem(keepBtnText));
         if (KMessageBox::Cancel == ret) {
+            Q_EMIT failed(QString());
             return;
         }
         if (KMessageBox::ButtonCode::SecondaryAction == ret) {
@@ -385,6 +386,7 @@ void ComposerViewBase::send(MessageComposer::MessageSender::SendMethod method, M
     if (mSendMethod == MessageComposer::MessageSender::SendImmediate && checkMailDispatcher) {
         if (!MessageComposer::Util::sendMailDispatcherIsOnline(m_parentWidget)) {
             qCWarning(MESSAGECOMPOSER_LOG) << "Impossible to set sendmaildispatcher online. Please verify it";
+            Q_EMIT failed(i18n("Impossible to set sendmaildispatcher online."));
             return;
         }
     }
