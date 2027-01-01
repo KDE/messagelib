@@ -1578,6 +1578,7 @@ void ComposerViewBase::addAttachmentPart(const KMime::Content *partToAttach)
     }
     if (ct) {
         part->setMimeType(ct->mimeType());
+        part->setCharset(ct->charset());
     }
     if (auto cd = partToAttach->contentDescription()) {
         part->setDescription(cd->asUnicodeString());

@@ -10,6 +10,9 @@
 #include "qtest_messagecomposer.h"
 #include "setupenv.h"
 
+#include <MessageComposer/AttachmentControllerBase>
+#include <MessageComposer/AttachmentJob>
+#include <MessageComposer/AttachmentModel>
 #include <MessageComposer/ComposerJob>
 #include <MessageComposer/ComposerViewBase>
 #include <MessageComposer/MessageComposerSettings>
@@ -348,6 +351,43 @@ void ComposerViewBaseTest::testAutocryptKey()
     content = extra.first();
 
     QCOMPARE(QString::fromUtf8(content->decodedBody()), data);
+}
+
+void ComposerViewBaseTest::shouldKeepAttachmentCharset()
+{
+    // GIVEN
+    AttachmentModel model(nullptr);
+    AttachmentControllerBase controller(&model, nullptr, nullptr);
+    ComposerViewBase composerViewBase;
+    composerViewBase.setAttachmentModel(&model);
+    composerViewBase.setAttachmentController(&controller);
+
+    KMime::Content content;
+    content.setContent(
+        "Content-Type: text/plain; charset=\"iso-8859-1\"; name=\"test.txt\"\n"
+        "Content-Transfer-Encoding: quoted-printable\n"
+        "Content-Disposition: attachment; filename=\"test.txt\"\n"
+        "\n"
+        "caf=E9");
+    content.parse();
+
+    // WHEN
+    composerViewBase.addAttachmentPart(&content);
+
+    // THEN
+    const auto attachments = model.attachments();
+    QCOMPARE(attachments.size(), 1);
+    QCOMPARE(attachments.first()->charset().toLower(), "iso-8859-1"_ba);
+
+    // WHEN
+    auto job = new AttachmentJob(attachments.first(), &composerViewBase);
+    VERIFYEXEC(job);
+
+    // THEN
+    const auto result = job->takeContent();
+    result->assemble();
+    QCOMPARE(result->contentType()->charset().toLower(), "iso-8859-1"_ba);
+    QCOMPARE(result->decodedText(), u"café"_s);
 }
 
 #include "moc_composerviewbasetest.cpp"
