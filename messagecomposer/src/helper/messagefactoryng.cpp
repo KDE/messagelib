@@ -654,7 +654,7 @@ std::shared_ptr<KMime::Message> MessageFactoryNG::createMDN(KMime::MDN::ActionMo
     auto firstMsgPartContentType = firstMsgPart->contentType(); // create it
     firstMsgPartContentType->setMimeType("text/plain");
     firstMsgPartContentType->setCharset("utf-8");
-    firstMsgPart->contentTransferEncoding(KMime::CreatePolicy::Create)->setEncoding(KMime::Headers::CE7Bit);
+    firstMsgPart->contentTransferEncoding(KMime::CreatePolicy::Create)->setEncoding(KMime::Headers::CEquPr);
     firstMsgPart->setBody(description.toUtf8());
     receipt->appendContent(std::move(firstMsgPart));
 

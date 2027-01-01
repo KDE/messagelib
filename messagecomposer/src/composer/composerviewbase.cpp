@@ -502,16 +502,16 @@ void ComposerViewBase::slotEmailAddressResolved(KJob *job)
             }
         }
         auto header = std::make_unique<KMime::Headers::Generic>("X-KMail-UnExpanded-To");
-        header->from7BitString(unExpandedTo.join(", "_L1).toLatin1());
+        header->from7BitString(unExpandedTo.join(", "_L1).toUtf8());
         m_msg->setHeader(std::move(header));
         header = std::make_unique<KMime::Headers::Generic>("X-KMail-UnExpanded-CC");
-        header->from7BitString(unExpandedCc.join(", "_L1).toLatin1());
+        header->from7BitString(unExpandedCc.join(", "_L1).toUtf8());
         m_msg->setHeader(std::move(header));
         header = std::make_unique<KMime::Headers::Generic>("X-KMail-UnExpanded-BCC");
-        header->from7BitString(unExpandedBcc.join(", "_L1).toLatin1());
+        header->from7BitString(unExpandedBcc.join(", "_L1).toUtf8());
         m_msg->setHeader(std::move(header));
         header = std::make_unique<KMime::Headers::Generic>("X-KMail-UnExpanded-Reply-To");
-        header->from7BitString(unExpandedReplyTo.join(", "_L1).toLatin1());
+        header->from7BitString(unExpandedReplyTo.join(", "_L1).toUtf8());
         m_msg->setHeader(std::move(header));
         autoresizeImage = false;
     }
