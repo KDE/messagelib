@@ -27,7 +27,7 @@ MessageCore::AttachmentFromUrlBaseJob *AttachmentFromUrlUtils::createAttachmentJ
         ajob = new MessageCore::AttachmentFromUrlJob(url, parent);
         qCDebug(MESSAGECORE_LOG) << "Creating attachment from file";
     }
-    const auto value = MessageCore::MessageCoreSettings::maximumAttachmentSize();
+    const auto value = MessageCoreSettings::self()->maximumAttachmentSize();
     if (value > 0) {
         ajob->setMaximumAllowedSize(value);
     }
