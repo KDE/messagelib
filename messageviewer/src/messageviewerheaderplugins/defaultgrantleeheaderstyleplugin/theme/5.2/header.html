@@ -18,7 +18,7 @@
 				<a href="{{ header.vcardname|safe }}">{{ header.vcardi18n }}</a>
 				{% endif %}
 				{% if header.organization %}
-				({{ header.organization|safe }})
+				({{ header.organization }})
 				{% endif %}
 				{% if header.resentFrom.isSet %}
 				{{ header.resentFromi18n }} {{ header.resentFrom.fullAddress|safe }}
