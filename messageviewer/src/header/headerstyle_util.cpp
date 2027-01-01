@@ -191,7 +191,7 @@ HeaderStyleUtil::drawSpamMeter(SpamError spamError, double percent, double confi
     return u"<img src=\"%1\" width=\"%2\" height=\"%3\" style=\"border: 1px solid black;\" title=\"%4\" />"_s.arg(imgToDataUrl(meterBar),
                                                                                                                   QString::number(meterWidth),
                                                                                                                   QString::number(meterHeight),
-                                                                                                                  titleText)
+                                                                                                                  titleText.toHtmlEscaped())
         + confidenceString;
 }
 
