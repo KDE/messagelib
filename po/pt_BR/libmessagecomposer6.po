@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmessagecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 01:04+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2026-12-30 03:30-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -411,70 +411,75 @@ msgctxt "@title:window"
 msgid "Sign/Encrypt Message?"
 msgstr "Assinar/criptografar a mensagem?"
 
-#: composer/composerviewbase.cpp:537
+#: composer/composerviewbase.cpp:389
+#, kde-format
+msgid "Impossible to set sendmaildispatcher online."
+msgstr ""
+
+#: composer/composerviewbase.cpp:539
 #, kde-format
 msgid "It was not possible to create a message composer."
 msgstr "Não foi possível criar um compositor de mensagens."
 
-#: composer/composerviewbase.cpp:547
+#: composer/composerviewbase.cpp:549
 #, kde-format
 msgid "Do you want to resize images?"
 msgstr "Deseja redimensionar as imagens?"
 
-#: composer/composerviewbase.cpp:548
+#: composer/composerviewbase.cpp:550
 #, kde-format
 msgctxt "@title:window"
 msgid "Auto Resize Images"
 msgstr "Redimensionar imagens automaticamente"
 
-#: composer/composerviewbase.cpp:549
+#: composer/composerviewbase.cpp:551
 #, kde-format
 msgctxt "@action:button"
 msgid "Auto Resize"
 msgstr "Redimensionar automaticamente"
 
-#: composer/composerviewbase.cpp:550
+#: composer/composerviewbase.cpp:552
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Resize"
 msgstr "Não redimensionar"
 
-#: composer/composerviewbase.cpp:755
+#: composer/composerviewbase.cpp:757
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expired"
 msgstr "A chave OpenPGP expirou"
 
-#: composer/composerviewbase.cpp:755
+#: composer/composerviewbase.cpp:757
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expired"
 msgstr "O certificado S/MIME expirou"
 
-#: composer/composerviewbase.cpp:757
+#: composer/composerviewbase.cpp:759
 #, kde-format
 msgctxt "@title:window"
 msgid "OpenPGP Key Expires Soon"
 msgstr "A chave OpenPGP perderá a validade em breve"
 
-#: composer/composerviewbase.cpp:758
+#: composer/composerviewbase.cpp:760
 #, kde-format
 msgctxt "@title:window"
 msgid "S/MIME Certificate Expires Soon"
 msgstr "O certificado S/MIME perderá a validade em breve"
 
-#: composer/composerviewbase.cpp:832 composer/composerviewbase.cpp:846
-#: composer/composerviewbase.cpp:878
+#: composer/composerviewbase.cpp:834 composer/composerviewbase.cpp:848
+#: composer/composerviewbase.cpp:880
 #, kde-format
 msgid "Failed to resolve keys. Please report a bug."
 msgstr "Não foi possível resolver as chaves. Comunique um erro."
 
-#: composer/composerviewbase.cpp:1087 composer/composerviewbase.cpp:1365
+#: composer/composerviewbase.cpp:1089 composer/composerviewbase.cpp:1367
 #, kde-format
 msgid "Job cancelled by the user"
 msgstr "A tarefa foi cancelada pelo usuário"
 
-#: composer/composerviewbase.cpp:1092
+#: composer/composerviewbase.cpp:1094
 #, kde-format
 msgid ""
 "Could not compose message: %1 \n"
@@ -483,38 +488,38 @@ msgstr ""
 "Não foi possível compor a mensagem: %1 \n"
 "Comunique este erro."
 
-#: composer/composerviewbase.cpp:1094
+#: composer/composerviewbase.cpp:1096
 #, kde-format
 msgid "Could not compose message: %1"
 msgstr "Não foi possível compor a mensagem: %1"
 
-#: composer/composerviewbase.cpp:1199
+#: composer/composerviewbase.cpp:1201
 #, kde-format
 msgid "There were problems trying to queue the message for sending: %1"
 msgstr ""
 "Ocorreram problemas ao tentar colocar a mensagem na fila para envio: %1"
 
-#: composer/composerviewbase.cpp:1368
+#: composer/composerviewbase.cpp:1370
 #, kde-format
 msgid "Could not autosave message: %1"
 msgstr "Não foi possível salvar a mensagem automaticamente: %1"
 
-#: composer/composerviewbase.cpp:1388
+#: composer/composerviewbase.cpp:1390
 #, kde-format
 msgid "Could not write all data to file."
 msgstr "Não foi possível gravar todos os dados no arquivo."
 
-#: composer/composerviewbase.cpp:1391
+#: composer/composerviewbase.cpp:1393
 #, kde-format
 msgid "Could not finalize the file."
 msgstr "Não foi possível finalizar o arquivo."
 
-#: composer/composerviewbase.cpp:1395
+#: composer/composerviewbase.cpp:1397
 #, kde-format
 msgid "Could not open file."
 msgstr "Não foi possível abrir o arquivo."
 
-#: composer/composerviewbase.cpp:1402
+#: composer/composerviewbase.cpp:1404
 #, kde-format
 msgid ""
 "Autosaving the message as %1 failed.\n"
@@ -525,18 +530,18 @@ msgstr ""
 "%2\n"
 "Motivo: %3"
 
-#: composer/composerviewbase.cpp:1408
+#: composer/composerviewbase.cpp:1410
 #, kde-format
 msgctxt "@title:window"
 msgid "Autosaving Message Failed"
 msgstr "O salvamento automático da mensagem falhou"
 
-#: composer/composerviewbase.cpp:1521
+#: composer/composerviewbase.cpp:1523
 #, kde-format
 msgid "Failed to save the message: %1"
 msgstr "Não foi possível salvar a mensagem: %1"
 
-#: composer/composerviewbase.cpp:1951
+#: composer/composerviewbase.cpp:1954
 #, kde-format
 msgid ""
 "The message you have composed seems to refer to an attached file but you "
@@ -547,25 +552,25 @@ msgstr ""
 "não anexou nada.\n"
 "Deseja anexar um arquivo à sua mensagem?"
 
-#: composer/composerviewbase.cpp:1954
+#: composer/composerviewbase.cpp:1957
 #, kde-format
 msgctxt "@title:window"
 msgid "File Attachment Reminder"
 msgstr "Lembrete de anexação de arquivo"
 
-#: composer/composerviewbase.cpp:1955
+#: composer/composerviewbase.cpp:1958
 #, kde-format
 msgctxt "@action:button"
 msgid "&Attach File..."
 msgstr "&Anexar arquivo..."
 
-#: composer/composerviewbase.cpp:1956
+#: composer/composerviewbase.cpp:1959
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "Enviar como e&stá"
 
-#: composer/composerviewbase.cpp:2008
+#: composer/composerviewbase.cpp:2011
 #, kde-format
 msgid ""
 "Examination of the recipient's signing preferences yielded that you be asked "
@@ -576,25 +581,25 @@ msgstr ""
 "quer sempre confirmar se deseja ou não assinar esta mensagem.\n"
 "Deseja assinar esta mensagem?"
 
-#: composer/composerviewbase.cpp:2014 composer/composerviewbase.cpp:2042
+#: composer/composerviewbase.cpp:2017 composer/composerviewbase.cpp:2045
 #, kde-format
 msgctxt "@title:window"
 msgid "Sign Message?"
 msgstr "Assinar mensagem?"
 
-#: composer/composerviewbase.cpp:2015 composer/composerviewbase.cpp:2043
+#: composer/composerviewbase.cpp:2018 composer/composerviewbase.cpp:2046
 #, kde-format
 msgctxt "to sign"
 msgid "&Sign"
 msgstr "A&ssinar"
 
-#: composer/composerviewbase.cpp:2016 composer/composerviewbase.cpp:2044
+#: composer/composerviewbase.cpp:2019 composer/composerviewbase.cpp:2047
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Sign"
 msgstr "&Não assinar"
 
-#: composer/composerviewbase.cpp:2037
+#: composer/composerviewbase.cpp:2040
 #, kde-format
 msgid ""
 "There are conflicting signing preferences for these recipients.\n"
@@ -603,7 +608,7 @@ msgstr ""
 "Existem preferências de assinatura em conflito para estes destinatários.\n"
 "Deseja assinar esta mensagem?"
 
-#: composer/composerviewbase.cpp:2064
+#: composer/composerviewbase.cpp:2067
 #, kde-format
 msgid ""
 "You have requested to sign this message, but no valid signing keys have been "
@@ -612,19 +617,19 @@ msgstr ""
 "Você solicitou a assinatura desta mensagem, mas não configurou nenhuma chave "
 "de assinatura válida para esta identidade."
 
-#: composer/composerviewbase.cpp:2069
+#: composer/composerviewbase.cpp:2072
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unsigned?"
 msgstr "Enviar sem assinatura?"
 
-#: composer/composerviewbase.cpp:2070
+#: composer/composerviewbase.cpp:2073
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unsigned"
 msgstr "E&nviar sem assinatura"
 
-#: composer/composerviewbase.cpp:2086
+#: composer/composerviewbase.cpp:2089
 #, kde-format
 msgid ""
 "Some parts of this message will not be signed.\n"
@@ -636,7 +641,7 @@ msgstr ""
 "da página.\n"
 "Em vez disso, deseja assinar todas as partes?"
 
-#: composer/composerviewbase.cpp:2090
+#: composer/composerviewbase.cpp:2093
 #, kde-format
 msgid ""
 "This message will not be signed.\n"
@@ -647,29 +652,29 @@ msgstr ""
 "O envio de mensagens não assinadas poderá violar a política da página.\n"
 "Em vez disso, deseja assinar a mensagem?"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2096
 #, kde-format
 msgid "&Sign All Parts"
 msgstr "A&ssinar todas as partes"
 
-#: composer/composerviewbase.cpp:2093
+#: composer/composerviewbase.cpp:2096
 #, kde-format
 msgid "&Sign"
 msgstr "A&ssinar"
 
-#: composer/composerviewbase.cpp:2096
+#: composer/composerviewbase.cpp:2099
 #, kde-format
 msgctxt "@title:window"
 msgid "Unsigned-Message Warning"
 msgstr "Aviso de mensagem não assinada"
 
-#: composer/composerviewbase.cpp:2098
+#: composer/composerviewbase.cpp:2101
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &As Is"
 msgstr "Envi&ar como está"
 
-#: composer/composerviewbase.cpp:2145
+#: composer/composerviewbase.cpp:2148
 #, kde-format
 msgid ""
 "Valid trusted encryption keys were found for all recipients.\n"
@@ -679,7 +684,7 @@ msgstr ""
 "destinatários.\n"
 "Deseja criptografar esta mensagem?"
 
-#: composer/composerviewbase.cpp:2148
+#: composer/composerviewbase.cpp:2151
 #, kde-format
 msgid ""
 "Examination of the recipient's encryption preferences yielded that you be "
@@ -690,32 +695,32 @@ msgstr ""
 "quer sempre confirmar se deseja ou não criptografar esta mensagem.\n"
 "Deseja criptografar esta mensagem?"
 
-#: composer/composerviewbase.cpp:2154 composer/composerviewbase.cpp:2184
+#: composer/composerviewbase.cpp:2157 composer/composerviewbase.cpp:2187
 #, kde-format
 msgid "Encrypt Message?"
 msgstr "Criptografar mensagem?"
 
-#: composer/composerviewbase.cpp:2155
+#: composer/composerviewbase.cpp:2158
 #, kde-format
 msgid "Sign && &Encrypt"
 msgstr "Assinar e criptografar"
 
-#: composer/composerviewbase.cpp:2155 composer/composerviewbase.cpp:2238
+#: composer/composerviewbase.cpp:2158 composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Encrypt"
 msgstr "&Criptografar"
 
-#: composer/composerviewbase.cpp:2156 composer/composerviewbase.cpp:2243
+#: composer/composerviewbase.cpp:2159 composer/composerviewbase.cpp:2246
 #, kde-format
 msgid "&Sign Only"
 msgstr "&Somente assinar"
 
-#: composer/composerviewbase.cpp:2156 composer/composerviewbase.cpp:2243
+#: composer/composerviewbase.cpp:2159 composer/composerviewbase.cpp:2246
 #, kde-format
 msgid "&Send As-Is"
 msgstr "Enviar como e&stá"
 
-#: composer/composerviewbase.cpp:2177
+#: composer/composerviewbase.cpp:2180
 #, kde-format
 msgid ""
 "There are conflicting encryption preferences for these recipients.\n"
@@ -724,20 +729,20 @@ msgstr ""
 "Existem preferências de criptografia em conflito para estes destinatários.\n"
 "Deseja criptografar esta mensagem?"
 
-#: composer/composerviewbase.cpp:2185 composer/keyresolver.cpp:1317
+#: composer/composerviewbase.cpp:2188 composer/keyresolver.cpp:1317
 #: composer/keyresolver.cpp:1358
 #, kde-format
 msgctxt "@action:button"
 msgid "&Encrypt"
 msgstr "&Criptografar"
 
-#: composer/composerviewbase.cpp:2186
+#: composer/composerviewbase.cpp:2189
 #, kde-format
 msgctxt "@action:button"
 msgid "Do &Not Encrypt"
 msgstr "&Não criptografar"
 
-#: composer/composerviewbase.cpp:2206
+#: composer/composerviewbase.cpp:2209
 #, kde-format
 msgid ""
 "You have requested to encrypt this message, and to encrypt a copy to "
@@ -748,19 +753,19 @@ msgstr ""
 "você mesmo, mas nenhuma chave de criptografia confiável foi configurada para "
 "esta identidade."
 
-#: composer/composerviewbase.cpp:2212
+#: composer/composerviewbase.cpp:2215
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Unencrypted?"
 msgstr "Enviar sem criptografia?"
 
-#: composer/composerviewbase.cpp:2213 composer/keyresolver.cpp:1343
+#: composer/composerviewbase.cpp:2216 composer/keyresolver.cpp:1343
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Unencrypted"
 msgstr "&Enviar sem criptografia"
 
-#: composer/composerviewbase.cpp:2229
+#: composer/composerviewbase.cpp:2232
 #, kde-format
 msgid ""
 "Some parts of this message will not be encrypted.\n"
@@ -773,7 +778,7 @@ msgstr ""
 "política da página e/ou disponibilizar informações sensíveis.\n"
 "Em vez disso, deseja criptografar todas as partes?"
 
-#: composer/composerviewbase.cpp:2234
+#: composer/composerviewbase.cpp:2237
 #, kde-format
 msgid ""
 "This message will not be encrypted.\n"
@@ -786,12 +791,12 @@ msgstr ""
 "política da página e/ou disponibilizar informações sensíveis.\n"
 "Em vez disso, deseja criptografar as mensagens?"
 
-#: composer/composerviewbase.cpp:2238
+#: composer/composerviewbase.cpp:2241
 #, kde-format
 msgid "&Encrypt All Parts"
 msgstr "&Criptografar todas as partes"
 
-#: composer/composerviewbase.cpp:2241
+#: composer/composerviewbase.cpp:2244
 #, kde-format
 msgctxt "@title:window"
 msgid "Unencrypted Message Warning"
